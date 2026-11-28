@@ -1,0 +1,369 @@
+{
+ "domains": [
+  {
+   "domain": "Peter Myers' life with undiagnosed Asperger syndrome",
+   "slug": "peter-myers-life-story",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Growing up undiagnosed: childhood, school stress and bullying",
+     "slug": "growing-up-undiagnosed-asperger",
+     "scope": "Peter's childhood and school years as an unrecognized Asperger child: literal thinking, no friends of his own, dislike of noise and rough play, preferring objects and adults, coming across as rude, and bullying at secondary school.",
+     "themes": [
+      "childhood",
+      "undiagnosed autism",
+      "bullying"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "neurodiversity",
+      "psychiatric-diagnosis",
+      "sensory-processing",
+      "neurodivergent-communication",
+      "community-belonging"
+     ],
+     "ids": [
+      15,
+      18,
+      19,
+      22
+     ],
+     "count": 4
+    },
+    {
+     "title": "Misdiagnosis, adult relationships and a late Asperger diagnosis",
+     "slug": "misdiagnosis-and-late-asperger-diagnosis",
+     "scope": "Adult years before diagnosis: depression, psychiatric referrals recording him as obsessive and anxious, self-medication with drink, conflicts with housemates and abrupt break-ups, and the path via Donna Williams' Nobody Nowhere to a 1996 diagnosis and what it did and did not change.",
+     "themes": [
+      "late diagnosis",
+      "misdiagnosis",
+      "depression"
+     ],
+     "also_areas": [
+      "Psychiatry & Mental Health",
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "psychiatric-diagnosis",
+      "depression",
+      "neurodiversity",
+      "relationships-family",
+      "art-therapy"
+     ],
+     "ids": [
+      22,
+      23,
+      26,
+      27,
+      30,
+      35
+     ],
+     "count": 6
+    }
+   ]
+  },
+  {
+   "domain": "Art as an autistic artist's self-expression and system",
+   "slug": "art-of-an-exact-mind",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Art as self-therapy: the hidden self, protective layers and being 'in the zone'",
+     "slug": "art-as-self-therapy-and-inner-self",
+     "scope": "Peter's own notes on what his art means to him: self-therapy during depression, wholeness and inner peace from dots and lines, being in the zone, and recurring images of a hidden core self behind walls, mazes and façades.",
+     "themes": [
+      "art therapy",
+      "inner self",
+      "being oneself"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "art-therapy",
+      "self-identity",
+      "masking-camouflaging",
+      "depression",
+      "special-interests-hyperfocus"
+     ],
+     "ids": [
+      9,
+      14,
+      17,
+      31,
+      33,
+      35,
+      37,
+      40,
+      60,
+      64,
+      68,
+      73
+     ],
+     "count": 12
+    },
+    {
+     "title": "Patterns, series and variations: how Peter's artworks are made",
+     "slug": "patterns-series-and-techniques",
+     "scope": "The artworks and their making: recurring motifs (fish, hands, bubbles, dots), long series of colour and size variations, abstraction of patterns, photocopier bleaching and photo-based pictures, single-line and maze experiments, wordplay titles, and colour symbolism.",
+     "themes": [
+      "artistic technique",
+      "pattern",
+      "series"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "art-therapy",
+      "systemizing",
+      "special-interests-hyperfocus",
+      "hobbies-and-play"
+     ],
+     "ids": [
+      10,
+      20,
+      25,
+      28,
+      36,
+      38,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      50,
+      56,
+      57,
+      61,
+      65,
+      69,
+      72,
+      76
+     ],
+     "count": 21
+    }
+   ]
+  },
+  {
+   "domain": "Cognitive theories of autism tested on an artist",
+   "slug": "cognitive-theories-of-autism",
+   "area": "Neuro- & Cognitive Science",
+   "topics": [
+    {
+     "title": "Autism spectrum and Asperger syndrome: the diagnostic triad, IQ and history",
+     "slug": "autism-spectrum-and-asperger-diagnosis",
+     "scope": "What autism spectrum conditions are: the diagnostic triad, IQ bands, Kanner (1943) and Asperger (1944), Asperger syndrome as autism without language delay, and the four qualities (precision, exactness, detail, systemizing) theories must explain, including savants like Sanjay.",
+     "themes": [
+      "diagnosis",
+      "autism spectrum"
+     ],
+     "also_areas": [
+      "Neurodiversity",
+      "Psychiatry & Mental Health"
+     ],
+     "concepts": [
+      "psychiatric-diagnosis",
+      "neurodiversity",
+      "systemizing"
+     ],
+     "ids": [
+      11,
+      51,
+      54,
+      55,
+      58
+     ],
+     "count": 5
+    },
+    {
+     "title": "Mindblindness and the empathizing theory of autism",
+     "slug": "mindblindness-empathizing-theory",
+     "scope": "Theory of mind / empathizing as attributing mental states plus an emotional response, mutual mindblindness between autistic and non-autistic people, and what it explains (avoiding phones, living alone) and fails to explain (exact art).",
+     "themes": [
+      "theory of mind",
+      "empathy"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "double-empathy",
+      "empathy",
+      "mentalization",
+      "neurodivergent-communication"
+     ],
+     "ids": [
+      59,
+      62
+     ],
+     "count": 2
+    },
+    {
+     "title": "Empathizing-systemizing (E-S) theory: the drive to systemize and its evidence",
+     "slug": "empathizing-systemizing-theory",
+     "scope": "Systemizing as analysing input-operation-output rules down to the lowest detail, the six kinds of systems, the inner drive to complete systems (lists, databases, juggling), and evidence from repeated video watching and family studies of engineers.",
+     "themes": [
+      "systemizing",
+      "special interests"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "systemizing",
+      "special-interests-hyperfocus",
+      "behavioral-genetics",
+      "empathy"
+     ],
+     "ids": [
+      11,
+      53,
+      62,
+      63,
+      66,
+      75
+     ],
+     "count": 6
+    },
+    {
+     "title": "Weak central coherence and executive dysfunction tested against Peter's art",
+     "slug": "central-coherence-executive-dysfunction-tested",
+     "scope": "How Peter's planned, globally coherent, illusion-based Hand series challenges the executive dysfunction and weak central coherence theories, and why systemizing explains part-to-whole understanding that weak coherence cannot.",
+     "themes": [
+      "cognitive theories",
+      "visual illusions"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "weak-central-coherence",
+      "executive-function",
+      "systemizing",
+      "sensory-perception"
+     ],
+     "ids": [
+      67,
+      70,
+      71,
+      74,
+      75
+     ],
+     "count": 5
+    },
+    {
+     "title": "Gifts and difficulties of an exact mind",
+     "slug": "gifts-and-difficulties-of-exact-mind",
+     "scope": "The 'exactness mechanism' in daily life: detailed memory, precise collections and rule-based jobs as gifts; trouble with ambiguous questions, approximation and pedantic over-detailed speech as difficulties; implications for education and the originality of autistic minds.",
+     "themes": [
+      "strengths",
+      "literal thinking"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "systemizing",
+      "neurodivergent-communication",
+      "neurodiversity",
+      "weak-central-coherence",
+      "workplace-inclusion"
+     ],
+     "ids": [
+      15,
+      75,
+      78,
+      79
+     ],
+     "count": 4
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Cover: title and authors"
+  },
+  {
+   "id": 3,
+   "kind": "other",
+   "gist": "Half-title page"
+  },
+  {
+   "id": 4,
+   "kind": "promo",
+   "gist": "List of related Jessica Kingsley titles on Asperger Syndrome and autism"
+  },
+  {
+   "id": 5,
+   "kind": "other",
+   "gist": "Title page with publisher"
+  },
+  {
+   "id": 6,
+   "kind": "other",
+   "gist": "Copyright and publication details"
+  },
+  {
+   "id": 7,
+   "kind": "other",
+   "gist": "Table of contents"
+  },
+  {
+   "id": 8,
+   "kind": "other",
+   "gist": "List of black-and-white and colour plate artworks with page numbers"
+  },
+  {
+   "id": 12,
+   "kind": "other",
+   "gist": "Caption for artwork 3 'Untitled' (2002), dimensions and dates only"
+  },
+  {
+   "id": 13,
+   "kind": "other",
+   "gist": "Acknowledgements of research funders"
+  },
+  {
+   "id": 16,
+   "kind": "other",
+   "gist": "Caption for 'Peter's Hand – MK-VII', part of the Peter's Hand and One Line Maze series"
+  },
+  {
+   "id": 32,
+   "kind": "other",
+   "gist": "Caption for 'Peter's Hand – MK-XI-C', organic fluid pattern with optical effect"
+  },
+  {
+   "id": 48,
+   "kind": "other",
+   "gist": "Captions for 'Peter's Hand – MK-V' and 'Symbolic Impressions MK-79' (donated to NAS, auctioned at their London ball)"
+  },
+  {
+   "id": 52,
+   "kind": "other",
+   "gist": "Caption for 'Spy-Key', similar to Zig-e-zag, a sharp-edged spinning-spark pattern"
+  },
+  {
+   "id": 77,
+   "kind": "other",
+   "gist": "Caption-only page for untitled picture #28 with size, date and cross-reference"
+  },
+  {
+   "id": 80,
+   "kind": "other",
+   "gist": "Artwork caption #29: Myers's self-made Christmas card design, a habit since 1998"
+  },
+  {
+   "id": 81,
+   "kind": "other",
+   "gist": "Further reading list: Baron-Cohen, Frith, Happé, Hermelin, Russell, Selfe, Wiltshire, Wing references on autism theories"
+  }
+ ]
+}

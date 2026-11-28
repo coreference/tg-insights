@@ -1,0 +1,235 @@
+{
+ "channel": "Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life",
+ "slug": "color-psychology-and-color-therapy",
+ "kind": "book",
+ "files": [
+  {
+   "file": "color-healing-history-1.md",
+   "domain": "Color healing through history: mystics, amulets, auras and chromopaths",
+   "domain_slug": "color-healing-history",
+   "area": "Science & Research",
+   "part": 1,
+   "parts": 3,
+   "title": "Color healing through history: mystics, amulets, auras and chromopaths (part 1 of 3)",
+   "topics": [
+    {
+     "slug": "birren-approach-evidence-based-color-therapy",
+     "title": "Birren's approach: the case for factual, evidence-based color therapy"
+    },
+    {
+     "slug": "ancient-color-symbolism-religion-astrology",
+     "title": "Color symbolism in ancient religion, races, cardinal directions and astrology"
+    },
+    {
+     "slug": "ancient-philosophers-physicians-color-medicine",
+     "title": "Ancient philosophers and physicians on color: elements, Hippocrates, Galen, Avicenna and Paracelsus"
+    }
+   ],
+   "words": 11016
+  },
+  {
+   "file": "color-healing-history-2.md",
+   "domain": "Color healing through history: mystics, amulets, auras and chromopaths",
+   "domain_slug": "color-healing-history",
+   "area": "Science & Research",
+   "part": 2,
+   "parts": 3,
+   "title": "Color healing through history: mystics, amulets, auras and chromopaths (part 2 of 3)",
+   "topics": [
+    {
+     "slug": "amulets-gems-folk-color-remedies",
+     "title": "Amulets, gems and folk color remedies against disease and the evil eye"
+    },
+    {
+     "slug": "human-aura-mystics-kilner-bagnall",
+     "title": "The human aura: mystic color readings and early laboratory claims (Leadbeater, Kilner, Bagnall)"
+    }
+   ],
+   "words": 8807
+  },
+  {
+   "file": "color-healing-history-3.md",
+   "domain": "Color healing through history: mystics, amulets, auras and chromopaths",
+   "domain_slug": "color-healing-history",
+   "area": "Science & Research",
+   "part": 3,
+   "parts": 3,
+   "title": "Color healing through history: mystics, amulets, auras and chromopaths (part 3 of 3)",
+   "topics": [
+    {
+     "slug": "chromopathy-pancoast-babbitt-prescriptions",
+     "title": "19th-century chromopathy: Pancoast, Babbitt, Hessey and their color prescriptions"
+    }
+   ],
+   "words": 4336
+  },
+  {
+   "file": "biological-effects-of-light-1.md",
+   "domain": "Biological effects of light and color",
+   "domain_slug": "biological-effects-of-light",
+   "area": "Science & Research",
+   "part": 1,
+   "parts": 3,
+   "title": "Biological effects of light and color (part 1 of 3)",
+   "topics": [
+    {
+     "slug": "electromagnetic-spectrum-radiant-energy-medicine",
+     "title": "The electromagnetic spectrum and radiant-energy medicine: UV, infrared, X-rays and heliotherapy"
+    },
+    {
+     "slug": "light-color-plant-growth-photoperiodism",
+     "title": "Light, color and plant growth: photosynthesis and day length"
+    }
+   ],
+   "words": 7557
+  },
+  {
+   "file": "biological-effects-of-light-2.md",
+   "domain": "Biological effects of light and color",
+   "domain_slug": "biological-effects-of-light",
+   "area": "Science & Research",
+   "part": 2,
+   "parts": 3,
+   "title": "Biological effects of light and color (part 2 of 3)",
+   "topics": [
+    {
+     "slug": "light-color-animal-life",
+     "title": "Light and color in animal life: color vision, luminescence, camouflage and photoperiod"
+    },
+    {
+     "slug": "color-medical-diagnosis-signs",
+     "title": "Color in medical diagnosis: skin, blood and eye signs of disease"
+    }
+   ],
+   "words": 10439
+  },
+  {
+   "file": "biological-effects-of-light-3.md",
+   "domain": "Biological effects of light and color",
+   "domain_slug": "biological-effects-of-light",
+   "area": "Science & Research",
+   "part": 3,
+   "parts": 3,
+   "title": "Biological effects of light and color (part 3 of 3)",
+   "topics": [
+    {
+     "slug": "visible-light-biological-action-red-blue",
+     "title": "Direct biological action of visible light: photosensitization, red vs blue and muscle tonus"
+    }
+   ],
+   "words": 5101
+  },
+  {
+   "file": "psychological-effects-of-color-1.md",
+   "domain": "Psychological effects of color",
+   "domain_slug": "psychological-effects-of-color",
+   "area": "Mind & Emotions",
+   "part": 1,
+   "parts": 2,
+   "title": "Psychological effects of color (part 1 of 2)",
+   "topics": [
+    {
+     "slug": "emotional-reactions-warm-cool-colors",
+     "title": "Emotional reactions to color: warm vs cool, arousal, time and weight judgments"
+    },
+    {
+     "slug": "color-neurotics-psychotics-deutsch",
+     "title": "Color with neurotics and psychotics: Deutsch's color rooms, Auroratone and mental hospitals"
+    },
+    {
+     "slug": "color-sound-music-synesthesia",
+     "title": "Color and the other senses: sound, music, odor and synesthesia"
+    }
+   ],
+   "words": 9870
+  },
+  {
+   "file": "psychological-effects-of-color-2.md",
+   "domain": "Psychological effects of color",
+   "domain_slug": "psychological-effects-of-color",
+   "area": "Mind & Emotions",
+   "part": 2,
+   "parts": 2,
+   "title": "Psychological effects of color (part 2 of 2)",
+   "topics": [
+    {
+     "slug": "color-associations-appetite-language-personality",
+     "title": "Color associations: appetite, warmth, language, form, personality and symbolism"
+    },
+    {
+     "slug": "color-preferences-harmony",
+     "title": "The anatomy of beauty: universal color preferences and color harmony"
+    },
+    {
+     "slug": "color-sensation-constancy-illusions",
+     "title": "Color as sensation: modes of appearance, color constancy, Purkinje effect and illusions"
+    },
+    {
+     "slug": "afterimages-eidetic-imagery-esp",
+     "title": "Afterimages, eidetic imagery and red in ESP experiments"
+    }
+   ],
+   "words": 11309
+  },
+  {
+   "file": "eye-and-color-vision.md",
+   "domain": "The eye and color vision",
+   "domain_slug": "eye-and-color-vision",
+   "area": "Neuro- & Cognitive Science",
+   "part": 1,
+   "parts": 1,
+   "title": "The eye and color vision",
+   "topics": [
+    {
+     "slug": "eye-anatomy-dynamics-of-seeing",
+     "title": "How we see: evolution and anatomy of the eye, rods and cones, afterimages and the dynamics of seeing"
+    },
+    {
+     "slug": "color-vision-theories-color-blindness-night-vision",
+     "title": "Color vision theories, color blindness and night vision"
+    }
+   ],
+   "words": 8116
+  },
+  {
+   "file": "functional-color-and-lighting-1.md",
+   "domain": "Functional color, lighting and color prescriptions",
+   "domain_slug": "functional-color-and-lighting",
+   "area": "Environment & Design",
+   "part": 1,
+   "parts": 2,
+   "title": "Functional color, lighting and color prescriptions (part 1 of 2)",
+   "topics": [
+    {
+     "slug": "eyestrain-good-seeing-conditions",
+     "title": "Eyestrain and good seeing conditions: glare, brightness and illumination levels"
+    },
+    {
+     "slug": "color-conditioning-industry-offices",
+     "title": "Color conditioning in industry and offices: visibility, legibility, reflectance and results"
+    },
+    {
+     "slug": "safety-color-code",
+     "title": "The safety color code: hazard colors and accident reduction"
+    }
+   ],
+   "words": 9630
+  },
+  {
+   "file": "functional-color-and-lighting-2.md",
+   "domain": "Functional color, lighting and color prescriptions",
+   "domain_slug": "functional-color-and-lighting",
+   "area": "Environment & Design",
+   "part": 2,
+   "parts": 2,
+   "title": "Functional color, lighting and color prescriptions (part 2 of 2)",
+   "topics": [
+    {
+     "slug": "color-prescriptions-hospitals-schools-homes",
+     "title": "Color prescriptions: the meaning of each hue, excitation and sedation sequences, and specs for hospitals, schools and homes"
+    }
+   ],
+   "words": 4320
+  }
+ ]
+}

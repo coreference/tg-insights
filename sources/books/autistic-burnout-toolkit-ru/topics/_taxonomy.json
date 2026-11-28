@@ -1,0 +1,633 @@
+{
+ "domains": [
+  {
+   "domain": "Self-care and calming the nervous system in autistic burnout",
+   "slug": "self-care-and-calming",
+   "area": "Rest & Burnout",
+   "topics": [
+    {
+     "title": "Autistic burnout recap and how to use the toolkit",
+     "slug": "autistic-burnout-recap-and-toolkit-use",
+     "scope": "What autistic burnout is (chronic exhaustion, reduced stimulus tolerance, loss of skills from chronic stress and masking), why self-care matters for recovery, and how to pick a few strategies from the toolkit instead of all of them.",
+     "themes": [
+      "autistic-burnout",
+      "self-care"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "autistic-burnout",
+      "masking-camouflaging",
+      "self-care",
+      "sensory-processing",
+      "rest-and-recovery"
+     ],
+     "ids": [
+      2,
+      4,
+      6
+     ],
+     "count": 3
+    },
+    {
+     "title": "Affirmation cards for burnout recovery",
+     "slug": "burnout-affirmation-cards",
+     "scope": "Printable supportive affirmations: trusting oneself, releasing guilt about needing time and solitude, worth not tied to productivity, accepting limits, pace and one's own sensory experience.",
+     "themes": [
+      "affirmations",
+      "self-compassion"
+     ],
+     "also_areas": [
+      "Psychotherapy & Inner Work",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "self-compassion",
+      "self-esteem",
+      "autistic-burnout",
+      "shame",
+      "productivity-culture-critique",
+      "self-care"
+     ],
+     "ids": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "count": 6
+    },
+    {
+     "title": "Relaxation techniques: deep breathing, PMR, visualization and guided meditation",
+     "slug": "relaxation-breathing-pmr-visualization",
+     "scope": "Step-by-step calming practices: 4-1-6 diaphragmatic breathing, progressive muscle relaxation from feet up, five-senses visualization of a calm place with grounding, and guided meditations (box breathing, body scan, safe place) against rumination.",
+     "themes": [
+      "relaxation",
+      "breathing"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Meditation & Contemplation"
+     ],
+     "concepts": [
+      "somatic-regulation",
+      "meditation-mindfulness",
+      "rumination",
+      "stress-and-anxiety",
+      "autistic-burnout"
+     ],
+     "ids": [
+      13,
+      14,
+      15,
+      16
+     ],
+     "count": 4
+    },
+    {
+     "title": "Completing the stress cycle and nervous system resets",
+     "slug": "completing-the-stress-cycle",
+     "scope": "The stress cycle model (stressor, mobilization, removal, recovery needing safety signals), ways to complete it (laugh, cry, stim, move, create, hug, breathe), a daily 20-minute habit, and quick nervous-system reset ideas such as cold, humming, weighted blankets and stimming.",
+     "themes": [
+      "stress-cycle",
+      "nervous-system"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "stress-cycle-completion",
+      "somatic-regulation",
+      "emotional-regulation",
+      "stress-and-anxiety",
+      "sensory-processing",
+      "habit-formation"
+     ],
+     "ids": [
+      18,
+      19,
+      20,
+      21
+     ],
+     "count": 4
+    },
+    {
+     "title": "Sensory-friendly sleep and cognitive shuffling",
+     "slug": "sensory-sleep-and-cognitive-shuffling",
+     "scope": "Sleep hygiene basics, building a sensory sleep checklist (darkness, white noise, bedding, scent, airflow), and the cognitive shuffling technique for drifting off and blocking rumination.",
+     "themes": [
+      "sleep"
+     ],
+     "also_areas": [
+      "Sleep",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "sleep-hygiene",
+      "sensory-processing",
+      "rumination",
+      "autistic-burnout"
+     ],
+     "ids": [
+      22,
+      23,
+      24,
+      25,
+      26
+     ],
+     "count": 5
+    }
+   ]
+  },
+  {
+   "domain": "Sensory needs and energy",
+   "slug": "sensory-needs-and-energy",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Discovering sensory triggers and soothing stimuli",
+     "slug": "sensory-triggers-and-soothing-stimuli",
+     "scope": "Why mapping sensory needs protects against further burnout; examples and checklists of overloading triggers and soothing input across lighting, sound, smell, taste, touch, movement, temperature, people, time and clothing.",
+     "themes": [
+      "sensory-needs"
+     ],
+     "also_areas": [
+      "Rest & Burnout"
+     ],
+     "concepts": [
+      "sensory-processing",
+      "autistic-burnout",
+      "self-care"
+     ],
+     "ids": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+     ],
+     "count": 10
+    },
+    {
+     "title": "Sensory comfort tools: self-soothing kit, safe foods and comfort playlists",
+     "slug": "sensory-kit-safe-foods-playlists",
+     "scope": "Building a portable five-senses self-soothing kit (with item ideas), a safe-food list of comfort, sensory and routine-stabilizer foods to cut decision load, and audio/visual playlists as comfort blankets during overload.",
+     "themes": [
+      "sensory-tools",
+      "safe-food"
+     ],
+     "also_areas": [
+      "Nutrition",
+      "Mind & Emotions",
+      "Rest & Burnout"
+     ],
+     "concepts": [
+      "sensory-processing",
+      "executive-function",
+      "insistence-on-sameness",
+      "self-care",
+      "autistic-burnout"
+     ],
+     "ids": [
+      38,
+      39,
+      40,
+      46,
+      47,
+      50
+     ],
+     "count": 6
+    },
+    {
+     "title": "Energy sparks and energy drains",
+     "slug": "energy-sparks-and-drains",
+     "scope": "Treating energy as an account in burnout: what adds energy (special interests, creativity, nature, solitude, routine, movement, soothing input) and what drains it (social interaction, overstimulation, routine changes, demanding tasks, emotional stress).",
+     "themes": [
+      "energy"
+     ],
+     "also_areas": [
+      "Energy & Resource",
+      "Rest & Burnout"
+     ],
+     "concepts": [
+      "energy-management",
+      "autistic-burnout",
+      "special-interests-hyperfocus",
+      "sensory-processing",
+      "insistence-on-sameness",
+      "nature-and-restoration"
+     ],
+     "ids": [
+      41,
+      42,
+      43,
+      44
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Emotional awareness tools",
+   "slug": "emotional-awareness-tools",
+   "area": "Mind & Emotions",
+   "topics": [
+    {
+     "title": "Naming emotions: emotion wheel and emotion matrix",
+     "slug": "emotion-wheel-and-matrix",
+     "scope": "Ways to identify emotions when words are hard (alexithymia): emotion wheel, the arousal-by-pleasantness emotion matrix and its daily quadrant exercise, props, journaling and reading about characters.",
+     "themes": [
+      "emotional-awareness"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "alexithymia",
+      "emotional-intelligence",
+      "journaling",
+      "emotional-regulation"
+     ],
+     "ids": [
+      53,
+      54,
+      55
+     ],
+     "count": 3
+    },
+    {
+     "title": "Journaling prompts and burnout metaphors",
+     "slug": "journaling-and-burnout-metaphors",
+     "scope": "Benefits of written and art journaling with prompts on burnout emotions, sensory overload, resilience and support; community metaphors of how burnout feels and an exercise to craft one's own.",
+     "themes": [
+      "journaling",
+      "expression"
+     ],
+     "also_areas": [
+      "Rest & Burnout",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "journaling",
+      "autistic-burnout",
+      "art-therapy",
+      "self-reflection-tools"
+     ],
+     "ids": [
+      56,
+      57,
+      58
+     ],
+     "count": 3
+    },
+    {
+     "title": "Mood mandala and habit trackers",
+     "slug": "mood-mandala-and-habit-trackers",
+     "scope": "Coloring a mood mandala with an emotion color key to spot mood patterns over a month, and habit trackers for routines, motivation and accountability (including tracking stress-cycle activities).",
+     "themes": [
+      "tracking"
+     ],
+     "also_areas": [
+      "Behaviour Change, Coaching"
+     ],
+     "concepts": [
+      "self-tracking",
+      "habit-formation",
+      "emotional-intelligence",
+      "stress-cycle-completion",
+      "emotional-regulation"
+     ],
+     "ids": [
+      20,
+      59,
+      60,
+      63
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Recovery planning",
+   "slug": "recovery-planning",
+   "area": "Rest & Burnout",
+   "topics": [
+    {
+     "title": "Energy Recovery Declaration, vision board and recovery goals",
+     "slug": "recovery-declaration-vision-goals",
+     "scope": "Writing a personal recovery declaration as a compass, a self-compassionate vision board with prompts, prioritizing with the impact-vs-effort action priority matrix, and a goals worksheet across life categories.",
+     "themes": [
+      "recovery-planning",
+      "goals"
+     ],
+     "also_areas": [
+      "Behaviour Change, Coaching"
+     ],
+     "concepts": [
+      "goal-setting",
+      "autistic-burnout",
+      "self-reflection-tools",
+      "self-compassion",
+      "meaning-purpose",
+      "rest-and-recovery"
+     ],
+     "ids": [
+      67,
+      68,
+      86,
+      87,
+      88,
+      89
+     ],
+     "count": 6
+    },
+    {
+     "title": "Knowing and holding boundaries in burnout",
+     "slug": "boundaries-in-burnout",
+     "scope": "Why boundaries aid recovery, the 4 steps (self-reflection, priorities, clear assertive communication, consistency), and guiding questions and a worksheet for physical, space, relationship, work, personal-time, digital and sensory boundaries.",
+     "themes": [
+      "boundaries"
+     ],
+     "also_areas": [
+      "Relationships & Family",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "boundaries",
+      "autistic-burnout",
+      "nonviolent-communication",
+      "energy-management",
+      "sensory-processing",
+      "self-advocacy-accommodations"
+     ],
+     "ids": [
+      69,
+      70,
+      71
+     ],
+     "count": 3
+    },
+    {
+     "title": "Gradual return to activity: pace yourself plan",
+     "slug": "gradual-return-to-activity-pacing",
+     "scope": "The 3-step return-to-activity plan (list overwhelming activities, break them into small steps, pace from easier to harder), a worked example for social events, and pacing worksheets.",
+     "themes": [
+      "pacing"
+     ],
+     "also_areas": [
+      "Energy & Resource",
+      "Chronic Illness & Disability",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "pacing",
+      "autistic-burnout",
+      "rest-and-recovery",
+      "energy-management"
+     ],
+     "ids": [
+      72,
+      73,
+      74,
+      80,
+      81
+     ],
+     "count": 5
+    },
+    {
+     "title": "Thought dump technique",
+     "slug": "thought-dump-technique",
+     "scope": "Writing thoughts unfiltered to clear mental clutter, brainstorm and notice recurring stress and burnout patterns, then sorting the dump into ideas to consider and things to explore.",
+     "themes": [
+      "thought-dump"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "journaling",
+      "rumination",
+      "stress-and-anxiety",
+      "self-reflection-tools",
+      "autistic-burnout"
+     ],
+     "ids": [
+      82,
+      83,
+      84,
+      85
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Self-advocacy",
+   "slug": "self-advocacy",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Self-advocacy equation and the self-disclosure thermometer",
+     "slug": "self-advocacy-equation-disclosure",
+     "scope": "How missing accommodations, masking and people-pleasing feed burnout; barriers such as rejection sensitivity, shame and fawning; the equation self-disclosure + request = self-advocacy, the 1–10 disclosure thermometer, examples and a step-by-step exercise to write one's own script.",
+     "themes": [
+      "self-advocacy",
+      "disclosure"
+     ],
+     "also_areas": [
+      "Rest & Burnout"
+     ],
+     "concepts": [
+      "self-advocacy-accommodations",
+      "diagnosis-disclosure",
+      "masking-camouflaging",
+      "autistic-burnout",
+      "rejection-sensitivity"
+     ],
+     "ids": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      103,
+      104,
+      105
+     ],
+     "count": 11
+    },
+    {
+     "title": "Self-advocacy script library for everyday situations",
+     "slug": "self-advocacy-script-library",
+     "scope": "Ready-made request scripts for eating out, doctor visits, phone calls, social events, work meetings, educational settings and job interviews.",
+     "themes": [
+      "self-advocacy",
+      "scripts"
+     ],
+     "also_areas": [
+      "Chronic Illness & Disability"
+     ],
+     "concepts": [
+      "self-advocacy-accommodations",
+      "neurodivergent-communication",
+      "patient-advocacy",
+      "sensory-processing",
+      "workplace-inclusion"
+     ],
+     "ids": [
+      99,
+      100,
+      101,
+      102
+     ],
+     "count": 4
+    },
+    {
+     "title": "Requesting accommodations at work and school, and autistic support networks",
+     "slug": "accommodation-requests-and-resources",
+     "scope": "Reviewing accommodations during recovery (JAN; flexible hours, quiet workspace, sensory-friendly setup, email communication), a copy-ready accommodation request letter, and online autistic self-advocacy communities.",
+     "themes": [
+      "accommodations"
+     ],
+     "also_areas": [
+      "Leadership & Organizations",
+      "Chronic Illness & Disability",
+      "Rest & Burnout"
+     ],
+     "concepts": [
+      "workplace-inclusion",
+      "self-advocacy-accommodations",
+      "autistic-burnout",
+      "diagnosis-disclosure",
+      "community-belonging"
+     ],
+     "ids": [
+      106,
+      107,
+      108
+     ],
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Title page: Autistic Burnout: Toolkit, Neurodivergent Insights, Dr. Neff"
+  },
+  {
+   "id": 3,
+   "kind": "other",
+   "gist": "Table of contents: six sections from self-care resources to self-advocacy templates"
+  },
+  {
+   "id": 5,
+   "kind": "other",
+   "gist": "Part One divider: self-care resources"
+  },
+  {
+   "id": 17,
+   "kind": "other",
+   "gist": "Section title page: Complete the stress cycle"
+  },
+  {
+   "id": 27,
+   "kind": "other",
+   "gist": "Part Two divider: sensory needs"
+  },
+  {
+   "id": 45,
+   "kind": "other",
+   "gist": "Blank worksheet: my drains and sparks"
+  },
+  {
+   "id": 48,
+   "kind": "other",
+   "gist": "Blank worksheet: safe food preferences (comfort, sensory, routine stabilizers)"
+  },
+  {
+   "id": 49,
+   "kind": "other",
+   "gist": "Blank weekly meal planner template"
+  },
+  {
+   "id": 51,
+   "kind": "other",
+   "gist": "Blank worksheet: my visual and audio playlists"
+  },
+  {
+   "id": 52,
+   "kind": "other",
+   "gist": "Part Three divider: emotions and emotional awareness tools"
+  },
+  {
+   "id": 61,
+   "kind": "other",
+   "gist": "Mood mandala blank template with emotion key"
+  },
+  {
+   "id": 62,
+   "kind": "other",
+   "gist": "Mood mandala blank template with empty key to fill in"
+  },
+  {
+   "id": 64,
+   "kind": "other",
+   "gist": "Blank monthly habit tracker template"
+  },
+  {
+   "id": 65,
+   "kind": "other",
+   "gist": "Blank weekly habit tracker template: morning routine, health, self-care, evening routine"
+  },
+  {
+   "id": 66,
+   "kind": "other",
+   "gist": "Part Four divider: recovery planning guide"
+  },
+  {
+   "id": 75,
+   "kind": "other",
+   "gist": "Blank 'Activity list' worksheet page"
+  },
+  {
+   "id": 76,
+   "kind": "other",
+   "gist": "Blank 'Activity list' worksheet page (cont.)"
+  },
+  {
+   "id": 77,
+   "kind": "other",
+   "gist": "Blank 'Break activities into steps' worksheet page"
+  },
+  {
+   "id": 78,
+   "kind": "other",
+   "gist": "Blank 'Break activities into steps' worksheet page (cont.)"
+  },
+  {
+   "id": 79,
+   "kind": "other",
+   "gist": "Blank 'Break activities into steps' worksheet page (cont.)"
+  },
+  {
+   "id": 90,
+   "kind": "other",
+   "gist": "Part Five divider: Self-advocacy (Neurodivergent Insights, Dr. Neft)"
+  }
+ ]
+}

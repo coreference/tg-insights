@@ -7,6 +7,8 @@ Cross-channel domain index: every knowledge base's topics on this subject. Open 
 - `sources/tg-channels/na-balanse/notebooklm/balance-1.md` — На балансе с Катей Стрельниковой · Balance & Life Philosophy (part 1 of 2) (~9,390 words): What is balance (and is it real)
 - `sources/tg-channels/na-balanse/notebooklm/balance-2.md` — На балансе с Катей Стрельниковой · Balance & Life Philosophy (part 2 of 2) (~11,714 words): Work-life balance in practice; Women's fatigue and social expectations; Relocation and staying stable through moves
 - `sources/tg-channels/human-machine/notebooklm/happiness-meaning-rest.md` — Human Gazing Upon Machine · Happiness, Meaning and Rest (~8,344 words): Happiness, meaning and the good life; Hobbies, play and switching off
+- `sources/books/kachestvo-zhizni/notebooklm/understanding-quality-of-life.md` — Качество жизни · Understanding quality of life (~3,661 words): What quality of life is: history, critique and approaches; The WHO quality-of-life questionnaire (WHOQOL): six domains and self-check questions
+- `sources/books/kachestvo-zhizni/notebooklm/spirituality-meaning-rituals.md` — Качество жизни · Spirituality, meaning and rituals (~2,034 words): Finding meaning: VIA character strengths and the 7-values exercise; Rituals: managing emotions, productivity and social bonds
 
 ## На балансе с Катей Стрельниковой  (`na-balanse`) — domain “Balance & Life Philosophy”
 
@@ -69,6 +71,46 @@ Channel skill (adopt its persona and constraints): `sources/tg-channels/human-ma
 - Frameworks: Important-or-not rule for anything you keep postponing · Crisis inversion of the resource loop (problems -> joy vs joy -> problems) · Four criteria of a hobby · Two-question analysis of "do I need a hobby?" (counterweight vs just resting) · Writing-marathon lessons (six observations)
 - Concepts: `hobbies-and-play`, `rest-and-recovery`, `uncertainty-resilience`, `work-life-balance` · also relevant to: Rest & Burnout
 - Resources and links: 2 resources, 0 external links (section *Resources and links* of the file) · ★ Daniel Pennac — The Inalienable Rights of the Reader (slovesnik.org); Habr post on working with thinking
+
+## Качество жизни  (`kachestvo-zhizni`) — domain “Understanding quality of life”
+
+Channel skill (adopt its persona and constraints): `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+
+### What quality of life is: history, critique and approaches
+- File: `sources/books/kachestvo-zhizni/topics/understanding-quality-of-life/quality-of-life-concept-history.md` · 10 passages · pp. 4–70
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/understanding-quality-of-life.md`
+- How the book defines and frames quality of life — why the term appeared after WWII, how Lyndon Johnson brought it into politics, why medicine needed it first, the critique of it as an empty subjective notion, how different disciplines stress different factors, a three-domain integrated model, and the standard split into objective (statistical) and subjective indicators; plus the forewords' argument for focusing on controllable factors and the closing "pick three insights and act today" exercise.
+- Answers: What is quality of life and can science define it precisely? · When and why did the concept of quality of life appear? · Who first used the phrase "quality of life" in politics? · Why did doctors become interested in quality of life first? · Why do some scientists call quality of life an empty concept? · How do sociology, economics, psychology and medicine approach quality of life differently? · What are the three domains of quality of life in the integrated model? · What are examples of objective and subjective indicators of quality of life? · Why does the book focus on factors we can control rather than climate or city environment? · What does the book suggest doing after reading it?
+- Frameworks: Three-domain model of quality of life (built-in, social, economic + subjective assessment) · Two-component formula of quality of life: objective (statistical) indicators + subjective feeling · Closing exercise: pick three discoveries or tips and implement one today
+- Concepts: `quality-of-life`, `happiness-wellbeing`, `uncertainty-resilience` · also relevant to: Science & Research
+
+### The WHO quality-of-life questionnaire (WHOQOL): six domains and self-check questions
+- File: `sources/books/kachestvo-zhizni/topics/understanding-quality-of-life/whoqol-six-domains.md` · 9 passages · pp. 12–63
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/understanding-quality-of-life.md`
+- How the WHO measures the subjective side of quality of life — a 100-question survey across six broad life domains, each with its components — and the full set of sample WHO questions the book places at the start of each practice chapter for self-reflection, with the book's instruction on how to use them.
+- Answers: How does the WHO measure quality of life? · What are the six domains of the WHO quality-of-life questionnaire? · What components belong to physical health, psychological state, independence, social relations, environment and spirituality in the WHO model? · How many questions does the WHO questionnaire have and when was it developed? · What sample WHO questions can I use to check my own quality of life? · Do I need to count points when answering the WHO questions? · How is the practice part of the book «Качество жизни» structured?
+- Frameworks: WHO quality-of-life assessment — six domains of life · WHO self-check questions (six chapter questionnaires)
+- Concepts: `quality-of-life`, `self-reflection-tools`, `happiness-wellbeing`
+
+## Качество жизни  (`kachestvo-zhizni`) — domain “Spirituality, meaning and rituals”
+
+Channel skill (adopt its persona and constraints): `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+
+### Finding meaning: VIA character strengths and the 7-values exercise
+- File: `sources/books/kachestvo-zhizni/topics/spirituality-meaning-rituals/meaning-via-strengths-values.md` · 4 passages · pp. 62–65
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/spirituality-meaning-rituals.md`
+- The book's chapter on spirituality and personal beliefs. It covers belief and faith in the broad sense as a source of wellbeing, a four-question self-check on meaning, why meaning matters for happiness and health, and two ways to find meaning: aligning what you do with your top-5 VIA-IS character strengths, and the 15→7 values exercise.
+- Answers: Is the spirituality area of quality of life only about religion? · How can I check whether my personal beliefs give my life meaning? · Why does having a sense of meaning in life matter for health and happiness? · What should I do if life has no inherent meaning? · What is the VIA-IS test and how do I use its results? · How can I use my character strengths to make my work more satisfying? · How do I do the values exercise where you pick 15 values and keep 7?
+- Frameworks: Spirituality and personal beliefs questionnaire (4 questions) · Finding meaning through character strengths (VIA-IS, top-5 focus) · Values exercise (15 → 7 values, compare with your life)
+- Concepts: `meaning-purpose`, `character-strengths`, `self-reflection-tools`, `happiness-wellbeing` · also relevant to: Behaviour Change, Coaching
+
+### Rituals: managing emotions, productivity and social bonds
+- File: `sources/books/kachestvo-zhizni/topics/spirituality-meaning-rituals/rituals-emotions-bonds.md` · 2 passages · pp. 67–68
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/spirituality-meaning-rituals.md`
+- How the book defines a ritual (a repeated action that has meaning only for the people who do it, religious or secular), the three useful functions research gives rituals (managing emotions, productivity and social bonds), and its advice to notice your rituals and add pleasant repeated actions when life is uncertain.
+- Answers: What counts as a ritual if I am not religious? · Why do rituals reduce anxiety? · How can rituals help productivity and motivation? · Do shared rituals strengthen relationships even when people are apart? · What can I do to cope with uncertainty, for example after emigrating? · What are examples of everyday secular rituals?
+- Frameworks: Three functions of rituals (emotions, productivity, social bonds) · Invent your own rituals (exercise)
+- Concepts: `rituals`, `uncertainty-resilience`, `stress-and-anxiety`, `motivation`, `community-belonging` · also relevant to: Mind & Emotions
 
 ## Also relevant — topics filed under another area
 
@@ -148,4 +190,9 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - File: `sources/books/nd-friendly-dbt-workbook/topics/nd-mindfulness/identify-values-action-plan.md` · channel skill: `sources/books/nd-friendly-dbt-workbook/agent-kb/SKILL.md`
 - What values are and why knowing them helps in stressful situations, the book's reflection questions for discovering what matters to you, its full list of 18 example values, a worksheet for sorting your social, personal, political and work values, and a Value Action Plan that links each value to concrete everyday actions.
 - Concepts: `meaning-purpose`, `self-reflection-tools`, `dialectical-behavior-therapy`
+
+### Building a safe place: self-worth, autonomy, accepting company and staying sane  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/making-it-work-and-safe-place/building-a-safe-place.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's teaching on making relationships a "safe place": valuing yourself so you refuse abuse and give your partner room, checking gossip directly with the partner, keeping a separate "you", "me" and "us", tolerating the discomfort of disagreement, getting outdoors, choosing true friends over people-pleasing, keeping your own identity and community (including far-away friends and online groups), and balancing relationships, work, leisure, rest and study.
+- Concepts: `self-esteem`, `boundaries`, `self-identity`, `community-belonging`, `domestic-abuse`, `work-life-balance`
 

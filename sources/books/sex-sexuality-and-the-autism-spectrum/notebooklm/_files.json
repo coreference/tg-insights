@@ -1,0 +1,183 @@
+{
+ "channel": "Sex, Sexuality and the Autism Spectrum",
+ "slug": "sex-sexuality-and-the-autism-spectrum",
+ "kind": "book",
+ "files": [
+  {
+   "file": "autism-learning-style-and-sexuality.md",
+   "domain": "Autism, learning style and sexuality",
+   "domain_slug": "autism-learning-style-and-sexuality",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Autism, learning style and sexuality",
+   "topics": [
+    {
+     "slug": "monotropism-vs-polytropism",
+     "title": "Monotropism vs polytropism: the autistic single-attention learning style and relationships"
+    },
+    {
+     "slug": "autistic-sexuality-foundations",
+     "title": "Autistic sexuality: puberty, developmental delay, sexual rights and monotropic love"
+    }
+   ],
+   "words": 5746
+  },
+  {
+   "file": "sex-education-for-autistic-people.md",
+   "domain": "Sex education for autistic people",
+   "domain_slug": "sex-education-for-autistic-people",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Sex education for autistic people",
+   "topics": [
+    {
+     "slug": "approaches-to-autism-sex-education",
+     "title": "Approaches to sex education: structured, concrete and matched to developmental age"
+    },
+    {
+     "slug": "teacch-sex-education-levels",
+     "title": "TEACCH sex-education levels: discrimination training, hygiene, body parts and role-play"
+    }
+   ],
+   "words": 5764
+  },
+  {
+   "file": "discovering-relationships.md",
+   "domain": "Discovering relationships",
+   "domain_slug": "discovering-relationships",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Discovering relationships",
+   "topics": [
+    {
+     "slug": "purpose-of-relationships-and-readiness",
+     "title": "What relationships are for: mutuality, responsibility and readiness"
+    },
+    {
+     "slug": "dating-attraction-and-rejection",
+     "title": "Dating, attraction, flirting and coping with rejection ('freeze framing')"
+    },
+    {
+     "slug": "consent-desire-and-age-of-consent",
+     "title": "Consent, sexual desire, masturbation and the age of consent"
+    }
+   ],
+   "words": 9456
+  },
+  {
+   "file": "being-in-a-partnership.md",
+   "domain": "Being in a partnership",
+   "domain_slug": "being-in-a-partnership",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Being in a partnership",
+   "topics": [
+    {
+     "slug": "love-expectations-and-reassurance",
+     "title": "Love, expectations and reassurance in autistic partnerships"
+    },
+    {
+     "slug": "sensory-issues-and-sexual-intimacy",
+     "title": "Sensory issues, touch and sexual intimacy, including the legacy of sexual abuse"
+    },
+    {
+     "slug": "divorce-and-single-parenting",
+     "title": "When relationships end: divorce, separation and single parenting"
+    }
+   ],
+   "words": 8069
+  },
+  {
+   "file": "sexual-orientation-and-gender-identity.md",
+   "domain": "Sexual orientation and gender identity",
+   "domain_slug": "sexual-orientation-and-gender-identity",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Sexual orientation and gender identity",
+   "topics": [
+    {
+     "slug": "autistic-and-lgbt",
+     "title": "Being autistic and gay, bisexual or transgender"
+    },
+    {
+     "slug": "klein-sexual-orientation-grid",
+     "title": "Exploring orientation with the Kinsey Scale and Klein Sexual Orientation Grid"
+    }
+   ],
+   "words": 7462
+  },
+  {
+   "file": "making-it-work-and-safe-place-1.md",
+   "domain": "Making it work and maintaining a safe place",
+   "domain_slug": "making-it-work-and-safe-place",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 2,
+   "title": "Making it work and maintaining a safe place (part 1 of 2)",
+   "topics": [
+    {
+     "slug": "family-baggage-and-couple-identity",
+     "title": "Family baggage, relationship 'spring cleaning' and couple identity"
+    },
+    {
+     "slug": "building-a-safe-place",
+     "title": "Building a safe place: self-worth, autonomy, accepting company and staying sane"
+    },
+    {
+     "slug": "empathy-honesty-and-sharing",
+     "title": "Empathy, honesty and what to share with a partner"
+    }
+   ],
+   "words": 11157
+  },
+  {
+   "file": "making-it-work-and-safe-place-2.md",
+   "domain": "Making it work and maintaining a safe place",
+   "domain_slug": "making-it-work-and-safe-place",
+   "area": "Relationships & Family",
+   "part": 2,
+   "parts": 2,
+   "title": "Making it work and maintaining a safe place (part 2 of 2)",
+   "topics": [
+    {
+     "slug": "communication-and-good-arguments",
+     "title": "Communication and good arguments: processing time, 'I' statements and checking concepts"
+    },
+    {
+     "slug": "letting-go-of-the-past",
+     "title": "Letting go of the past: bad memories, the burning ritual and rebuilding"
+    },
+    {
+     "slug": "couple-activities-and-worksheets",
+     "title": "Couple activities and autism worksheets for partners"
+    }
+   ],
+   "words": 8591
+  },
+  {
+   "file": "accepting-and-celebrating-who-i-am.md",
+   "domain": "Accepting and celebrating who I am",
+   "domain_slug": "accepting-and-celebrating-who-i-am",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Accepting and celebrating who I am",
+   "topics": [
+    {
+     "slug": "authors-journey-diagnosis-and-coming-out",
+     "title": "The author's journey: misdiagnosis, coming out, medication and university accommodations"
+    },
+    {
+     "slug": "disclosure-and-self-acceptance",
+     "title": "Disclosure and self-acceptance: telling others about autism and sexuality"
+    }
+   ],
+   "words": 8980
+  }
+ ]
+}

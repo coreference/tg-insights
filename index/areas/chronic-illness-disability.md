@@ -110,3 +110,28 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - Self-care as meeting physical, emotional, social and sensory needs (with the book's full example lists), the "Regular self-care" planning page, the "A guide to my needs" worksheet for telling others how to help, and the Support & Accommodations wheel of eight life areas rated 1–5 for skills/strengths, impact on life (spoons) and support needed.
 - Concepts: `self-care`, `self-advocacy-accommodations`, `sensory-processing`, `pacing`, `self-reflection-tools`
 
+### Health basics and prevention: disability paradox, check-ups, smoking and alcohol  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Wellness, Gadgets, Longevity
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/health-prevention-checkups-smoking-alcohol.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- How the book frames physical health (the WHO definition and the "disability paradox"), a WHO quality-of-life self-check on physical health, why and when to do a preventive medical check-up, and its case for cutting down or quitting smoking and drinking — including the 14 g alcohol dose, the 7-doses-a-week low-risk limit and the tenfold risk at 21 doses.
+- Concepts: `preventive-health-screening`, `alcohol-free-living`, `smoking-cessation`, `quality-of-life`, `chronic-illness`, `longevity`
+
+### Independence: mobility, daily functioning and getting a second medical opinion  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Wellness, Gadgets, Longevity
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/independence-mobility-second-opinion.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- How the book, following WHO, defines the "level of independence" area of quality of life (mobility, managing daily tasks unaided, dependence on medication and medical care), the five self-assessment questions it asks about it, and its advice on getting a second medical opinion so that wrongly chosen treatment does not cost you your mobility.
+- Concepts: `patient-advocacy`, `quality-of-life`
+
+### Gradual return to activity: pace yourself plan  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/gradual-return-to-activity-pacing.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's three-step "План постепенного возвращения к активности" (gradual return-to-activity plan) — list the activities that were too much during burnout, break each into small manageable steps, then pace yourself from easier to harder — with the book's worked example for social events and the blank planning and pacing worksheets.
+- Concepts: `pacing`, `autistic-burnout`, `rest-and-recovery`, `energy-management`
+
+### Self-advocacy script library for everyday situations  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/self-advocacy-script-library.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's complete "Библиотека скриптов для самоадвокации" (self-advocacy script library) — 23 ready-made two-part request scripts (state the need, then ask for a specific adjustment) for eating out, doctor visits, phone calls, social events, work meetings, educational settings and job interviews, reproduced verbatim with translations.
+- Concepts: `self-advocacy-accommodations`, `neurodivergent-communication`, `patient-advocacy`, `sensory-processing`, `workplace-inclusion`
+
+### Requesting accommodations at work and school, and autistic support networks  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/accommodation-requests-and-resources.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Why burnout recovery is the moment to review which accommodations you have and which to add, four example accommodations (flexible hours, quiet workspace, sensory-friendly environment, written communication), the JAN resource, a full copy-ready accommodation request letter template, and a list of online autistic self-advocacy communities.
+- Concepts: `workplace-inclusion`, `self-advocacy-accommodations`, `autistic-burnout`, `diagnosis-disclosure`, `community-belonging`
+

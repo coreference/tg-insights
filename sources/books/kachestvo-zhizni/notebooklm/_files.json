@@ -1,0 +1,139 @@
+{
+ "channel": "Качество жизни",
+ "slug": "kachestvo-zhizni",
+ "kind": "book",
+ "files": [
+  {
+   "file": "understanding-quality-of-life.md",
+   "domain": "Understanding quality of life",
+   "domain_slug": "understanding-quality-of-life",
+   "area": "Balance & Life Philosophy",
+   "part": 1,
+   "parts": 1,
+   "title": "Understanding quality of life",
+   "topics": [
+    {
+     "slug": "quality-of-life-concept-history",
+     "title": "What quality of life is: history, critique and approaches"
+    },
+    {
+     "slug": "whoqol-six-domains",
+     "title": "The WHO quality-of-life questionnaire (WHOQOL): six domains and self-check questions"
+    }
+   ],
+   "words": 3661
+  },
+  {
+   "file": "physical-health-and-independence.md",
+   "domain": "Physical health and independence",
+   "domain_slug": "physical-health-and-independence",
+   "area": "Wellness, Gadgets, Longevity",
+   "part": 1,
+   "parts": 1,
+   "title": "Physical health and independence",
+   "topics": [
+    {
+     "slug": "health-prevention-checkups-smoking-alcohol",
+     "title": "Health basics and prevention: disability paradox, check-ups, smoking and alcohol"
+    },
+    {
+     "slug": "physical-activity-strength-balance",
+     "title": "Physical activity: WHO 150–300 minutes, strength and balance training"
+    },
+    {
+     "slug": "nutrition-energy-protein-sugar",
+     "title": "Nutrition basics: energy balance, protein, vegetables and the free-sugar limit"
+    },
+    {
+     "slug": "sleep-hygiene-and-insomnia",
+     "title": "Sleep: 7–9 hours, sleep hygiene rules and when insomnia needs a doctor"
+    },
+    {
+     "slug": "independence-mobility-second-opinion",
+     "title": "Independence: mobility, daily functioning and getting a second medical opinion"
+    }
+   ],
+   "words": 6471
+  },
+  {
+   "file": "psychological-state.md",
+   "domain": "Psychological state",
+   "domain_slug": "psychological-state",
+   "area": "Mind & Emotions",
+   "part": 1,
+   "parts": 1,
+   "title": "Psychological state",
+   "topics": [
+    {
+     "slug": "positive-negative-emotions-three-good-events",
+     "title": "Balancing emotions: savoring, the 'Three Good Events' exercise and limiting negative input"
+    },
+    {
+     "slug": "psychotherapy-and-coaching-choice",
+     "title": "Getting professional help: choosing psychotherapy (CBT, ACT) or coaching"
+    },
+    {
+     "slug": "neuroplasticity-cognitive-reserve",
+     "title": "Keeping the brain sharp: neuroplasticity and cognitive reserve"
+    }
+   ],
+   "words": 3546
+  },
+  {
+   "file": "social-ties.md",
+   "domain": "Social ties",
+   "domain_slug": "social-ties",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Social ties",
+   "topics": [
+    {
+     "slug": "relationships-friendship-volunteering",
+     "title": "Relationships, friendship and volunteering as health factors"
+    }
+   ],
+   "words": 1473
+  },
+  {
+   "file": "environment-and-money.md",
+   "domain": "Environment and money",
+   "domain_slug": "environment-and-money",
+   "area": "Wellness, Gadgets, Longevity",
+   "part": 1,
+   "parts": 1,
+   "title": "Environment and money",
+   "topics": [
+    {
+     "slug": "air-noise-home-workspace",
+     "title": "Healthy home environment: air quality, noise and a separate workspace"
+    },
+    {
+     "slug": "money-income-life-satisfaction",
+     "title": "Money, income and life satisfaction"
+    }
+   ],
+   "words": 2887
+  },
+  {
+   "file": "spirituality-meaning-rituals.md",
+   "domain": "Spirituality, meaning and rituals",
+   "domain_slug": "spirituality-meaning-rituals",
+   "area": "Balance & Life Philosophy",
+   "part": 1,
+   "parts": 1,
+   "title": "Spirituality, meaning and rituals",
+   "topics": [
+    {
+     "slug": "meaning-via-strengths-values",
+     "title": "Finding meaning: VIA character strengths and the 7-values exercise"
+    },
+    {
+     "slug": "rituals-emotions-bonds",
+     "title": "Rituals: managing emotions, productivity and social bonds"
+    }
+   ],
+   "words": 2034
+  }
+ ]
+}

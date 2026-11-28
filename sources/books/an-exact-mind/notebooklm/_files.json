@@ -1,0 +1,79 @@
+{
+ "channel": "An Exact Mind: An Artist with Asperger Syndrome",
+ "slug": "an-exact-mind",
+ "kind": "book",
+ "files": [
+  {
+   "file": "peter-myers-life-story.md",
+   "domain": "Peter Myers' life with undiagnosed Asperger syndrome",
+   "domain_slug": "peter-myers-life-story",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Peter Myers' life with undiagnosed Asperger syndrome",
+   "topics": [
+    {
+     "slug": "growing-up-undiagnosed-asperger",
+     "title": "Growing up undiagnosed: childhood, school stress and bullying"
+    },
+    {
+     "slug": "misdiagnosis-and-late-asperger-diagnosis",
+     "title": "Misdiagnosis, adult relationships and a late Asperger diagnosis"
+    }
+   ],
+   "words": 6476
+  },
+  {
+   "file": "art-of-an-exact-mind.md",
+   "domain": "Art as an autistic artist's self-expression and system",
+   "domain_slug": "art-of-an-exact-mind",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Art as an autistic artist's self-expression and system",
+   "topics": [
+    {
+     "slug": "art-as-self-therapy-and-inner-self",
+     "title": "Art as self-therapy: the hidden self, protective layers and being 'in the zone'"
+    },
+    {
+     "slug": "patterns-series-and-techniques",
+     "title": "Patterns, series and variations: how Peter's artworks are made"
+    }
+   ],
+   "words": 5513
+  },
+  {
+   "file": "cognitive-theories-of-autism.md",
+   "domain": "Cognitive theories of autism tested on an artist",
+   "domain_slug": "cognitive-theories-of-autism",
+   "area": "Neuro- & Cognitive Science",
+   "part": 1,
+   "parts": 1,
+   "title": "Cognitive theories of autism tested on an artist",
+   "topics": [
+    {
+     "slug": "autism-spectrum-and-asperger-diagnosis",
+     "title": "Autism spectrum and Asperger syndrome: the diagnostic triad, IQ and history"
+    },
+    {
+     "slug": "mindblindness-empathizing-theory",
+     "title": "Mindblindness and the empathizing theory of autism"
+    },
+    {
+     "slug": "empathizing-systemizing-theory",
+     "title": "Empathizing-systemizing (E-S) theory: the drive to systemize and its evidence"
+    },
+    {
+     "slug": "central-coherence-executive-dysfunction-tested",
+     "title": "Weak central coherence and executive dysfunction tested against Peter's art"
+    },
+    {
+     "slug": "gifts-and-difficulties-of-exact-mind",
+     "title": "Gifts and difficulties of an exact mind"
+    }
+   ],
+   "words": 12086
+  }
+ ]
+}

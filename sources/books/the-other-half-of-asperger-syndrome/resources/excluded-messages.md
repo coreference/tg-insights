@@ -1,0 +1,23 @@
+# Excluded passages (not knowledge)
+
+Front and back matter (title and copyright pages, contents, acknowledgements, divider and blank pages, indexes) and promotion are kept in `parsed/messages.jsonl` for fidelity but are not part of the knowledge files. Nothing is dropped silently — every excluded passage is listed here.
+
+- [#1] · p. 1 · **other** — Cover: title and subtitle of Aston's 2nd edition guide to partners of people on the autism spectrum · (card step)
+- [#2] · p. 2 · **promo** — Endorsement quotes from Rudy Simone, Ashley Stanford and Louise Weston praising the book · (card step)
+- [#3] · p. 3 · **promo** — List of the author's other books and related titles with ISBNs · (card step)
+- [#4] · p. 4 · **other** — Title page: publisher Jessica Kingsley, 2nd edition, foreword by Tony Attwood · (card step)
+- [#5] · p. 5 · **other** — Dedication to all who love a partner with Asperger syndrome · (card step)
+- [#6] · p. 6 · **other** — Table of contents, front matter through chapter 22 (Parts I and II) · (card step)
+- [#7] · p. 7 · **other** — Table of contents continued: chapter 23, sources of help, references, further reading, index · (card step)
+- [#9] · p. 9 · **other** — Acknowledgements thanking couples, Attwood, NAS and the author's children · (card step)
+- [#85] · p. 85 · **other** — References list (part 1) · (card step)
+- [#86] · p. 86 · **other** — References list (part 2) · (card step)
+- [#87] · p. 87 · **other** — Further reading list and author's articles · (card step)
+- [#88] · p. 88 · **other** — Index, A (acceptance of diagnosis to Asperger syndrome) · (card step)
+- [#89] · p. 89 · **other** — Index, continued (women undiagnosed to communication) · (card step)
+- [#90] · p. 90 · **other** — Index, continued (personal space to flirting) · (card step)
+- [#91] · p. 91 · **other** — Index, continued (Folstein to male partners) · (card step)
+- [#92] · p. 92 · **other** — Index, continued (Mesibov to sexual relations) · (card step)
+- [#93] · p. 93 · **other** — Index, continued (social situations to telephones) · (card step)
+- [#94] · p. 94 · **other** — Index, end (Then to written communication) · (card step)
+- [#95] · p. 95 · **promo** — Advert for Maxine Aston's book What Men with Asperger Syndrome Want to Know About Women, Dating and Relationships · (card step)

@@ -151,3 +151,38 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - How boredom feels and works in ADHD and autism (more frequent, longer, painful; agitated vs apathetic boredom), how to make boring tasks bearable through acceptance and gamification, and what research and practice say about mindfulness for ADHD, including six concrete adaptations of mindfulness practice for ADHD.
 - Concepts: `boredom`, `focus-attention`, `meditation-mindfulness`, `procrastination`, `motivation`
 
+### Warrior and hero archetypes as a teaching vehicle (berserker vs healer warrior)  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Neurodiversity
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/warrior-hero-archetypes.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- How Ron Rubio uses the warrior and hero archetypes, which his mostly male AS mentees already know from fantasy games, to build courage, discipline and integrity. Covers the berserker-to-healer warrior scale and the need to switch berserker energy on and off, the hero energy, the opening "pep talk" that sets up a trusting mentor relationship, and a case where interview clothes were reframed as a warrior's costume.
+- Concepts: `mentoring`, `martial-arts`, `motivation`, `emotional-regulation`, `self-esteem`
+
+### Getting professional help: choosing psychotherapy (CBT, ACT) or coaching  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Mind & Emotions
+- File: `sources/books/kachestvo-zhizni/topics/psychological-state/psychotherapy-and-coaching-choice.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- The book's guidance on getting professional help — the three situations in which psychotherapy is useful, which researched therapy types to choose, offline/online and free options, why therapist–client rapport matters as much as the method and why changing therapist is normal; and how coaching differs from therapy and how to check a coach (ICF certificate).
+- Concepts: `psychotherapy`, `cognitive-behavioral-therapy`, `acceptance-commitment-therapy`, `health-coaching`, `ethics-in-inner-work`
+
+### Finding meaning: VIA character strengths and the 7-values exercise  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Balance & Life Philosophy
+- File: `sources/books/kachestvo-zhizni/topics/spirituality-meaning-rituals/meaning-via-strengths-values.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- The book's chapter on spirituality and personal beliefs. It covers belief and faith in the broad sense as a source of wellbeing, a four-question self-check on meaning, why meaning matters for happiness and health, and two ways to find meaning: aligning what you do with your top-5 VIA-IS character strengths, and the 15→7 values exercise.
+- Concepts: `meaning-purpose`, `character-strengths`, `self-reflection-tools`, `happiness-wellbeing`
+
+### Mood mandala and habit trackers  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Mind & Emotions
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/emotional-awareness-tools/mood-mandala-and-habit-trackers.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- How the toolkit uses a mood mandala (a circular monthly mood tracker colored with an emotion color key) to build emotional awareness and spot mood patterns, and how its habit trackers, including a weekly tracker for stress-cycle-completing activities, support routines, motivation and accountability.
+- Concepts: `self-tracking`, `habit-formation`, `emotional-intelligence`, `stress-cycle-completion`, `emotional-regulation`
+
+### Energy Recovery Declaration, vision board and recovery goals  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/recovery-declaration-vision-goals.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- How the toolkit asks a person in autistic burnout to orient recovery — writing or drawing an "Energy Recovery Declaration" as a personal compass, building a gentle vision board from eight reflection prompts and five life areas, sorting tasks on an impact-vs-effort action priority matrix, and filling in a goals worksheet across six life categories.
+- Concepts: `goal-setting`, `autistic-burnout`, `self-reflection-tools`, `self-compassion`, `meaning-purpose`, `rest-and-recovery`
+
+### Problems with the resource model of self-control (ego depletion, glucose)  — *also relevant* · Why Self-Control Seems (but May Not Be) Limited (`why-self-control-seems-limited`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/why-self-control-seems-limited/topics/self-control-ego-depletion/resource-model-critique.md` · channel skill: `sources/books/why-self-control-seems-limited/agent-kb/SKILL.md`
+- What the strength/resource model of self-control (Baumeister and colleagues) claims — a limited inner energy that acts of restraint use up, leaving people in ego depletion — and the three problems Inzlicht, Schmeichel and Macrae raise against it: the resource is never measured directly and the glucose evidence fails to replicate, depletion is reversed by motivation, beliefs and small rewards, and a capacity-limited brake is functionally implausible; plus the glucose mouth-rinse evidence and the authors' alternative framing (motivated switching from "have-to" to "want-to" goals).
+- Concepts: `willpower`, `scientific-thinking`, `sugar-and-glucose`, `motivation`, `cognitive-effort`
+
+### The process model of self-control depletion: have-to vs want-to goals  — *also relevant* · Why Self-Control Seems (but May Not Be) Limited (`why-self-control-seems-limited`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/why-self-control-seems-limited/topics/self-control-ego-depletion/process-model-of-depletion.md` · channel skill: `sources/books/why-self-control-seems-limited/agent-kb/SKILL.md`
+- The authors' process model explains the apparent limits of self-control without any limited resource. It works at three levels: ultimate (balancing exploitation against exploration), intermediate (a trade-off between cognitive labor and cognitive leisure, where effort is aversive and fatigue is an emotion) and proximate (after effort, motivation, attention and emotion shift from have-to goals toward want-to goals). The file also covers the evidence that motivation moderates depletion, the testable predictions and the open questions.
+- Concepts: `willpower`, `cognitive-effort`, `motivation`, `fatigue`, `focus-attention`
+

@@ -1,0 +1,27 @@
+{
+ "channel": "Why Self-Control Seems (but May Not Be) Limited",
+ "slug": "why-self-control-seems-limited",
+ "kind": "book",
+ "files": [
+  {
+   "file": "self-control-ego-depletion.md",
+   "domain": "Self-control and ego depletion: from resource to process model",
+   "domain_slug": "self-control-ego-depletion",
+   "area": "Neuro- & Cognitive Science",
+   "part": 1,
+   "parts": 1,
+   "title": "Self-control and ego depletion: from resource to process model",
+   "topics": [
+    {
+     "slug": "resource-model-critique",
+     "title": "Problems with the resource model of self-control (ego depletion, glucose)"
+    },
+    {
+     "slug": "process-model-of-depletion",
+     "title": "The process model of self-control depletion: have-to vs want-to goals"
+    }
+   ],
+   "words": 6467
+  }
+ ]
+}

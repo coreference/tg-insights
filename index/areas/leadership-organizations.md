@@ -215,3 +215,18 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - What executive dysfunction is and which four neural circuits ("What", "When", "Why", "Who") it involves in ADHD; autistic inertia; the "ADHD tax" and failures of long-term planning shown through the author's own cases; why self-identification is unstable in ADHD/ASD (DMN, Salience and Executive networks); how changing environment and context helps; and the author's basic criteria for choosing a profession and work format with ADHD/ASD.
 - Concepts: `executive-function`, `brain-connectivity`, `workplace-inclusion`, `career-change`, `remote-work`, `consciousness-and-self`
 
+### Color conditioning in industry and offices: visibility, legibility, reflectance and results  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Environment & Design
+- File: `sources/books/color-psychology-and-color-therapy/topics/functional-color-and-lighting/color-conditioning-industry-offices.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- How Faber Birren defines functional color and "color conditioning" as a measurable, research-based discipline. Covers visibility and legibility rankings of colors and color pairs, the best backgrounds for reading, why bright white surroundings harm seeing, his reflectance figures for ceilings, walls, dados, floors and machines, his color choices by type of space, and the survey and government-office results he gives as proof that color pays.
+- Concepts: `lighting-ergonomics`, `healing-environments`, `employee-wellbeing`, `color-psychology`
+
+### The safety color code: hazard colors and accident reduction  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Environment & Design
+- File: `sources/books/color-psychology-and-color-therapy/topics/functional-color-and-lighting/safety-color-code.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- The safety color code Faber Birren developed with du Pont in 1944: what each color (yellow, orange, green, red, blue, white/gray/black) marks and why, how it was applied to machinery, and the accident reductions and dollar savings the book reports for wartime government plants, the U.S. Navy and the New York Transit System, plus the cash value of right lighting and color conditioning.
+- Concepts: `workplace-safety`, `lighting-ergonomics`, `color-psychology`
+
+### Requesting accommodations at work and school, and autistic support networks  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/accommodation-requests-and-resources.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Why burnout recovery is the moment to review which accommodations you have and which to add, four example accommodations (flexible hours, quiet workspace, sensory-friendly environment, written communication), the JAN resource, a full copy-ready accommodation request letter template, and a list of online autistic self-advocacy communities.
+- Concepts: `workplace-inclusion`, `self-advocacy-accommodations`, `autistic-burnout`, `diagnosis-disclosure`, `community-belonging`
+

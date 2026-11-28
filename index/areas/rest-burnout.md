@@ -10,6 +10,8 @@ Cross-channel domain index: every knowledge base's topics on this subject. Open 
 - `sources/tg-channels/deep-mind2.0/notebooklm/stress-burnout-rest-1.md` — deep mind 2.0 · Stress, Burnout & Rest (part 1 of 3) (~6,880 words): Burnout: causes, warning signs and prevention
 - `sources/tg-channels/deep-mind2.0/notebooklm/stress-burnout-rest-2.md` — deep mind 2.0 · Stress, Burnout & Rest (part 2 of 3) (~11,532 words): Rest and recovery: vacations, year-end and weekends; Measuring and managing stress load
 - `sources/tg-channels/deep-mind2.0/notebooklm/stress-burnout-rest-3.md` — deep mind 2.0 · Stress, Burnout & Rest (part 3 of 3) (~11,968 words): Critique of achievement and productivity culture
+- `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-care-and-calming.md` — Аутичное выгорание: инструменты · Self-care and calming the nervous system in autistic burnout (~7,481 words): Autistic burnout recap and how to use the toolkit; Affirmation cards for burnout recovery; Relaxation techniques: deep breathing, PMR, visualization and guided meditation; Completing the stress cycle and nervous system resets; Sensory-friendly sleep and cognitive shuffling
+- `sources/books/autistic-burnout-toolkit-ru/notebooklm/recovery-planning.md` — Аутичное выгорание: инструменты · Recovery planning (~5,576 words): Energy Recovery Declaration, vision board and recovery goals; Knowing and holding boundaries in burnout; Gradual return to activity: pace yourself plan; Thought dump technique
 
 ## На балансе с Катей Стрельниковой  (`na-balanse`) — domain “Rest & Burnout”
 
@@ -90,6 +92,87 @@ Channel skill (adopt its persona and constraints): `sources/tg-channels/deep-min
 - Frameworks: Byung-Chul Han's shift from disciplinary society to achievement society (and the three "what to do" responses) · The pushed vs walled-up door test (personal agency vs systemic constraints) · Three automatic reactions to overload and uncertainty (fight, ignore, collapse complexity) · Two processes of productivity-driven psychological fragility · Achieving from trauma vs achieving from flourishing and presence · Two post-achievism inner transitions · Prevalence estimate of nervous-system and psyche traits among working adults · Ten-minute stillness self-test · Hours-are-not-the-point test (the same number of hours can come from flight or from freedom) · The double trap of achievement culture and self-care culture · Staying in contact with the optimization tension (instead of numbing it with work or rest)
 - Concepts: `productivity-culture-critique`, `burnout`, `work-life-balance`, `meaning-purpose` · also relevant to: Balance & Life Philosophy, Society & Politics
 - Resources and links: 10 resources, 8 external links (section *Resources and links* of the file) · ★ deep mind world (web app/site); Byung-Chul Han — The Burnout Society (Общество усталости)
+
+## Аутичное выгорание: инструменты  (`autistic-burnout-toolkit-ru`) — domain “Self-care and calming the nervous system in autistic burnout”
+
+Channel skill (adopt its persona and constraints): `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+
+### Autistic burnout recap and how to use the toolkit
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/autistic-burnout-recap-and-toolkit-use.md` · 3 passages · pp. 2–6
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-care-and-calming.md`
+- What autistic burnout is according to the toolkit (a long-lasting state of global exhaustion, loss of skills and heightened sensitivity, driven by ongoing stress and masking), its three main characteristics, why self-care is central to recovery, and how to use the toolkit by trying only a few strategies to find one or two that work.
+- Answers: What is autistic burnout and how is it different from just feeling tired? · What are the three main characteristics of autistic burnout? · What causes autistic burnout and who is especially affected? · What does loss of skills in autistic burnout look like? · Why does self-care matter for recovering from autistic burnout? · Which self-care activities does the toolkit suggest for emotional recovery? · What resources does the Autistic Burnout Toolkit contain? · Should I try every strategy in the toolkit?
+- Frameworks: Three main characteristics of autistic burnout · How to use the toolkit (pick a few, aim for one or two working practices)
+- Concepts: `autistic-burnout`, `masking-camouflaging`, `self-care`, `sensory-processing`, `rest-and-recovery` · also relevant to: Neurodiversity
+
+### Affirmation cards for burnout recovery
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/burnout-affirmation-cards.md` · 6 passages · pp. 7–12
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-care-and-calming.md`
+- The book's complete set of ten printable affirmation cards for autistic burnout recovery, with the book's instructions for using them. The cards cover self-trust, letting go of guilt about needing time and solitude, worth that does not depend on productivity, accepting limits and one's own pace, and accepting one's own sensory experience.
+- Answers: What affirmations does the autistic burnout toolkit offer? · How are the affirmation cards meant to be used? · What can I tell myself when I feel guilty about needing more time or rest during burnout? · Is there an affirmation about self-worth not depending on productivity? · What affirmation helps with accepting my limits and moving at my own pace? · Are there affirmations about sensory experience and needing solitude? · What supportive words can I carry with me for hard moments in burnout?
+- Frameworks: Affirmation cards (Карточки аффирмаций) — set of 10 printable cards
+- Concepts: `self-compassion`, `self-esteem`, `autistic-burnout`, `shame`, `productivity-culture-critique`, `self-care` · also relevant to: Psychotherapy & Inner Work, Neurodiversity
+
+### Relaxation techniques: deep breathing, PMR, visualization and guided meditation
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/relaxation-breathing-pmr-visualization.md` · 4 passages · pp. 13–16
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-care-and-calming.md`
+- Four calming practices the toolkit offers for autistic burnout. They are 4-count-in / 6-count-out diaphragmatic breathing, progressive muscle relaxation from the feet up, a five-senses visualization of a calm place that ends with grounding, and guided meditations against rumination. The file gives what each one does, the full steps, and the meditations and sources the book names.
+- Answers: How does deep breathing help in autistic burnout, and what breathing pattern does the toolkit suggest? · How do I check that I am breathing with my diaphragm? · How do I do progressive muscle relaxation, and in what order do the muscle groups go? · How do I do a calming-place visualization step by step? · What music can help a visualization feel more immersive? · What should I do when my mind wanders during a visualization? · Why does the toolkit recommend guided meditation for burnout and rumination? · Which guided meditations and meditation sources does the toolkit list? · What does "completing the stress cycle" mean for breathing exercises?
+- Frameworks: Deep breathing (4 in, hold 1–2 s, 6 out) with a diaphragm check · Progressive muscle relaxation (PMR) from the feet up · Five-senses calm-place visualization with grounding · List of example guided meditations (box breathing, leaves on a stream, body scan, dropping anchor, safe place, 5 minutes of presence)
+- Concepts: `somatic-regulation`, `meditation-mindfulness`, `rumination`, `stress-and-anxiety`, `autistic-burnout` · also relevant to: Mind & Emotions, Meditation & Contemplation
+
+### Completing the stress cycle and nervous system resets
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/completing-the-stress-cycle.md` · 4 passages · pp. 18–21
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-care-and-calming.md`
+- The book's four-phase stress cycle model (stress activation, mobilization for action, removal of the stressor, body recovery that relies on safety signals), the eight ways it lists to complete the cycle, a daily 20-minute habit with a weekly habit tracker, and a 13-item menu of quick nervous-system reset ideas credited to Dr. Neff.
+- Answers: What is the stress cycle and what are its phases? · Why does stress remain in the body after the stressor is gone? · How can I complete the stress cycle? · How much time a day should I spend on completing the stress cycle? · How do I use the stress-cycle habit tracker? · What are quick ways to reset my nervous system? · Does stimming help with stress in autistic burnout? · What does the body need to finish recovering from stress?
+- Frameworks: Stress cycle (Цикл стресса) — four phases · Complete the stress cycle (Завершите цикл стресса) — eight ways · Daily 20-minute stress-cycle habit and habit tracker · Nervous system reset (Перезагрузка нервной системы) — 13 ideas
+- Concepts: `stress-cycle-completion`, `somatic-regulation`, `emotional-regulation`, `stress-and-anxiety`, `sensory-processing`, `habit-formation` · also relevant to: Mind & Emotions, Neurodiversity
+- Resources and links: 1 resources, 0 external links (section *Resources and links* of the file) · ★ Neurodivergent Insights (Dr. Megan Anna Neff) — website
+
+### Sensory-friendly sleep and cognitive shuffling
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/sensory-sleep-and-cognitive-shuffling.md` · 5 passages · pp. 22–26
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-care-and-calming.md`
+- The book's sleep-hygiene habits in four groups (routine, sleep environment, avoiding stimulants, healthy lifestyle), its sensory sleep checklist for sensory-sensitive people (darkness, sound, bedding, scent, airflow) with a prompt to build your own, and the cognitive shuffling technique for falling asleep and stopping rumination, with self-guided step-by-step instructions.
+- Answers: What sleep hygiene habits does the autistic burnout toolkit recommend? · How can a sensory-sensitive autistic person make their bedroom better for sleep? · What goes on a sensory sleep checklist? · How long before bed should I stop using screens and avoid exercise? · What is cognitive shuffling and why does it help you fall asleep? · How do I do cognitive shuffling step by step? · What should I do if stressful thoughts come back while I am trying to fall asleep? · Is there an app that guides cognitive shuffling?
+- Frameworks: Sleep hygiene — habits that help you sleep well (four groups) · Sensory sleep checklist · Build-your-own sensory sleep checklist (exercise) · Cognitive shuffling — self-guided instructions
+- Concepts: `sleep-hygiene`, `sensory-processing`, `rumination`, `autistic-burnout` · also relevant to: Sleep, Neurodiversity
+
+## Аутичное выгорание: инструменты  (`autistic-burnout-toolkit-ru`) — domain “Recovery planning”
+
+Channel skill (adopt its persona and constraints): `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+
+### Energy Recovery Declaration, vision board and recovery goals
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/recovery-declaration-vision-goals.md` · 6 passages · pp. 67–89
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/recovery-planning.md`
+- How the toolkit asks a person in autistic burnout to orient recovery — writing or drawing an "Energy Recovery Declaration" as a personal compass, building a gentle vision board from eight reflection prompts and five life areas, sorting tasks on an impact-vs-effort action priority matrix, and filling in a goals worksheet across six life categories.
+- Answers: What is an Energy Recovery Declaration and how do I write one? · What are example recovery declaration statements? · How can a vision board help during autistic burnout? · What questions should I ask myself when making a vision board for recovery? · What sections does the toolkit's vision board template have? · How does the action priority matrix work (quick wins, big projects, fill-ins, thankless tasks)? · How do I set recovery goals across life categories like boundaries, body or spirituality?
+- Frameworks: Energy Recovery Declaration (personal compass statement) · Vision board (карта желаний) with eight reflection prompts · My vision board template (five life areas) · Action Priority Matrix (impact vs effort) · Goals worksheet (six categories × what goes well / what to improve / my goals)
+- Concepts: `goal-setting`, `autistic-burnout`, `self-reflection-tools`, `self-compassion`, `meaning-purpose`, `rest-and-recovery` · also relevant to: Behaviour Change, Coaching
+
+### Knowing and holding boundaries in burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/boundaries-in-burnout.md` · 3 passages · pp. 69–71
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/recovery-planning.md`
+- Why knowing and firmly holding personal boundaries matters during autistic burnout and recovery (four benefits), the book's four steps for setting boundaries, 17 guiding questions across six life areas, and a "describe or draw your boundaries" worksheet.
+- Answers: Why are boundaries important during autistic burnout and recovery? · How do I set boundaries when I am burnt out? · What are the four steps to setting boundaries in the Autistic Burnout Toolkit? · What questions can help me figure out my boundaries at work, in relationships or online? · How do I work out my sensory boundaries? · How can I ask for personal time without feeling guilty? · What is the boundaries worksheet and how do I fill it in?
+- Frameworks: Four benefits of holding boundaries in burnout · 4 steps to setting boundaries (self-reflection, set priorities, speak clearly, consistent maintenance) · Exploring boundaries — guiding questions for six areas · Worksheet "Describe or draw your boundaries"
+- Concepts: `boundaries`, `autistic-burnout`, `nonviolent-communication`, `energy-management`, `sensory-processing`, `self-advocacy-accommodations` · also relevant to: Relationships & Family, Neurodiversity
+
+### Gradual return to activity: pace yourself plan
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/gradual-return-to-activity-pacing.md` · 5 passages · pp. 72–81
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/recovery-planning.md`
+- The book's three-step "План постепенного возвращения к активности" (gradual return-to-activity plan) — list the activities that were too much during burnout, break each into small manageable steps, then pace yourself from easier to harder — with the book's worked example for social events and the blank planning and pacing worksheets.
+- Answers: How do I go back to activities that overwhelmed me during autistic burnout? · What are the three steps of the gradual return-to-activity plan? · How can I break a hard activity like a party or networking event into smaller steps? · How fast should I return to social events after burnout? · What does a worked example of a return-to-activity plan look like? · How do I fill in the "Регулируйте темп" (pace yourself) worksheet?
+- Frameworks: Gradual return to activity plan (3 steps: list of activities, break activities into parts, pace yourself) · Worked example — returning to social events · Blank 3-step return-to-activity planning worksheet · Pace yourself worksheet (activity and steps / pace / other notes)
+- Concepts: `pacing`, `autistic-burnout`, `rest-and-recovery`, `energy-management` · also relevant to: Energy & Resource, Chronic Illness & Disability, Neurodiversity
+
+### Thought dump technique
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/thought-dump-technique.md` · 4 passages · pp. 82–85
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/recovery-planning.md`
+- The book's "thought dump" (сброс мыслей) technique — writing or drawing everything in your head without filtering, to clear mental clutter, catch ideas from the burnout workbook, notice recurring stress and burnout patterns, and then sort the dump into "ideas to consider" and a "list to explore" on the accompanying worksheets.
+- Answers: What is the thought dump technique in the autistic burnout toolkit? · How can writing my thoughts down help when my head feels overloaded during burnout? · How do I do a thought dump — what are the steps? · What should I do with the thoughts after a thought dump? · Why write thoughts without filtering or organizing them? · How can a thought dump help me notice patterns that feed stress or burnout? · What are the thought dump worksheets and how do I fill them in?
+- Frameworks: Thought dump (Сброс мыслей) — three-part worksheet method (dump → ideas to consider → list to explore)
+- Concepts: `journaling`, `rumination`, `stress-and-anxiety`, `self-reflection-tools`, `autistic-burnout` · also relevant to: Mind & Emotions
 
 ## Also relevant — topics filed under another area
 
@@ -254,4 +337,49 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - File: `sources/books/nd-friendly-dbt-workbook/topics/nd-distress-tolerance/diving-reflex-and-tipp.md` · channel skill: `sources/books/nd-friendly-dbt-workbook/agent-kb/SKILL.md`
 - How the mammalian diving reflex calms the fight-or-flight response, the two step-by-step methods for triggering it (ice-water bowl and ice pack with breath hold) with the safety reminders, and the TIPP skill — Temperature, Intense exercise, Paced breathing, Paired muscle relaxation — for quick relief from the physical effects of distress.
 - Concepts: `distress-tolerance`, `somatic-regulation`, `stress-and-anxiety`, `dialectical-behavior-therapy`, `emotional-regulation`, `trauma-and-nervous-system`
+
+### The Breath Foundation: fundamental and belly breathing scripts  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/fundamental-and-belly-breathing.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- How Ron Rubio's Pathfinder mentoring opens every session with breath awareness and small sure steps, anchors goals in the breath, counts exercises in breath cycles, uses short breathing breaks in classrooms, and teaches the scripted fundamental breathing (in through the nose, out through the mouth) and belly breathing exercises with their common errors.
+- Concepts: `somatic-regulation`, `emotional-regulation`, `stress-and-anxiety`, `goal-setting`
+
+### Balancing emotions: savoring, the 'Three Good Events' exercise and limiting negative input  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Mind & Emotions
+- File: `sources/books/kachestvo-zhizni/topics/psychological-state/positive-negative-emotions-three-good-events.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- How the book frames psychological state (after the WHO) and how to shift the balance of emotions: a self-check questionnaire, Seligman's idea that positivity is largely a choice, savoring, the "Three Good Events" journaling exercise step by step, curiosity and hobbies, limiting stress sources and distressing media, fun as a need (Mike Rucker) and physical activity for emotion regulation.
+- Concepts: `happiness-wellbeing`, `emotional-regulation`, `meditation-mindfulness`, `hobbies-and-play`, `stress-and-anxiety`, `digital-hygiene`
+
+### PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance  — *also relevant* · PCR Protocol: Plan-Cope-Recover (`pcr-protocol`) · primary area: Mind & Emotions
+- File: `sources/books/pcr-protocol/topics/pcr-stress-management/pcr-plan-cope-recover.md` · channel skill: `sources/books/pcr-protocol/agent-kb/SKILL.md`
+- The full Plan-Cope-Recover (PCR) protocol by Jennifer Williams — identify your most common stressors, plan to keep stress from accelerating into a distress peak, cope with four categories of strategies (thought-, behavior-, socioemotionally- and physiologically-based) to avoid or flatten the peak, and recover by increasing positive and reducing negative sensory, cognitive, behavioral and socioemotional stimulation — with every worksheet prompt reproduced.
+- Concepts: `stress-and-anxiety`, `distress-tolerance`, `uncertainty-resilience`, `rest-and-recovery`, `sensory-processing`, `burnout`
+
+### Discovering sensory triggers and soothing stimuli  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/sensory-triggers-and-soothing-stimuli.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Why knowing your own sensory profile protects against further autistic burnout, plus the book's full example lists and self-assessment checklists of overloading sensory triggers and of soothing sensory input, sorted by lighting, sound, smell, taste, touch, visual input, movement, proprioception, temperature, environment, people, time and clothing.
+- Concepts: `sensory-processing`, `autistic-burnout`, `self-care`
+
+### Sensory comfort tools: self-soothing kit, safe foods and comfort playlists  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/sensory-kit-safe-foods-playlists.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- How to assemble a portable five-senses sensory self-soothing kit in three steps (with the book's full list of kit item ideas), how to build a safe-food list sorted into comfort foods, sensory foods and routine stabilizers to cut decision load during burnout, and how to prepare visual and audio playlists that act as "comfort blankets" during sensory overload.
+- Concepts: `sensory-processing`, `executive-function`, `insistence-on-sameness`, `self-care`, `autistic-burnout`
+
+### Energy sparks and energy drains  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/energy-sparks-and-drains.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's model of energy sparks (things that add energy to your "energy bank account") and energy drains (things that quietly take it away) in autistic burnout, with its full lists of spark sources, spark examples and drain examples.
+- Concepts: `energy-management`, `autistic-burnout`, `special-interests-hyperfocus`, `sensory-processing`, `insistence-on-sameness`, `nature-and-restoration`
+
+### Journaling prompts and burnout metaphors  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Mind & Emotions
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/emotional-awareness-tools/journaling-and-burnout-metaphors.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Why keeping a journal (written or art) helps when feelings are hard to put into words, five starter prompts about emotions in burnout and recovery, five community metaphors for how autistic burnout feels, and an exercise to create your own metaphor.
+- Concepts: `journaling`, `autistic-burnout`, `art-therapy`, `self-reflection-tools`
+
+### Self-advocacy equation and the self-disclosure thermometer  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/self-advocacy-equation-disclosure.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- How a lack of accommodations and the difficulty of self-advocacy feed autistic burnout, why self-advocacy is hard for neurodivergent people, and the book's tool for doing it — the equation self-disclosure + request = self-advocacy, the 1–10 autistic self-disclosure thermometer, two worked examples and a four-step exercise for writing your own self-advocacy script.
+- Concepts: `self-advocacy-accommodations`, `diagnosis-disclosure`, `masking-camouflaging`, `autistic-burnout`, `rejection-sensitivity`
+
+### Requesting accommodations at work and school, and autistic support networks  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/accommodation-requests-and-resources.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Why burnout recovery is the moment to review which accommodations you have and which to add, four example accommodations (flexible hours, quiet workspace, sensory-friendly environment, written communication), the JAN resource, a full copy-ready accommodation request letter template, and a list of online autistic self-advocacy communities.
+- Concepts: `workplace-inclusion`, `self-advocacy-accommodations`, `autistic-burnout`, `diagnosis-disclosure`, `community-belonging`
 

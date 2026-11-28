@@ -54,6 +54,90 @@
    "kb_dir": "sources/books/nd-friendly-dbt-workbook",
    "added": "2026-11-23 19:16:35",
    "kind": "book"
+  },
+  {
+   "slug": "color-psychology-and-color-therapy",
+   "title": "Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life",
+   "kb_dir": "sources/books/color-psychology-and-color-therapy",
+   "added": "2026-11-28 00:22:17",
+   "kind": "book"
+  },
+  {
+   "slug": "mind-body-techniques-for-aspergers",
+   "title": "Mind/Body Techniques for Asperger's Syndrome",
+   "kb_dir": "sources/books/mind-body-techniques-for-aspergers",
+   "added": "2026-11-28 00:22:22",
+   "kind": "book"
+  },
+  {
+   "slug": "sex-sexuality-and-the-autism-spectrum",
+   "title": "Sex, Sexuality and the Autism Spectrum",
+   "kb_dir": "sources/books/sex-sexuality-and-the-autism-spectrum",
+   "added": "2026-11-28 00:22:26",
+   "kind": "book"
+  },
+  {
+   "slug": "the-asperger-love-guide",
+   "title": "The Asperger Love Guide",
+   "kb_dir": "sources/books/the-asperger-love-guide",
+   "added": "2026-11-28 00:22:30",
+   "kind": "book"
+  },
+  {
+   "slug": "an-exact-mind",
+   "title": "An Exact Mind: An Artist with Asperger Syndrome",
+   "kb_dir": "sources/books/an-exact-mind",
+   "added": "2026-11-28 00:22:42",
+   "kind": "book"
+  },
+  {
+   "slug": "kachestvo-zhizni",
+   "title": "Качество жизни",
+   "kb_dir": "sources/books/kachestvo-zhizni",
+   "added": "2026-11-28 00:22:44",
+   "kind": "book"
+  },
+  {
+   "slug": "the-asperger-couples-workbook",
+   "title": "The Asperger Couple's Workbook",
+   "kb_dir": "sources/books/the-asperger-couples-workbook",
+   "added": "2026-11-28 00:22:48",
+   "kind": "book"
+  },
+  {
+   "slug": "the-other-half-of-asperger-syndrome",
+   "title": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "kb_dir": "sources/books/the-other-half-of-asperger-syndrome",
+   "added": "2026-11-28 00:22:53",
+   "kind": "book"
+  },
+  {
+   "slug": "pcr-protocol",
+   "title": "PCR Protocol: Plan-Cope-Recover",
+   "kb_dir": "sources/books/pcr-protocol",
+   "added": "2026-11-28 00:22:55",
+   "kind": "book"
+  },
+  {
+   "slug": "autistic-burnout-toolkit-ru",
+   "title": "Аутичное выгорание: инструменты",
+   "kb_dir": "sources/books/autistic-burnout-toolkit-ru",
+   "added": "2026-11-28 00:23:22",
+   "kind": "book"
+  },
+  {
+   "slug": "why-self-control-seems-limited",
+   "title": "Why Self-Control Seems (but May Not Be) Limited",
+   "kb_dir": "sources/books/why-self-control-seems-limited",
+   "added": "2026-11-28 00:23:31",
+   "kind": "book"
+  },
+  {
+   "slug": "strategii-maskinga",
+   "title": "Стратегии маскинга (камуфляжа)",
+   "kb_dir": "sources/books/strategii-maskinga",
+   "added": "2026-11-28 00:23:34",
+   "kind": "book"
   }
  ]
 }

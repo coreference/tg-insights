@@ -1,0 +1,20 @@
+# Asperger's syndrome and relationships: the reality — routing table (The Asperger Love Guide)
+
+Pick every topic whose *Answers* or *Frameworks* match the request, then read its reference file in full.
+
+## Love is possible with Asperger's: myths, attraction science and the right to be different
+- File: `../references/as-and-relationships-reality--love-possible-with-asperger.md` · 9 passages · p. ix – p. 21
+- Light version (NotebookLM study text, whole domain part): `notebooklm/as-and-relationships-reality.md` in the book folder
+- Why the book holds that adults with Asperger's syndrome can have happy, successful relationships. Covers Luke Beardon's foreword on difference and society's duty, the book's aims and terminology, the merits of staying single, the biochemistry of attraction, the right not to follow majority norms, perceived versus real barriers, learning social rules intellectually, and the advantages of Aspie–Aspie couples.
+- Answers: Can adults with Asperger's syndrome have successful romantic relationships? · What is The Asperger Love Guide for, and who is it written for? · Is it okay to stay single or celibate if I have AS, and what are the wrong reasons to be in a relationship? · What does science say about how attraction and love work? · Are my odd mannerisms, monotone voice or nerdy interests really barriers to dating? · Why do many Aspies start relationships later than others? · Can social rules be learned intellectually instead of innately? · What are the advantages of a relationship between two people with AS? · What do the terms Aspie, NT, ASD and stims mean in this book?
+- Frameworks: Terminology used in this guide (six terms) · Three stages of attraction (lust, attraction/love, attachment) · Two types of person (majority vs individual preferences) · Perceived problems that are not necessarily barriers (six items)
+- Concepts (cross-channel tags): neurodiversity, romantic-love, relationships-family, stigma-and-acceptance, dating-and-courtship, conformity · also relevant to areas: Relationships & Family
+
+## The AS characteristics table: how autistic traits affect a partner and how to manage each
+- File: `../references/as-and-relationships-reality--as-traits-and-partner-management.md` · 13 passages · pp. 8–20
+- Light version (NotebookLM study text, whole domain part): `notebooklm/as-and-relationships-reality.md` in the book folder
+- The book's 33-row table of Asperger's syndrome (AS) characteristics, each paired with the way a partner may misread or be affected by it ("Possible Outcome") and the practical compromise the authors recommend ("Managing Outcome"), preceded by the key premise that autistic behaviour is not driven by emotion and must not be read as a statement about the partner.
+- Answers: Why does my partner think I don't love them when I avoid hugs or go off on my own? · Is autism caused by emotions, and why does that matter for a relationship? · How can a person with Asperger's handle eye contact with a partner? · What should I do if my AS partner seems self-absorbed or shuts me out? · How do couples handle stims, rituals and obsessive routines in a relationship with AS? · How can an Aspie keep up self-care and appearance without the partner nagging? · What do the authors advise about lying, over-dependency or over-independence in an AS relationship? · How should food sensitivities, touch frequency and personal space be negotiated? · What help do the authors recommend for depression, anxiety, hyperactivity or trouble going out? · How should an AS person approach employment and telling employers about AS?
+- Frameworks: The AS Characteristics table (AS Characteristics → Possible Outcome → Managing Outcome), 33 rows · Autism-and-emotion premise (two examples of behaviour misread as emotion)
+- Concepts (cross-channel tags): sensory-processing, relationships-family, neurodivergent-communication, self-advocacy-accommodations, rituals, stress-and-anxiety · also relevant to areas: Relationships & Family, Psychiatry & Mental Health
+

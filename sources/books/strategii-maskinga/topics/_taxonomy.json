@@ -1,0 +1,60 @@
+{
+ "domains": [
+  {
+   "domain": "Camouflaging and neurodivergent social differences: self-assessment workbook",
+   "slug": "camouflaging-self-assessment",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Camouflaging strategies checklist: compensation, masking and assimilation (Part A)",
+     "slug": "camouflaging-strategies-checklist",
+     "scope": "Self-assessment of the three camouflaging strategy types (compensation via scripts, mimicry and learning from media; masking via monitoring body language, eye contact and impression management; assimilation via pretending to be 'normal' and performing) and a reflection exercise on one trait's origins, past benefits, costs and when it is not needed.",
+     "themes": [
+      "masking-camouflaging"
+     ],
+     "also_areas": [
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "masking-camouflaging",
+      "self-reflection-tools",
+      "neurodiversity",
+      "neurodivergent-communication"
+     ],
+     "ids": [
+      1,
+      2,
+      3
+     ],
+     "count": 3
+    },
+    {
+     "title": "Neurodivergent social differences checklist and respectful self-talk (Part B)",
+     "slug": "neurodivergent-social-differences-checklist",
+     "scope": "Checklist of common neurodivergent social differences (one-on-one preference, small friend circle, conversation style, interrupting, social fatigue, touch aversion, need for solitude and processing time, special interests, atypical humour, small-talk difficulty) and an exercise to examine outward and inward coping and reframe self-talk with self-compassion.",
+     "themes": [
+      "neurodivergent-social-differences"
+     ],
+     "also_areas": [
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "neurodivergent-communication",
+      "masking-camouflaging",
+      "self-compassion",
+      "self-reflection-tools",
+      "special-interests-hyperfocus",
+      "sensory-processing"
+     ],
+     "ids": [
+      4,
+      5,
+      6
+     ],
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "excluded": []
+}

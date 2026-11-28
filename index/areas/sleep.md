@@ -100,3 +100,13 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - Which physical conditions research links to autism (GI problems, food allergies, hypermobility/hEDS, POTS, menstrual problems, fibromyalgia via central sensitization, eight kinds of sleep disorders and their causes), what a 2026 Edinburgh study found about autistic people with hypermobility, why supplements do not cure autism, how melatonin shifted delayed sleep phase in adults with ADHD, and what research says about ADHD in perimenopause.
 - Concepts: `ehlers-danlos-hypermobility`, `sleep-hygiene`, `circadian-rhythm`, `supplements`, `womens-health`, `chronic-pain`
 
+### Sleep: 7–9 hours, sleep hygiene rules and when insomnia needs a doctor  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Wellness, Gadgets, Longevity
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/sleep-hygiene-and-insomnia.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- Why sleep is active maintenance work for the brain and body (rewiring neurons, clearing waste, rebalancing hormones) and needs 7–9 hours; the book's sleep-improvement rules (regularity first, a calm wind-down, no afternoon coffee, a dark cool bedroom, daylight in the morning); and the strict criteria for insomnia, when to see a somnologist or psychiatrist and why it is treated together with depression and anxiety.
+- Concepts: `sleep-hygiene`, `brain-health`, `circadian-rhythm`, `caffeine`, `stress-and-anxiety`
+
+### Sensory-friendly sleep and cognitive shuffling  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/sensory-sleep-and-cognitive-shuffling.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's sleep-hygiene habits in four groups (routine, sleep environment, avoiding stimulants, healthy lifestyle), its sensory sleep checklist for sensory-sensitive people (darkness, sound, bedding, scent, airflow) with a prompt to build your own, and the cognitive shuffling technique for falling asleep and stopping rumination, with self-guided step-by-step instructions.
+- Concepts: `sleep-hygiene`, `sensory-processing`, `rumination`, `autistic-burnout`
+

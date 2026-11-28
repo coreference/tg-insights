@@ -392,3 +392,63 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - The book's neurodivergent reworking of two DBT skills — Check the Facts, which checks needs first and then asks whether your response (not your emotion) fits the facts and is helpful, with a decision flowchart; and Act Intentionally, the author's renaming of Act Opposite, with lists of intentional actions for anger/frustration, loneliness/sadness and fear/anxiety — plus the emotional regulation summary reflection.
 - Concepts: `emotional-regulation`, `dialectical-behavior-therapy`, `stress-and-anxiety`
 
+### The Pathfinder holistic mind/body model for Asperger's and autism  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Neurodiversity
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/pathfinder-holistic-model.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- What the Pathfinder holistic mind/body model is, who it is for, and why Ron Rubio (backed by the forewords of psychologists Irene Brody and Anthony Castrogiovanni) holds that autistic/AS clients need a direct, nonverbal, relationship-based, whole-person approach: the sacred "point of contact" and trust, the mentor as a path of service, the question "What is sacred and holy to you?", and a holistic intake that looks far beyond the diagnosis.
+- Concepts: `neurodiversity`, `mentoring`, `embodiment`, `neurodivergent-communication`, `self-esteem`, `martial-arts`
+
+### 'Clear vase' visualization for a fragmented self-image and trauma  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/clear-vase-visualization.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's three-step foundation (focus on the breath → clear the mind → accomplish what you want), his holistic view of the client as a whole person, and the complete 25-step "Clear vase" body misogi script, a guided visualization in which a transparent body-shaped vase is filled with a healing colored liquid to counter the fragmented self-image left by injury, surgery, abuse, bullying-related trauma and ASD.
+- Concepts: `guided-visualization`, `self-identity`, `trauma-and-nervous-system`, `embodiment`, `self-esteem`
+
+### Sensory issues, touch and sexual intimacy, including the legacy of sexual abuse  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/being-in-a-partnership/sensory-issues-and-sexual-intimacy.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- How differing needs for touch and sensory input shape sexual intimacy for autistic people and their partners, how childhood sexual abuse can affect later sexual life, practical ways to raise touch thresholds and explain sensory needs (touch, voice, smell, jewellery, textures), how to think about unusual turn-ons, and two discussion tools — the Trust and Sexuality worksheet and the Sensory Profile Discussion Sheet.
+- Concepts: `sensory-processing`, `sexuality-and-intimacy`, `sexual-abuse`, `neurodiverse-relationships`, `neurodivergent-communication`
+
+### Exploring orientation with the Kinsey Scale and Klein Sexual Orientation Grid  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/sexual-orientation-and-gender-identity/klein-sexual-orientation-grid.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- The book's Appendix 3 reproduces Ben Roe's Sexual Orientation Worksheet, built on the Klein Sexual Orientation Grid (a refinement of the Kinsey Scale). It gives the grid's seven variables, its two 7-point scales, instructions for rating each variable for past, present and ideal, and the reflection and group-discussion prompts that show orientation as multi-dimensional and fluid.
+- Concepts: `sexual-orientation-gender-identity`, `self-reflection-tools`, `self-identity`, `sex-education`
+
+### Letting go of the past: bad memories, the burning ritual and rebuilding  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/making-it-work-and-safe-place/letting-go-of-the-past.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's approach to letting go of hurtful past events and rebuilding afterwards. It covers clearing emotional "clutter" one corner at a time, starving bad memories, redirecting or reframing thoughts, writing down and burning a record of past injustices, choosing scars over festering sores, turning a loss into a gain (the parrot-and-earring story), and why getting out of chronic depression takes other people.
+- Concepts: `rumination`, `rituals`, `journaling`, `post-traumatic-growth`, `depression`, `emotional-regulation`
+
+### Art as self-therapy: the hidden self, protective layers and being 'in the zone'  — *also relevant* · An Exact Mind: An Artist with Asperger Syndrome (`an-exact-mind`) · primary area: Neurodiversity
+- File: `sources/books/an-exact-mind/topics/art-of-an-exact-mind/art-as-self-therapy-and-inner-self.md` · channel skill: `sources/books/an-exact-mind/agent-kb/SKILL.md`
+- Peter Myers' own captions on what drawing means to him — a self-initiated therapy that helped him through clinical depression, a "self with self" connection that brings wholeness and peace, a way of being "in the zone" through dots and lines — and the recurring visual vocabulary he uses for a hidden core self (central core, multi-layered walls, portal, dormant tree, maze with a steel sentinel façade, protective "Waall").
+- Concepts: `art-therapy`, `self-identity`, `masking-camouflaging`, `depression`, `special-interests-hyperfocus`
+
+### Getting professional help: choosing psychotherapy (CBT, ACT) or coaching  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Mind & Emotions
+- File: `sources/books/kachestvo-zhizni/topics/psychological-state/psychotherapy-and-coaching-choice.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- The book's guidance on getting professional help — the three situations in which psychotherapy is useful, which researched therapy types to choose, offline/online and free options, why therapist–client rapport matters as much as the method and why changing therapist is normal; and how coaching differs from therapy and how to check a coach (ICF certificate).
+- Concepts: `psychotherapy`, `cognitive-behavioral-therapy`, `acceptance-commitment-therapy`, `health-coaching`, `ethics-in-inner-work`
+
+### Seeking an adult Asperger diagnosis and specialist couples counselling  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Neurodiversity
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/diagnosis-and-help/seeking-adult-asperger-diagnosis.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- How Maxine Aston advises a couple to approach an adult Asperger syndrome (ASD) assessment: whose decision it is, why awareness and acceptance matter more than the formal label, what denial does to the relationship, the practical route from GP to a specialist assessment based on developmental history, how each partner may react to a positive diagnosis, and why couples counselling tends to fail unless the counsellor recognises AS.
+- Concepts: `psychiatric-diagnosis`, `neurodiverse-relationships`, `psychotherapy`, `patient-advocacy`
+
+### Empathy, reciprocity and deciding whether to stay together  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- How Maxine Aston explains the Asperger partner's lack of empathy (as distinct from sympathy) and lack of reciprocity, how non-Asperger (NT) partners cope by keeping realistic expectations and externalising blame onto the syndrome, the positives of AS partners, the risk of losing one's sense of self, self-help routes, how to approach the stay-or-leave decision, and a list of sources of help.
+- Concepts: `empathy`, `double-empathy`, `neurodiverse-relationships`, `self-care`, `self-identity`
+
+### Affirmation cards for burnout recovery  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/burnout-affirmation-cards.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's complete set of ten printable affirmation cards for autistic burnout recovery, with the book's instructions for using them. The cards cover self-trust, letting go of guilt about needing time and solitude, worth that does not depend on productivity, accepting limits and one's own pace, and accepting one's own sensory experience.
+- Concepts: `self-compassion`, `self-esteem`, `autistic-burnout`, `shame`, `productivity-culture-critique`, `self-care`
+
+### Camouflaging strategies checklist: compensation, masking and assimilation (Part A)  — *also relevant* · Стратегии маскинга (камуфляжа) (`strategii-maskinga`) · primary area: Neurodiversity
+- File: `sources/books/strategii-maskinga/topics/camouflaging-self-assessment/camouflaging-strategies-checklist.md` · channel skill: `sources/books/strategii-maskinga/agent-kb/SKILL.md`
+- The workbook's Part A self-assessment checklist sorts camouflaging signs into three groups: compensation (8 signs), masking (7 signs) and assimilation (8 signs), each with an "Other" line. It is followed by a five-question reflection exercise on where one chosen trait came from, how it helped, what it cost and when it was not needed.
+- Concepts: `masking-camouflaging`, `self-reflection-tools`, `neurodiversity`, `neurodivergent-communication`
+
+### Neurodivergent social differences checklist and respectful self-talk (Part B)  — *also relevant* · Стратегии маскинга (камуфляжа) (`strategii-maskinga`) · primary area: Neurodiversity
+- File: `sources/books/strategii-maskinga/topics/camouflaging-self-assessment/neurodivergent-social-differences-checklist.md` · channel skill: `sources/books/strategii-maskinga/agent-kb/SKILL.md`
+- The full Part B checklist of common neurodivergent social differences (30 tick-box traits plus an "Other" line) used to spot where one's social style departs from neurotypical norms, and the four-question exercise that follows it, which looks at how you cope with one key difference outwardly and inwardly and asks how to make your self-talk more respectful of your own way of thinking.
+- Concepts: `neurodivergent-communication`, `masking-camouflaging`, `self-compassion`, `self-reflection-tools`, `special-interests-hyperfocus`, `sensory-processing`
+

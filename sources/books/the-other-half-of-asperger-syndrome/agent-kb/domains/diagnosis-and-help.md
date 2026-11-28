@@ -1,0 +1,20 @@
+# Diagnosis and professional help — routing table (The Other Half of Asperger Syndrome (Autism Spectrum Disorder))
+
+Pick every topic whose *Answers* or *Frameworks* match the request, then read its reference file in full.
+
+## Seeking an adult Asperger diagnosis and specialist couples counselling
+- File: `../references/diagnosis-and-help--seeking-adult-asperger-diagnosis.md` · 4 passages · pp. 28–38
+- Light version (NotebookLM study text, whole domain part): `notebooklm/diagnosis-and-help.md` in the book folder
+- How Maxine Aston advises a couple to approach an adult Asperger syndrome (ASD) assessment: whose decision it is, why awareness and acceptance matter more than the formal label, what denial does to the relationship, the practical route from GP to a specialist assessment based on developmental history, how each partner may react to a positive diagnosis, and why couples counselling tends to fail unless the counsellor recognises AS.
+- Answers: Who should decide whether an adult gets assessed for Asperger syndrome? · Should I push my partner to get an Asperger diagnosis? · Does a couple need a formal diagnosis to improve the relationship? · What happens to a relationship when the partner with Asperger syndrome is in denial? · How do we get referred for an adult Asperger assessment? · What will the clinician ask about during an adult Asperger assessment? · Why should both partners attend the GP visit and the assessment together? · How might each partner react to a positive diagnosis? · Why does ordinary couples counselling often fail when one partner has Asperger syndrome? · What should a couples counsellor do if they suspect Asperger syndrome?
+- Frameworks: The route to an adult diagnosis (decision → referral → assessment → positive diagnosis) · Awareness followed by acceptance as the first step · Information a clinician gathers for an adult AS diagnosis (developmental history checklist) · Counsellor's role when AS is suspected (recognise, signpost, refer, resume counselling)
+- Concepts (cross-channel tags): psychiatric-diagnosis, neurodiverse-relationships, psychotherapy, patient-advocacy · also relevant to areas: Psychotherapy & Inner Work, Relationships & Family, Psychiatry & Mental Health
+
+## After the diagnosis: acceptance, loss, anger and hope for the couple
+- File: `../references/diagnosis-and-help--after-asperger-diagnosis.md` · 3 passages · pp. 30–32
+- Light version (NotebookLM study text, whole domain part): `notebooklm/diagnosis-and-help.md` in the book folder
+- What Maxine Aston says happens emotionally after a partner is diagnosed with Asperger syndrome: taking time to accept it, explaining it to others with the dyslexia comparison, the non-AS partner's relief, exhaustion, loss and anger, why big decisions should wait until the anger has passed, and how the diagnosis lets past hurts be read differently, with realistic hope.
+- Answers: What should a couple do right after an Asperger syndrome diagnosis? · How do I explain Asperger syndrome to family and friends? · Why do I feel grief or loss after my partner was diagnosed with Asperger syndrome? · Is it normal to feel angry after my partner's AS diagnosis, and what should I do with it? · Should I leave my partner with Asperger syndrome now that I know? · How can I get comfort from a partner with AS who does not notice I need it? · What good can come from an Asperger syndrome diagnosis for the non-AS partner? · Can a relationship where one partner has Asperger syndrome succeed?
+- Frameworks: Dyslexia comparison for explaining Asperger syndrome to others · Telling your partner how you feel after the diagnosis (non-judgmental, direct, quiet time) · The explicit hug agreement · Wait until the anger burns out before deciding · Two positive pieces of information a diagnosis gives the non-AS partner
+- Concepts (cross-channel tags): neurodiverse-relationships, grief-and-loss, diagnosis-disclosure, stigma-and-acceptance, emotional-intelligence · also relevant to areas: Relationships & Family, Mind & Emotions
+

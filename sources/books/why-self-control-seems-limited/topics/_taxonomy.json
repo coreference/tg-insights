@@ -1,0 +1,76 @@
+{
+ "domains": [
+  {
+   "domain": "Self-control and ego depletion: from resource to process model",
+   "slug": "self-control-ego-depletion",
+   "area": "Neuro- & Cognitive Science",
+   "topics": [
+    {
+     "title": "Problems with the resource model of self-control (ego depletion, glucose)",
+     "slug": "resource-model-critique",
+     "scope": "What the strength/resource model of self-control claims, and the three problems with it: no measurable resource and failed glucose replications, depletion reversed by motivation, beliefs and rewards, and functional implausibility; the glucose mouth-rinse evidence.",
+     "themes": [
+      "ego-depletion",
+      "resource-model"
+     ],
+     "also_areas": [
+      "Science & Research",
+      "Behaviour Change, Coaching"
+     ],
+     "concepts": [
+      "willpower",
+      "scientific-thinking",
+      "sugar-and-glucose",
+      "motivation",
+      "cognitive-effort"
+     ],
+     "ids": [
+      1,
+      2
+     ],
+     "count": 2
+    },
+    {
+     "title": "The process model of self-control depletion: have-to vs want-to goals",
+     "slug": "process-model-of-depletion",
+     "scope": "The motivational alternative to ego depletion at three levels — ultimate (exploitation vs exploration), intermediate (labor/leisure trade-off, effort as aversive, fatigue as an emotion) and proximate (shift from have-to to want-to goals and from willingness, not ability) — plus the evidence that motivation moderates depletion and open questions.",
+     "themes": [
+      "process-model",
+      "motivation-shift",
+      "mental-fatigue"
+     ],
+     "also_areas": [
+      "Behaviour Change, Coaching",
+      "Energy & Resource"
+     ],
+     "concepts": [
+      "willpower",
+      "cognitive-effort",
+      "motivation",
+      "fatigue",
+      "focus-attention"
+     ],
+     "ids": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "count": 4
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 6,
+   "kind": "other",
+   "gist": "Reference list, items 2-60."
+  },
+  {
+   "id": 7,
+   "kind": "other",
+   "gist": "Reference list, items 61-85."
+  }
+ ]
+}

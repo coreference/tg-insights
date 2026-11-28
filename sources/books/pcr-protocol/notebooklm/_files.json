@@ -1,0 +1,23 @@
+{
+ "channel": "PCR Protocol: Plan-Cope-Recover",
+ "slug": "pcr-protocol",
+ "kind": "book",
+ "files": [
+  {
+   "file": "pcr-stress-management.md",
+   "domain": "Managing stress peaks with the PCR protocol",
+   "domain_slug": "pcr-stress-management",
+   "area": "Mind & Emotions",
+   "part": 1,
+   "parts": 1,
+   "title": "Managing stress peaks with the PCR protocol",
+   "topics": [
+    {
+     "slug": "pcr-plan-cope-recover",
+     "title": "PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance"
+    }
+   ],
+   "words": 1718
+  }
+ ]
+}

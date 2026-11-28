@@ -1,0 +1,470 @@
+{
+ "domains": [
+  {
+   "domain": "Asperger's syndrome and relationships: the reality",
+   "slug": "as-and-relationships-reality",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Love is possible with Asperger's: myths, attraction science and the right to be different",
+     "slug": "love-possible-with-asperger",
+     "scope": "Why adults with AS can have successful relationships: foreword and aims of the book, merits of staying single, the biochemistry of attraction, freedom from majority norms, perceived vs real barriers, learning social rules intellectually, and Aspie–Aspie couples.",
+     "themes": [
+      "myths",
+      "attraction",
+      "individuality",
+      "aspie-aspie relationships"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "neurodiversity",
+      "romantic-love",
+      "relationships-family",
+      "stigma-and-acceptance",
+      "dating-and-courtship",
+      "conformity"
+     ],
+     "ids": [
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      32
+     ],
+     "count": 9
+    },
+    {
+     "title": "The AS characteristics table: how autistic traits affect a partner and how to manage each",
+     "slug": "as-traits-and-partner-management",
+     "scope": "The book's trait-by-trait table: affection and touch aversion, anger, anxiety, eye contact, resistance to change, dependency, sensitivities, self-absorption, stims, rituals, self-care, time and space — each with its effect on a partner and practical compromises.",
+     "themes": [
+      "autistic traits",
+      "sensory",
+      "compromise",
+      "partner impact"
+     ],
+     "also_areas": [
+      "Relationships & Family",
+      "Psychiatry & Mental Health"
+     ],
+     "concepts": [
+      "sensory-processing",
+      "relationships-family",
+      "neurodivergent-communication",
+      "self-advocacy-accommodations",
+      "rituals",
+      "stress-and-anxiety"
+     ],
+     "ids": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "count": 13
+    }
+   ]
+  },
+  {
+   "domain": "You first: readiness for a relationship",
+   "slug": "you-first-readiness",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Accepting your AS, self-knowledge and building self-esteem",
+     "slug": "accepting-as-and-self-esteem",
+     "scope": "Getting secure in yourself before dating: accepting a diagnosis as a grieving process, learning about AS without over-analysing, causes and signs of low self-esteem, Aspie strengths, counselling and social-skills practice, interest groups, authenticity and taking responsibility.",
+     "themes": [
+      "self-acceptance",
+      "self-esteem",
+      "diagnosis",
+      "authenticity"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "self-esteem",
+      "neurodiversity",
+      "psychiatric-diagnosis",
+      "grief-and-loss",
+      "stigma-and-acceptance",
+      "community-belonging"
+     ],
+     "ids": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+     ],
+     "count": 7
+    },
+    {
+     "title": "Special interests without monologues, emotional baggage and dating appearance",
+     "slug": "special-interests-baggage-appearance",
+     "scope": "Sharing special interests while avoiding monologues and turn-taking problems, not revealing past bullying too soon, the unwritten rules of appearance for women and men on dates, and avoiding desperation by being happy in yourself.",
+     "themes": [
+      "special interests",
+      "conversation",
+      "appearance",
+      "neediness"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "special-interests-hyperfocus",
+      "neurodivergent-communication",
+      "dating-and-courtship",
+      "self-esteem"
+     ],
+     "ids": [
+      41,
+      42,
+      43,
+      44
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Seeking, finding and dating someone",
+   "slug": "seeking-and-dating",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Disclosing AS, choosing a partner and where to meet someone",
+     "slug": "disclosure-choosing-meeting",
+     "scope": "When and how to disclose AS to a partner, choosing someone you genuinely like, friendship as a basis for romance, approaching someone without chat-up lines, and pros and cons of nights out, work, friends, shared interests, agencies, online and speed dating, with internet safety.",
+     "themes": [
+      "disclosure",
+      "approaching",
+      "where to meet",
+      "online dating"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "dating-and-courtship",
+      "diagnosis-disclosure",
+      "romantic-love",
+      "sensory-processing"
+     ],
+     "ids": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ],
+     "count": 6
+    },
+    {
+     "title": "The first dates: planning, conversation, flirting and safety",
+     "slug": "first-dates-conversation-flirting",
+     "scope": "Agreeing plans beforehand to reduce uncertainty, choosing a venue, double dating with a helper, asking genuine questions and balancing talk and listening, flirting and body language (55/38/7), compliments and checking touch, and date safety rules.",
+     "themes": [
+      "first date",
+      "conversation",
+      "flirting",
+      "safety"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "dating-and-courtship",
+      "neurodivergent-communication",
+      "stress-and-anxiety",
+      "sexuality-and-intimacy"
+     ],
+     "ids": [
+      55,
+      56,
+      57,
+      58
+     ],
+     "count": 4
+    },
+    {
+     "title": "Making it official, dating etiquette, sex and consent",
+     "slug": "making-it-official-etiquette-sex",
+     "scope": "Second and third dates, asking to make the relationship official and handling rejection, early-relationship tips for expressing feelings, dating etiquette and step-by-step physical contact, and general rules on sex, contraception, consent and non-sexual intimacy.",
+     "themes": [
+      "relationship status",
+      "rejection",
+      "etiquette",
+      "sex and consent"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "dating-and-courtship",
+      "sexuality-and-intimacy",
+      "rejection-sensitivity",
+      "romantic-love",
+      "boundaries"
+     ],
+     "ids": [
+      59,
+      60,
+      61,
+      62
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Maintaining a relationship and the long term",
+   "slug": "maintaining-and-long-term",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Everyday caring: fun, quality time, romance and touch sensitivity",
+     "slug": "caring-quality-time-romance-touch",
+     "scope": "Agreeing on shared fun, showing care, accepting change and past breakups, quality time little and often, compromising on romance and affection, small gestures, and explaining touch sensitivity and alternative ways to be intimate.",
+     "themes": [
+      "quality time",
+      "romance",
+      "affection",
+      "touch"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "relationships-family",
+      "romantic-love",
+      "sensory-processing",
+      "sexuality-and-intimacy"
+     ],
+     "ids": [
+      65,
+      66,
+      67,
+      68
+     ],
+     "count": 4
+    },
+    {
+     "title": "Disagreements, communication, partnership and love vs lust",
+     "slug": "disagreements-communication-love-vs-lust",
+     "scope": "Handling disagreements by learning the partner's view despite theory-of-mind difficulties, never using violence, the list of AS communication difficulties and asking 'Are we OK?', working as a team with mutual goals, and the signs that distinguish love from lust.",
+     "themes": [
+      "conflict",
+      "communication",
+      "partnership",
+      "love vs lust"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "relationships-family",
+      "neurodivergent-communication",
+      "double-empathy",
+      "empathy",
+      "romantic-love"
+     ],
+     "ids": [
+      69,
+      70,
+      71,
+      72
+     ],
+     "count": 4
+    },
+    {
+     "title": "The long term: shared goals, splitting up, co-habiting and marriage",
+     "slug": "long-term-cohabiting-marriage",
+     "scope": "Checking whether partners are going the same way, honest compromise or splitting up, co-habiting as a test of commitment, marriage with AS, genetic counselling, and choosing a wedding.",
+     "themes": [
+      "long-term goals",
+      "co-habiting",
+      "marriage"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "relationships-family",
+      "romantic-love",
+      "behavioral-genetics"
+     ],
+     "ids": [
+      75,
+      76,
+      77
+     ],
+     "count": 3
+    }
+   ]
+  },
+  {
+   "domain": "Case studies: AS adults on love",
+   "slug": "case-studies",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Case study: Andrew, a young AS man seeking a first relationship",
+     "slug": "case-study-andrew",
+     "scope": "A 21-year-old man's experience: online contacts that stay friendships, loneliness and low confidence, views on gender and touch, longing for marriage, and how social pressure and repeated rejection fed depression.",
+     "themes": [
+      "case study",
+      "loneliness",
+      "rejection",
+      "depression"
+     ],
+     "also_areas": [
+      "Relationships & Family",
+      "Psychiatry & Mental Health"
+     ],
+     "concepts": [
+      "dating-and-courtship",
+      "community-belonging",
+      "depression",
+      "rejection-sensitivity",
+      "gender-expectations"
+     ],
+     "ids": [
+      79,
+      80,
+      81,
+      82
+     ],
+     "count": 4
+    },
+    {
+     "title": "Case study: Mand, a married AS woman on reassurance, empathy and touch",
+     "slug": "case-study-mand",
+     "scope": "A 25-year-old married woman's experience: serial relationships for security, needing reassurance and alone time, difficulty feeling a partner's emotions and volatile cycles, firm vs light touch, low EQ score, and what partners of Aspies need.",
+     "themes": [
+      "case study",
+      "reassurance",
+      "empathy",
+      "sensory"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "relationships-family",
+      "empathy",
+      "double-empathy",
+      "sensory-processing",
+      "psychiatric-diagnosis",
+      "sexuality-and-intimacy"
+     ],
+     "ids": [
+      83,
+      84,
+      85,
+      86,
+      87
+     ],
+     "count": 5
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Front cover: The Asperger Love Guide, practical guide for adults with AS to seeking, establishing and maintaining relationships"
+  },
+  {
+   "id": 2,
+   "kind": "other",
+   "gist": "Half-title page with book title only"
+  },
+  {
+   "id": 4,
+   "kind": "other",
+   "gist": "Title page: The Asperger Love Guide by Genevieve Edmonds and Dean Worton"
+  },
+  {
+   "id": 5,
+   "kind": "other",
+   "gist": "Copyright and publisher details (Paul Chapman Publishing, SAGE, 2005)"
+  },
+  {
+   "id": 6,
+   "kind": "other",
+   "gist": "About the authors (Dean Worton and Genevieve Edmonds, both with AS) and acknowledgements"
+  },
+  {
+   "id": 7,
+   "kind": "other",
+   "gist": "Dedications by Genevieve and Dean to their families and supporters"
+  },
+  {
+   "id": 8,
+   "kind": "other",
+   "gist": "Table of contents: Foreword, Introduction, Chapters 1-3 with page numbers"
+  },
+  {
+   "id": 9,
+   "kind": "other",
+   "gist": "Table of contents continued: Chapters 4-7 (dating, maintaining, long-term, case-studies) and Useful Contacts"
+  },
+  {
+   "id": 14,
+   "kind": "other",
+   "gist": "Chapter 1 divider: Asperger's Syndrome and Relationships: The Reality"
+  },
+  {
+   "id": 46,
+   "kind": "other",
+   "gist": "Chapter 3 divider: Seeking and Finding Someone"
+  },
+  {
+   "id": 54,
+   "kind": "other",
+   "gist": "Chapter 4 divider: Dating"
+  },
+  {
+   "id": 64,
+   "kind": "other",
+   "gist": "Chapter 5 divider: Maintaining"
+  },
+  {
+   "id": 74,
+   "kind": "other",
+   "gist": "Chapter 6 divider: The Long-term"
+  },
+  {
+   "id": 78,
+   "kind": "other",
+   "gist": "Chapter 7 divider introducing two case studies, one female and one male AS adult"
+  },
+  {
+   "id": 88,
+   "kind": "promo",
+   "gist": "Useful Contacts: Missing Link Support Services (authors' counselling, training, support services) and Aspietalk / Aspie Village forums for UK and Ireland AS adults"
+  }
+ ]
+}

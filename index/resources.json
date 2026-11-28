@@ -58843,6 +58843,312 @@
    "topic": "Physical comorbidities, sleep and hormones in autism and ADHD",
    "topic_path": "sources/tg-channels/autizm-i-sdvg-v-opyte-i-knizhkah/topics/physical-health-body/physical-comorbidities-sleep-hormones.md",
    "skill": "sources/tg-channels/autizm-i-sdvg-v-opyte-i-knizhkah/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "TEACCH Autism Program (teacch.com)",
+   "note": "Website of the TEACCH autism programme, cited in the sex-education chapter as the source of its structured, level-based approach to teaching about sexuality. Shared as a reference for educators and families.",
+   "recommended": true,
+   "ids": [
+    37
+   ],
+   "url": "https://www.teacch.com",
+   "kb": "sex-sexuality-and-the-autism-spectrum",
+   "channel": "Sex, Sexuality and the Autism Spectrum",
+   "area": "Neurodiversity",
+   "domain": "Sex education for autistic people",
+   "topic": "TEACCH sex-education levels: discrimination training, hygiene, body parts and role-play",
+   "topic_path": "sources/books/sex-sexuality-and-the-autism-spectrum/topics/sex-education-for-autistic-people/teacch-sex-education-levels.md",
+   "skill": "sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Anxiety and Depression Association of America (adaa.org)",
+   "note": "Website of a US mental-health organisation, cited in the advice on autistic gay, bisexual or transgender people as a legitimate source of information on anxiety and depression. Offered as a trustworthy online resource.",
+   "recommended": true,
+   "ids": [
+    92
+   ],
+   "url": "https://www.adaa.org",
+   "kb": "sex-sexuality-and-the-autism-spectrum",
+   "channel": "Sex, Sexuality and the Autism Spectrum",
+   "area": "Relationships & Family",
+   "domain": "Sexual orientation and gender identity",
+   "topic": "Being autistic and gay, bisexual or transgender",
+   "topic_path": "sources/books/sex-sexuality-and-the-autism-spectrum/topics/sexual-orientation-and-gender-identity/autistic-and-lgbt.md",
+   "skill": "sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Australian Bureau of Statistics (statistics.gov.au)",
+   "note": "Official Australian statistics site, cited in the advice on autistic gay, bisexual or transgender people as a place to check that information found online is legitimate. A reference source, not a service.",
+   "recommended": false,
+   "ids": [
+    92
+   ],
+   "url": "https://www.statistics.gov.au",
+   "kb": "sex-sexuality-and-the-autism-spectrum",
+   "channel": "Sex, Sexuality and the Autism Spectrum",
+   "area": "Relationships & Family",
+   "domain": "Sexual orientation and gender identity",
+   "topic": "Being autistic and gay, bisexual or transgender",
+   "topic_path": "sources/books/sex-sexuality-and-the-autism-spectrum/topics/sexual-orientation-and-gender-identity/autistic-and-lgbt.md",
+   "skill": "sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Asperger Partner (Danish neurotypical site)",
+   "note": "Listed by the book as a source of help. Danish site for neurotypical partners, with some articles in English.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "https://www.aspergerpartner.dk",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Asperger's Association of New England (AANE)",
+   "note": "Listed by the book under 'Useful sources of help and information'. Website with understanding and support for the non-Asperger partner of a spouse with Asperger syndrome.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "https://www.aane.org",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Aspergers And Other Half (Yahoo group)",
+   "note": "Listed by the book as a source of help. Online support group for women partners of men suspected or diagnosed with Asperger syndrome; a safe place to share experiences and receive empathy.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "http://groups.yahoo.com/neo/groups/AspergersAndOtherHalf/info",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "ASPIRES — Asperger Syndrome Partners and Individuals Resources, Encouragement and Support",
+   "note": "Listed by the book as a source of help. Online resource for spouses and family members of adults on the spectrum, aimed at solving relationship problems.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "https://www.aspiresrelationships.com",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Families of Adults Afflicted by Asperger's Syndrome (FAAAS)",
+   "note": "Listed by the book as a source of help. Site run by Karen E. Rodman (whose husband has Asperger and Tourette's syndromes) for non-Asperger partners.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "https://www.faaas.org",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "OASIS @ MAPP — Online Asperger Syndrome Information and Support",
+   "note": "Listed by the book as a source of help. Single resource for families and professionals dealing with Asperger syndrome, autism and PDD-NOS.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "https://www.aspergersyndrome.org",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Professor Tony Attwood — official website",
+   "note": "Listed by the book as a source of help. Site of a well-respected author and expert on Asperger syndrome, especially in personal relationships and family dynamics.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "https://www.tonyattwood.com",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "The National Autistic Society (UK)",
+   "note": "Listed by the book as a source of help. Leading UK charity giving information and support to autistic people, including those with Asperger syndrome, and their families.",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "https://www.autism.org.uk",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "external",
+   "type": "service",
+   "title": "Relate Derby and Southern Derbyshire",
+   "note": "Listed by the book as a source of help. UK relationship counselling service where people can confidentially discuss Asperger-related relationship issues with a counsellor by phone (standard-rate calls).",
+   "recommended": true,
+   "ids": [
+    84
+   ],
+   "url": "http://relatederby.org.uk",
+   "kb": "the-other-half-of-asperger-syndrome",
+   "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+   "area": "Relationships & Family",
+   "domain": "Social life, empathy and staying together",
+   "topic": "Empathy, reciprocity and deciding whether to stay together",
+   "topic_path": "sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md",
+   "skill": "sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "website",
+   "title": "Neurodivergent Insights (Dr. Megan Anna Neff) — website",
+   "note": "Website of the neurodivergent-affirming psychologist whose nervous-system reset infographic (stimming, cold shower, ice, music, fan, tapping, weighted blanket) appears in the post. Cited as the source of the material; the blog holds free articles on burnout and regulation.",
+   "recommended": true,
+   "ids": [
+    21
+   ],
+   "url": "https://www.neurodivergentinsights.com",
+   "kb": "autistic-burnout-toolkit-ru",
+   "channel": "Аутичное выгорание: инструменты",
+   "area": "Rest & Burnout",
+   "domain": "Self-care and calming the nervous system in autistic burnout",
+   "topic": "Completing the stress cycle and nervous system resets",
+   "topic_path": "sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/completing-the-stress-cycle.md",
+   "skill": "sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "article",
+   "title": "Neurodivergent Insights: How to Build a Sensory Self-Soothing Kit",
+   "note": "Blog article with detailed instructions for assembling a sensory self-soothing kit. The post points readers to it for more detail on the kit.",
+   "recommended": true,
+   "ids": [
+    38
+   ],
+   "url": "https://neurodivergentinsights.com/blog/how-to-build-a-sensory-self-soothing-kit",
+   "kb": "autistic-burnout-toolkit-ru",
+   "channel": "Аутичное выгорание: инструменты",
+   "area": "Neurodiversity",
+   "domain": "Sensory needs and energy",
+   "topic": "Sensory comfort tools: self-soothing kit, safe foods and comfort playlists",
+   "topic_path": "sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/sensory-kit-safe-foods-playlists.md",
+   "skill": "sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "study",
+   "title": "Inzlicht, Schmeichel & Macrae (2014) — Why self-control seems (but may not be) limited, Trends in Cognitive Sciences (DOI 10.1016/j.tics.2013.12.009)",
+   "note": "The source paper itself: a review arguing that ego depletion is better explained by shifts in motivation and attention (have-to vs want-to goals) than by a depleted resource such as glucose. It is the basis for the topics on the process model and the problems with the resource model.",
+   "recommended": true,
+   "ids": [
+    1
+   ],
+   "url": "http://dx.doi.org/10.1016/j.tics.2013.12.009",
+   "kb": "why-self-control-seems-limited",
+   "channel": "Why Self-Control Seems (but May Not Be) Limited",
+   "area": "Neuro- & Cognitive Science",
+   "domain": "Self-control and ego depletion: from resource to process model",
+   "topic": "Problems with the resource model of self-control (ego depletion, glucose)",
+   "topic_path": "sources/books/why-self-control-seems-limited/topics/self-control-ego-depletion/resource-model-critique.md",
+   "skill": "sources/books/why-self-control-seems-limited/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "study",
+   "title": "Inzlicht, Schmeichel & Macrae (2014) — Why self-control seems (but may not be) limited, Trends in Cognitive Sciences (DOI 10.1016/j.tics.2013.12.009)",
+   "note": "The source paper itself: a review arguing that ego depletion is better explained by shifts in motivation and attention (have-to vs want-to goals) than by a depleted resource such as glucose. It is the basis for the topics on the process model and the problems with the resource model.",
+   "recommended": true,
+   "ids": [
+    1
+   ],
+   "url": "http://dx.doi.org/10.1016/j.tics.2013.12.009",
+   "kb": "why-self-control-seems-limited",
+   "channel": "Why Self-Control Seems (but May Not Be) Limited",
+   "area": "Neuro- & Cognitive Science",
+   "domain": "Self-control and ego depletion: from resource to process model",
+   "topic": "The process model of self-control depletion: have-to vs want-to goals",
+   "topic_path": "sources/books/why-self-control-seems-limited/topics/self-control-ego-depletion/process-model-of-depletion.md",
+   "skill": "sources/books/why-self-control-seems-limited/agent-kb/SKILL.md"
+  },
+  {
+   "class": "resource",
+   "type": "article",
+   "title": "Neff, M. A. — What is Autistic Masking? (Insights of a Neurodivergent Clinician)",
+   "note": "Blog article by a neurodivergent clinician explaining what autistic masking is; cited in the book's reference list as a source for the masking material. Shared as a reference, not as a personal recommendation.",
+   "recommended": false,
+   "ids": [
+    6
+   ],
+   "url": "https://neurodivergentinsights.com/blog/what-is-masking-in-autism",
+   "kb": "strategii-maskinga",
+   "channel": "Стратегии маскинга (камуфляжа)",
+   "area": "Neurodiversity",
+   "domain": "Camouflaging and neurodivergent social differences: self-assessment workbook",
+   "topic": "Neurodivergent social differences checklist and respectful self-talk (Part B)",
+   "topic_path": "sources/books/strategii-maskinga/topics/camouflaging-self-assessment/neurodivergent-social-differences-checklist.md",
+   "skill": "sources/books/strategii-maskinga/agent-kb/SKILL.md"
   }
  ]
 }

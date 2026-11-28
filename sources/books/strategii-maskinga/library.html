@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Стратегии маскинга (камуфляжа) — Knowledge Base — Interactive Library</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+:root {
+  --bg: #ffffff; --bg-alt: #f6f5f3; --fg: #1c1b19; --fg-muted: #6b6558;
+  --border: #e3ded4; --accent: #8a6d3b; --accent-fg: #ffffff;
+  --chip-bg: #f0e6d2; --chip-fg: #6b4f1d; --code-bg: #f0efec;
+  --link: #7a5a20; --shadow: rgba(0,0,0,.08);
+}
+:root[data-theme="dark"] {
+  --bg: #1b1a17; --bg-alt: #242320; --fg: #e9e5da; --fg-muted: #a89f8c;
+  --border: #3a372f; --accent: #d3ad6c; --accent-fg: #1b1a17;
+  --chip-bg: #3a2f1c; --chip-fg: #e3c383; --code-bg: #262420;
+  --link: #d3ad6c; --shadow: rgba(0,0,0,.4);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1b1a17; --bg-alt: #242320; --fg: #e9e5da; --fg-muted: #a89f8c;
+    --border: #3a372f; --accent: #d3ad6c; --accent-fg: #1b1a17;
+    --chip-bg: #3a2f1c; --chip-fg: #e3c383; --code-bg: #262420;
+    --link: #d3ad6c; --shadow: rgba(0,0,0,.4);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  background: var(--bg); color: var(--fg);
+}
+#app { display: flex; height: 100vh; overflow: hidden; }
+#sidebar {
+  width: 340px; min-width: 260px; max-width: 45vw; resize: horizontal; overflow: auto;
+  background: var(--bg-alt); border-right: 1px solid var(--border);
+  display: flex; flex-direction: column; padding: 12px;
+}
+#sidebar-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#sidebar-head h1 { font-size: 15px; line-height: 1.3; margin: 4px 0; flex: 1; }
+#theme-toggle {
+  background: var(--bg); border: 1px solid var(--border); color: var(--fg);
+  border-radius: 6px; width: 30px; height: 30px; cursor: pointer; font-size: 15px;
+}
+#search {
+  width: 100%; padding: 7px 10px; margin: 8px 0; border-radius: 6px;
+  border: 1px solid var(--border); background: var(--bg); color: var(--fg); font-size: 13px;
+}
+#search-results { font-size: 12.5px; margin-bottom: 8px; max-height: 240px; overflow: auto; }
+#search-results.hidden { display: none; }
+#search-results .sr-item { padding: 5px 6px; border-radius: 5px; cursor: pointer; }
+#search-results .sr-item:hover { background: var(--chip-bg); }
+#search-results .sr-meta { color: var(--fg-muted); font-size: 11px; }
+#page-nav { display: flex; flex-direction: column; gap: 2px; margin-bottom: 10px; }
+#page-nav a {
+  padding: 5px 8px; border-radius: 5px; color: var(--fg); text-decoration: none; font-size: 13px;
+}
+#page-nav a:hover, #page-nav a.active { background: var(--chip-bg); color: var(--link); }
+#tree { flex: 1; overflow: auto; font-size: 13px; }
+.domain-node { margin-bottom: 2px; }
+.domain-title {
+  cursor: pointer; font-weight: 600; padding: 6px 6px; border-radius: 5px;
+  display: flex; align-items: center; gap: 6px; user-select: none;
+}
+.domain-title:hover { background: var(--chip-bg); }
+.domain-title .caret { display: inline-block; transition: transform .15s; font-size: 10px; color: var(--fg-muted); }
+.domain-node.collapsed .caret { transform: rotate(-90deg); }
+.domain-node.collapsed .topic-list { display: none; }
+.topic-list { list-style: none; margin: 0 0 4px 0; padding-left: 14px; }
+.topic-item a {
+  display: block; padding: 4px 8px; border-radius: 5px; color: var(--fg);
+  text-decoration: none; font-size: 12.5px; line-height: 1.35;
+}
+.topic-item a:hover, .topic-item a.active { background: var(--chip-bg); color: var(--link); }
+.topic-item .count { color: var(--fg-muted); font-size: 11px; }
+.book-byline { font-size: 12px; color: var(--fg-muted); padding: 2px 8px 6px; }
+#book-file { padding: 0 8px 8px; font-size: 12.5px; }
+#book-file a, .book-open a, .book-files a { color: var(--accent); }
+.book-open { font-size: 12.5px; margin: 6px 0 2px; }
+.book-files { border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin: 0 0 18px; }
+.hidden-by-search { display: none !important; }
+
+#content { flex: 1; overflow: auto; padding: 28px 40px 80px; }
+.prose { max-width: 880px; margin: 0 auto; line-height: 1.65; }
+.prose h1 { font-size: 26px; margin-top: 0; }
+.prose h2 { font-size: 19px; margin-top: 32px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+.prose h3 { font-size: 15.5px; margin-top: 22px; }
+.prose p { margin: 12px 0; }
+.prose ul { padding-left: 22px; }
+.prose li { margin: 6px 0; }
+.prose blockquote {
+  margin: 14px 0; padding: 6px 16px; border-left: 3px solid var(--accent);
+  background: var(--bg-alt); color: var(--fg);
+}
+.prose code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+.prose a { color: var(--link); }
+.prose table.md-table { border-collapse: collapse; margin: 14px 0; font-size: 13.5px; }
+.prose table.md-table th, .prose table.md-table td {
+  border: 1px solid var(--border); padding: 6px 10px; text-align: left;
+}
+.topic-header {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; color: var(--fg-muted);
+  font-size: 13px; margin-bottom: 6px;
+}
+.topic-header .domain-tag {
+  background: var(--chip-bg); color: var(--chip-fg); padding: 2px 8px; border-radius: 999px; font-size: 11.5px;
+}
+
+.chip, .cite .chip {
+  display: inline-block; background: var(--chip-bg); color: var(--chip-fg);
+  border-radius: 4px; padding: 0 5px; font-size: 12px; cursor: pointer;
+  border: 1px solid transparent; font-variant-numeric: tabular-nums;
+}
+.chip:hover { border-color: var(--accent); }
+.cite { white-space: normal; }
+
+.msg-card {
+  border: 1px solid var(--border); border-radius: 8px; margin: 10px 0; overflow: hidden;
+  background: var(--bg-alt);
+}
+.msg-card-head {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px;
+  font-size: 12.5px; color: var(--fg-muted);
+}
+.msg-card-head strong { color: var(--fg); }
+.msg-card-body { padding: 0 14px 14px; display: none; }
+.msg-card.open .msg-card-body { display: block; }
+.msg-card-body .msg-text { white-space: pre-wrap; font-size: 14px; line-height: 1.55; }
+.msg-card-body .msg-meta-line { font-size: 12px; color: var(--fg-muted); margin: 6px 0; }
+.msg-card-body img { max-width: 320px; max-height: 320px; border-radius: 6px; display: block; margin: 8px 0; cursor: zoom-in; }
+.msg-card-body .media-link { display: inline-block; margin: 4px 8px 4px 0; font-size: 12.5px; }
+.msg-card-toggle { cursor: pointer; }
+.chip.on { border-color: var(--accent); background: var(--accent); color: var(--accent-fg); }
+.msg-card.inline { margin: 8px 0 12px; box-shadow: 0 1px 6px var(--shadow); }
+.msg-card.inline .msg-card-head { cursor: pointer; }
+.msg-close { margin-left: auto; font-size: 18px; line-height: 1; color: var(--fg-muted); padding: 0 2px; }
+.msg-card-head:hover .msg-close { color: var(--fg); }
+#content { padding-top: 58px !important; }
+#page-nav a.hub-link { color: var(--link); font-size: 12.5px; border-bottom: 1px solid var(--border); border-radius: 0; margin-bottom: 4px; }
+:root { --tgx-bg: var(--bg); --tgx-fg: var(--fg); --tgx-line: var(--border); --tgx-acc: var(--accent); --tgx-accfg: var(--accent-fg); }
+.media-text { border-left: 3px solid var(--border); padding-left: 10px; color: var(--fg-muted); font-size: 13px !important; }
+.topic-card { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 8px; padding: 10px 16px; margin: 10px 0 4px; font-size: 14px; }
+.topic-card ul { margin: 2px 0 8px; } .topic-card li { margin: 2px 0; }
+.tc-concepts { margin: 4px 0 6px; } .tc-concept { display: inline-block; font-size: 12.5px; border: 1px solid var(--border); border-radius: 999px; padding: 0 9px; margin: 0 4px 4px 0; text-decoration: none; }
+.tc-also { font-size: 12.5px; color: var(--fg-muted); }
+.tc-label { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--fg-muted); margin-top: 6px; }
+.prose h4 { font-size: 14.5px; margin-top: 18px; }
+.prose ol { padding-left: 24px; } .prose ol li { margin: 6px 0; }
+.msg-not-found { color: var(--fg-muted); font-style: italic; font-size: 12.5px; }
+
+#toggle-all-sources {
+  margin: 18px 0 8px; padding: 7px 14px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg-alt); color: var(--fg); cursor: pointer; font-size: 13px;
+}
+#toggle-all-sources:hover { border-color: var(--accent); }
+#all-sources { margin-top: 10px; }
+
+.lightbox {
+  position: fixed; inset: 0; background: rgba(0,0,0,.85); display: none;
+  align-items: center; justify-content: center; z-index: 999; cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 92vw; max-height: 92vh; border-radius: 6px; }
+
+@media (max-width: 760px) {
+  #app { flex-direction: column; }
+  #sidebar { width: 100%; max-width: 100%; max-height: 42vh; resize: vertical; }
+  #content { padding: 18px; }
+}
+
+
+.tgx-bar{position:fixed;top:10px;right:12px;z-index:900;display:flex;gap:6px;align-items:center}
+.tgx-btn{font:13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;padding:8px 11px;border-radius:8px;
+  border:1px solid var(--tgx-line,#d9d3c7);background:var(--tgx-bg,#fff);color:var(--tgx-fg,#1d1c1a);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tgx-btn:hover{border-color:var(--tgx-acc,#7a5a20)}
+.tgx-btn.tgx-primary{background:var(--tgx-acc,#7a5a20);border-color:var(--tgx-acc,#7a5a20);color:var(--tgx-accfg,#fff)}
+.tgx-btn.tgx-q{width:32px;padding:8px 0;text-align:center;font-weight:700;border-radius:50%;border-color:var(--tgx-acc,#7a5a20);color:var(--tgx-acc,#7a5a20)}
+.tgx-btn[aria-pressed=true]{border-color:var(--tgx-acc,#7a5a20);color:var(--tgx-acc,#7a5a20)}
+.tgx-help{display:none;position:fixed;top:52px;right:12px;z-index:899;width:min(460px,calc(100vw - 24px));max-height:calc(100vh - 70px);overflow:auto;
+  background:var(--tgx-bg,#fff);color:var(--tgx-fg,#1d1c1a);border:1px solid var(--tgx-line,#d9d3c7);border-radius:12px;padding:14px 18px;
+  font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.tgx-help.open{display:block}
+.tgx-help h4{margin:0 0 6px;font-size:15px}.tgx-help ol,.tgx-help ul{margin:6px 0 8px 20px;padding:0}.tgx-help li{margin:4px 0}
+.tgx-help p{margin:6px 0}.tgx-help code{font-size:12.5px;background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.tgx-help a{color:var(--tgx-acc,#7a5a20)}
+.tgx-modal{display:none;position:fixed;inset:0;z-index:950;background:rgba(0,0,0,.5);align-items:center;justify-content:center;padding:16px}
+.tgx-modal.open{display:flex}
+.tgx-modal>div{background:var(--tgx-bg,#fff);color:var(--tgx-fg,#1d1c1a);border-radius:12px;padding:20px 22px;max-width:520px;
+  font:14.5px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.tgx-modal h4{margin:0 0 8px;font-size:16px}.tgx-modal code{font-size:12.5px;background:rgba(127,127,127,.15);padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}
+.tgx-modal p{margin:8px 0}.tgx-modal .tgx-row{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+@media (max-width:640px){.tgx-btn .tgx-l{display:none}.tgx-bar{top:8px;right:8px}}
+
+
+.tgx-nlm-btn{font:12px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;padding:4px 9px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--tgx-acc,#7a5a20);background:transparent;color:var(--tgx-acc,#7a5a20);white-space:nowrap;vertical-align:middle}
+.tgx-nlm-btn:hover{background:var(--tgx-acc,#7a5a20);color:var(--tgx-accfg,#fff)}
+.tgx-modal.tgx-nlm>div{max-width:680px;width:100%;max-height:calc(100vh - 40px);overflow:auto}
+.tgx-nlm h5{margin:14px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;opacity:.75}
+.tgx-nlm ul{margin:4px 0 6px 18px;padding:0}.tgx-nlm li{margin:4px 0;font-size:13.5px}
+.tgx-nlm li small{opacity:.7}.tgx-nlm a{color:var(--tgx-acc,#7a5a20)}.tgx-nlm .here{font-weight:700}
+.tgx-nlm .tgx-row{flex-wrap:wrap;justify-content:flex-start}.tgx-nlm p{margin:6px 0;font-size:13.5px}
+
+</style>
+</head>
+<body>
+<script src="../../../tg-archivist/app/local.js"></script><div class="tgx-bar"><button class="tgx-btn" id="tgx-toggle" aria-pressed="false" title="Show or hide instructions for this page"><span aria-hidden="true">ⓘ</span> <span class="tgx-l">How to use this page</span></button><a class="tgx-btn tgx-primary" id="tgx-add" href="http://127.0.0.1:8765/#add" title="Add a new Telegram export or append a newer export to an existing channel">＋ <span class="tgx-l">Add / append knowledge base</span></a><a class="tgx-btn tgx-q" href="../../../guide.html" title="Guide: how the whole setup works and how to use it" aria-label="Open the guide">?</a></div><div class="tgx-help" id="tgx-help" role="region" aria-label="How to use this page"><h4>How to use this library</h4>
+<p>Everything one channel (or one book) taught, organised by topic, with the original messages — or the book's passages — one click away.</p>
+<ol>
+<li><b>Topic tree</b> (left) — domains open into topics. A topic page is the full extracted knowledge: core ideas, frameworks and step-by-step methods, detailed insights, tools, quotes, caveats.</li>
+<li><b>Citations</b> — every <code>#123</code> chip is a source message. Click it to unfold the original text, images and the text transcribed from image cards or PDFs, right where you are reading.</li>
+<li>Click the same <code>#123</code> chip again (or the × on the message) to fold it away — the page returns to where you were.</li>
+<li><b>Show all source messages</b> at the bottom of a topic lists every message behind it, in order.</li>
+<li><b>Concepts</b> (in a topic's summary card) are cross-channel tags such as <code>emotional-regulation</code> or <code>burnout</code>. Click one to open the Knowledge Hub filtered to that concept: every topic of <i>every</i> channel that teaches it, whatever area it is filed under. <i>Also relevant to</i> names other areas the topic substantially covers.</li>
+<li><b>NotebookLM</b> (in a topic's header) lists the NotebookLM study file that holds this topic and the files of <i>every</i> channel on the same area, with a ready-made folder to upload them together.</li>
+<li><b>Books</b> — a book's library works the same way, with <i>passages</i> instead of messages: for a PDF each <code>#40</code> chip is page 40 of the file, and citations add the printed page (<code>[#40, p. 37]</code>). An unfolded passage shows its printed page and the book section it belongs to. Topics follow what the book teaches, so one topic may gather pages from several chapters. The book's file itself stays local: <b>Open the book</b> under the title in the sidebar, the <i>Files &amp; Media</i> page and an <i>Open page N in the book</i> link in every unfolded passage open it from the book's <code>raw-exports/</code> folder. Published copies leave the file out; there those places read <b>Request the book / source</b> and lead to a short request form.</li>
+<li><b>Search</b> (top left) filters topics and searches the original messages too (when they are present — published copies of the library leave the original posts out); click a result to jump to the message inside its topic.</li>
+<li><b>Resources</b> lists everything the posts shared that you can use directly — attached files (PDF guides, checklists, audio), articles and studies, free tools, project websites, free videos and podcasts — each with what it is, why it was shared and its source message; ★ marks what the author recommends. <b>External Links</b> lists products, book store pages, courses, services and personal pages the same way. Each topic page also ends with its own <i>Resources and links</i> section.</li>
+<li><b>Home, People, Glossary, Files &amp; Media, Excluded messages</b> are reference pages for this channel. Photos and attached files open from the channel's <code>raw-exports/</code> folder, where the original Telegram exports are kept; the original posts themselves sit in <code>library-messages.js</code> next to this page. Published copies of the library leave both out, so there a citation only names the post. <i>Excluded</i> lists announcements and logistics that were deliberately left out.</li>
+<li><b>&larr; Knowledge Hub</b> goes to the cross-channel hub, where the same subject can be read across all your channels.</li>
+<li><b>＋ Add / append knowledge base</b> opens the Archivist, for example to append a newer export of this channel (if it is not running, the button starts it; in a published copy of the library without the toolkit it reads <b>＋ Request a channel</b> and opens a form to suggest a new source). <b>?</b> opens the full guide.</li>
+</ol>
+<p>The sun button switches light and dark. This page is rebuilt automatically whenever the knowledge base changes.</p></div><div class="tgx-modal" id="tgx-modal"><div><div id="tgx-wait"><h4>Starting the Archivist…</h4><p>If the browser asks whether to open <b>TG Archivist</b>, allow it (tick “always allow” to skip the question next time). The panel opens in a new tab in a few seconds.</p></div><div id="tgx-how" style="display:none"><h4>Start the Archivist</h4><p>Adding or appending a knowledge base is done by the Archivist, a small local app that did not start from this page.</p><p><b>Start it once by hand:</b> double-click <code>Start Archivist.command</code> in the library folder (the one holding <code>hub.html</code>),<br>or run <code>python3 tg-archivist/app/server.py</code> in a terminal opened there. It opens at <code>http://127.0.0.1:8765</code>.</p><p>On a Mac, that first start also installs the small launcher <code>~/Applications/TG Archivist.app</code>, and from then on this button starts the Archivist by itself.</p></div><div class="tgx-row"><button class="tgx-btn" id="tgx-close">Close</button><button class="tgx-btn tgx-primary" id="tgx-retry">Try again</button></div></div></div><div class="tgx-modal" id="tgx-req" role="dialog" aria-modal="true" aria-labelledby="tgx-req-h"><div><h4 id="tgx-req-h">Request a channel knowledge base</h4><p>This library turns Telegram channels into knowledge bases you can search and study: every insight, framework and method the authors taught, organised by topic, linked across channels by subject, with study packs for NotebookLM and AI agents.</p><p><b>Is there a channel whose knowledge belongs here?</b> A Telegram channel, or another source — a blog, a podcast, a book. Suggest it with the short form: what it is, where to find it and why it is worth adding.</p><div class="tgx-row"><button class="tgx-btn" id="tgx-req-close">Close</button><a class="tgx-btn tgx-primary" href="https://coreference.notion.site/41d05961cce680c9a13dff2c1faba52a?pvs=105" target="_blank" rel="noopener">Open the request form ↗</a></div></div></div>
+<div id="app">
+  <aside id="sidebar">
+    <div id="sidebar-head">
+      <h1>Стратегии маскинга (камуфляжа) — Knowledge Base</h1>
+      <button id="theme-toggle" title="Toggle dark/light">&#9788;</button>
+    </div>
+    <input id="search" type="search" placeholder="Search topics and passages...">
+    <div id="search-results" class="hidden"></div>
+    <nav id="page-nav">
+      <div class="book-byline">Book · “Стратегии маскинга (камуфляжа)” by Neuro Spicy RU (2025)</div><div id="book-file"></div><a href="../../../hub.html" class="hub-link">&larr; Knowledge Hub (all sources)</a>
+      <a href="#" class="nav-link" data-page="home">Home</a>
+      <a href="#" class="nav-link" data-page="people">People</a>
+      <a href="#" class="nav-link" data-page="glossary">Glossary</a>
+      <a href="#" class="nav-link" data-page="resources">Resources</a>
+      <a href="#" class="nav-link" data-page="links">External Links</a>
+      <a href="#" class="nav-link" data-page="files">Files &amp; Media</a>
+      <a href="#" class="nav-link" data-page="excluded">Excluded passages</a>
+    </nav>
+    <div id="tree"></div>
+  </aside>
+  <main id="content">
+    <div id="page" class="prose"></div>
+  </main>
+</div>
+<script id="app-data" type="application/json">{"tree":[{"domain":"Camouflaging and neurodivergent social differences: self-assessment workbook","slug":"camouflaging-self-assessment","area":"Neurodiversity","topics":[{"title":"Camouflaging strategies checklist: compensation, masking and assimilation (Part A)","slug":"camouflaging-strategies-checklist","path":"camouflaging-self-assessment/camouflaging-strategies-checklist","scope":"Self-assessment of the three camouflaging strategy types (compensation via scripts, mimicry and learning from media; masking via monitoring body language, eye contact and impression management; assimilation via pretending to be 'normal' and performing) and a reflection exercise on one trait's origins, past benefits, costs and when it is not needed.","ids":[1,2,3],"count":3,"date_range":[null,null],"pages":"pp. 1–3","summary":"The workbook's Part A self-assessment checklist sorts camouflaging signs into three groups: compensation (8 signs), masking (7 signs) and assimilation (8 signs), each with an \"Other\" line. It is followed by a five-question reflection exercise on where one chosen trait came from, how it helped, what it cost and when it was not needed.","answers":["What are the three types of camouflaging strategies in the Strategies of Masking workbook?","What are signs of compensation strategies in autistic camouflaging?","What are signs of masking strategies (body language, eye contact, impression management)?","What are signs of assimilation strategies, such as pretending to be \"normal\"?","How do I use the Part A camouflaging checklist on myself?","Is the camouflaging checklist only for autistic people?","What reflection questions does the workbook ask about one camouflaging trait?","How can I work out where my masking behaviour came from and what it costs me?"],"frameworks":["Part A camouflaging checklist (compensation / masking / assimilation strategies)","Part A reflection exercise (five questions on one camouflaging trait)"],"concepts":["masking-camouflaging","self-reflection-tools","neurodiversity","neurodivergent-communication"],"also_areas":["Psychotherapy & Inner Work"],"html":"<h2>What this covers<\/h2>\n<p>This topic is Part A of the workbook's self-assessment. It is a checklist of common camouflaging (\"камуфляжа/маскировки\") strategies, grouped into three types: <strong>compensation<\/strong>, <strong>masking<\/strong> and <strong>assimilation<\/strong>. After it comes a five-step reflection exercise in which the reader takes one trait from the checklist and looks into its origins, past usefulness, personal cost and the exceptions to it. The book says the strategies are common among autistic people. The checklist is meant to help the reader \"определить области возможного социального отклонения от нейротипичных норм\" (<em>identify areas of possible social deviation from neurotypical norms<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"3\">#3<\/span>, pp. 1, 3]<\/span>.<\/p>\n<h2>Core ideas<\/h2>\n<ul>\n<li><strong>Camouflaging takes three forms.<\/strong> Compensation is learning and copying social behaviour. Masking is constant monitoring and adjustment of one's own body language, face, eye contact and the impression one makes. Assimilation is pretending, performing and feeling one cannot be oneself <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 1–2]<\/span>.\n<\/li>\n<li><strong>The list is not only for autistic people.<\/strong> The book notes that the strategies \"могут присутствовать и у других нейрокомплексных личностей\" (<em>may also be present in other neurocomplex individuals<\/em>). It therefore recommends that readers go through the list even if they do not identify as autistic <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Ticking items is a way to locate areas, not a diagnosis.<\/strong> You tick what \"откликается вам\" (<em>resonates with you<\/em>) in order to find areas of <em>possible<\/em> deviation from neurotypical norms <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Reflecting on one trait turns the checklist into self-understanding.<\/strong> The follow-up exercise asks where the behaviour was reinforced (by whom, when), how it helped socially, what it cost personally, and in which settings it was not needed <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 3]<\/span>.\n<\/li>\n<\/ul>\n<h2>Frameworks, models and step-by-step methods<\/h2>\n<h3>Part A camouflaging checklist<\/h3>\n<p><strong>Purpose / how to use.<\/strong> The checklist lists camouflaging strategies common among autistic people. The instruction reads: \"Поставьте ✔ рядом с каждым пунктом, который откликается вам\" (<em>Put a ✔ next to every item that resonates with you<\/em>). This identifies areas of possible social deviation from neurotypical norms. Each of the three sections is laid out as \"Стратегии … / Признаки\" (<em>Strategies … / Signs<\/em>) and ends with a blank \"Другое:\" (<em>Other:<\/em>) line for strategies of your own that the list does not name. The book recommends the list to anyone neurodivergent, not only autistic readers <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 1–2]<\/span>.<\/p>\n<p><strong>Section 1: Camouflaging: compensation strategies / signs<\/strong> (\"Камуфлирование: Стратегии компенсации / Признаки\") <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span><\/p>\n<ol>\n<li><strong>Creating scripts for social situations.<\/strong> This means relying on pre-prepared scripts or rehearsing conversations in advance so that the interaction goes smoothly <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Repeating phrases exactly as others said them.<\/strong> This means imitating and using the exact words and phrases other people use <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Using behaviour learned from watching other people's interactions.<\/strong> This means often observing other people's behaviour and adopting it in order to fit in socially <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Practising facial expressions and body language.<\/strong> This means regularly rehearsing and refining facial expressions, gestures and body language to match allistic (non-autistic) people <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Researching social skills to improve your own.<\/strong> This means actively looking for resources and information about social skills, in an attempt to improve your social interactions and \"казаться более аллистичным\" (<em>seem more allistic<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Studying and using social skills seen on TV and in films.<\/strong> This means drawing inspiration from social skills portrayed in the media and building them into your own interactions <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Deliberately copying someone's behaviour, body language or expressions during an interaction.<\/strong> This means consciously imitating and mirroring other people's behaviour, body language or expressions \"чтобы слиться с окружающими\" (<em>to blend in with those around you<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Observing others to understand social skills.<\/strong> This means spending a lot of time watching and studying how others navigate social situations, in order to learn and imitate their social skills <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li><strong>Other:<\/strong> a blank line for your own items <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<\/ol>\n<p><strong>Section 2: Camouflaging: masking strategies / signs<\/strong> (\"Камуфлирование: Стратегии маскинга / Признаки\") <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 1–2]<\/span><\/p>\n<ol>\n<li>Constant preoccupation with how others perceive you, and a drive to meet their expectations <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li>Painstakingly adjusting your body language so that you seem interested and engaged in conversations <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Heightened awareness of the impression you make on others, which leads to shyness or self-consciousness (\"застенчивости\") <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Constantly controlling and adapting your body language and facial expressions to fit social norms <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Excessive focus on managing your own facial expressions and body language in social situations <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Feeling you must keep eye contact \"даже если это некомфортно или перегружает\" (<em>even if it is uncomfortable or overwhelming<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Constant vigilance in tracking and adjusting your body language in order to project a relaxed demeanour <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li><strong>Other:<\/strong> a blank line for your own items <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<\/ol>\n<p><strong>Section 3: Camouflaging: assimilation strategies / signs<\/strong> (\"Камуфлирование: Стратегии ассимиляции/Признаки\") <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span><\/p>\n<ol>\n<li>Conversations feel unnatural and do not flow smoothly <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Often catching yourself pretending to be \"нормальным\" (<em>\"normal\"<\/em>) in social situations <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Relying on other people's support or presence to navigate social interactions <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>A belief that you cannot fully be yourself around others <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Feeling you have to put on a mask or facade (\"маску или фасад\") to navigate social situations <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Trying to avoid or minimise interactions with others in social settings <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Social situations feel like performances rather than chances for genuine connection (\"Социальные ситуации ощущаются как представления, а не возможности для подлинного общения\") <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li>Interacting with others takes conscious effort and feels forced <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<li><strong>Other:<\/strong> a blank line for your own items <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span>.\n<\/li>\n<\/ol>\n<h3>Part A reflection exercise (\"ЧАСТЬ А упражнения\")<\/h3>\n<p><strong>Purpose.<\/strong> This written exercise follows the checklist. It uses one ticked item to look at the history and function of your current social strategy. The book gives the questions only, with no model answers <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 3]<\/span>.<\/p>\n<ol>\n<li><strong>Choose one trait.<\/strong> \"Выберите одну черту из разделов Камуфлирования, которая соответствует вашей текущей социальной стратегии.\" (<em>Choose one trait from the Camouflaging sections that matches your current social strategy.<\/em>) The trait can come from any of the three sections <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 3]<\/span>.\n<\/li>\n<li><strong>Trace the reinforcing messages.<\/strong> \"Какие сообщения вы получали на протяжении жизни, которые усиливали это поведение? От кого? Когда?\" (<em>What messages did you receive over your life that reinforced this behaviour? From whom? When?<\/em>) This step asks who taught or rewarded the behaviour and at what point in life <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 3]<\/span>.\n<\/li>\n<li><strong>Name the past benefit.<\/strong> \"Как это поведение помогало вам в социальном плане в прошлом?\" (<em>How did this behaviour help you socially in the past?<\/em>) This step acknowledges that the strategy served a function <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 3]<\/span>.\n<\/li>\n<li><strong>Name the personal cost.<\/strong> \"Какова была личная цена этого поведения?\" (<em>What has been the personal cost of this behaviour?<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 3]<\/span>\n<\/li>\n<li><strong>Find the exceptions.<\/strong> \"Были ли случаи, когда вы чувствовали, что не нуждаетесь в этом поведении в социальной обстановке? Где? Когда? С кем вы были?\" (<em>Were there times when you felt you did not need this behaviour in a social setting? Where? When? Who were you with?<\/em>) This step identifies the places, times and people with whom the behaviour felt unnecessary <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 3]<\/span>.\n<\/li>\n<\/ol>\n<h2>Notable quotes<\/h2>\n<blockquote>\n<p>\"Эти стратегии могут присутствовать и у других нейрокомплексных личностей, поэтому вам рекомендуется изучить этот список для себя, даже если вы не идентифицируете себя как аутичного человека.\" (<em>These strategies may also be present in other neurocomplex individuals, so you are encouraged to study this list for yourself even if you do not identify as an autistic person.<\/em>) — the book <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"Социальные ситуации ощущаются как представления, а не возможности для подлинного общения\" (<em>Social situations feel like performances rather than opportunities for genuine connection<\/em>) — the book, assimilation sign <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 2]<\/span><\/p>\n<\/blockquote>\n<h2>Caveats, disagreements and open questions<\/h2>\n<ul>\n<li>The book frames ticked items as \"области возможного социального отклонения\" (<em>areas of possible social deviation<\/em>). The checklist has no scoring, cut-off or interpretation of how many ticks matter <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 1]<\/span>.\n<\/li>\n<li>(!) INCOMPLETE: the book gives no definitions of compensation, masking and assimilation beyond the example signs, and no guidance on what to do with the answers to the reflection questions <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, <span class=\"chip\" data-mid=\"3\">#3<\/span>, pp. 1–3]<\/span>.\n<\/li>\n<li>(!) UNCLEAR: the masking section opens on page 1 and continues on page 2. Some lines on page 2 seem to run two items together, and they have been split here by meaning <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 1–2]<\/span>.\n<\/li>\n<\/ul>\n<h2>Source messages<\/h2>\n<p>#1 (p. 1), #2 (p. 2), #3 (p. 3)<\/p>"},{"title":"Neurodivergent social differences checklist and respectful self-talk (Part B)","slug":"neurodivergent-social-differences-checklist","path":"camouflaging-self-assessment/neurodivergent-social-differences-checklist","scope":"Checklist of common neurodivergent social differences (one-on-one preference, small friend circle, conversation style, interrupting, social fatigue, touch aversion, need for solitude and processing time, special interests, atypical humour, small-talk difficulty) and an exercise to examine outward and inward coping and reframe self-talk with self-compassion.","ids":[4,5,6],"count":3,"date_range":[null,null],"pages":"pp. 4–6","summary":"The full Part B checklist of common neurodivergent social differences (30 tick-box traits plus an \"Other\" line) used to spot where one's social style departs from neurotypical norms, and the four-question exercise that follows it, which looks at how you cope with one key difference outwardly and inwardly and asks how to make your self-talk more respectful of your own way of thinking.","answers":["What social differences are common among autistic, ADHD and other neurodivergent people who camouflage?","Is there a checklist to find out where my social style differs from neurotypical norms?","How do I fill in Part B of the camouflaging self-assessment?","What questions should I ask myself about the social difference that causes me the most conflict?","How can I change my inner dialogue about my social differences?","Which sources is the Part B checklist based on?","Is preferring one-on-one conversations, needing alone time or disliking touch a neurodivergent trait?"],"frameworks":["Part B checklist of common neurodivergent social traits/differences","Part B exercise (four reflection questions on coping and self-talk)"],"concepts":["neurodivergent-communication","masking-camouflaging","self-compassion","self-reflection-tools","special-interests-hyperfocus","sensory-processing"],"also_areas":["Psychotherapy & Inner Work"],"html":"<h2>What this covers<\/h2>\n<p>Part B of the book's camouflaging self-assessment has two pieces. The first is a tick-box list of social differences that are common in the camouflaging/masking strategies of neurodivergent people and that were found in autistic people. The second is an exercise of four reflection questions. You pick the ticked difference that causes you the most trouble, look at how you currently cope with it in front of others and inside your own head, and then reword your self-talk so it respects your own way of thinking while still respecting other people's. According to the book, the point of the checklist is \"чтобы определить области возможного социального отклонения от нейротипичных норм\" (<em>to identify areas of possible social deviation from neurotypical norms<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, <span class=\"chip\" data-mid=\"6\">#6<\/span>, pp. 4, 6]<\/span>.<\/p>\n<h2>Core ideas<\/h2>\n<ul>\n<li><strong>Neurodivergent people share recognisable social differences.<\/strong> The book says these differences show up across \"нейрокомплексных людей [аутисты, люди с СДВГ, одаренные и т.д.]\" (<em>neurocomplex people [autistic people, people with ADHD, gifted people, etc.]<\/em>), though the list was put together from differences \"обнаруженных у аутичных людей\" (<em>found in autistic people<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li><strong>The differences are framed as departures from a norm, not as defects.<\/strong> The checklist marks \"areas of possible social deviation from neurotypical norms\". Its heading calls them \"Более распространенные нейроотличные социальные черты/различия\" (<em>more common neurodivergent social traits/differences<\/em>) <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li><strong>Spotting a difference is only the first step. Next comes how you treat yourself about it.<\/strong> The exercise moves from noticing a difference, to outward coping, to inward coping (\"what do you tell yourself\"), and ends by rewriting your self-talk to give more respect to your own thinking. Respect for the thinking of the people around you stays in place <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<\/ul>\n<h2>Frameworks, models and step-by-step methods<\/h2>\n<h3>Part B checklist of common neurodivergent social traits/differences<\/h3>\n<p><strong>Purpose / how to use.<\/strong> Tick (✔) every item that resonates with you (\"который вам откликается\"). The ticks show where your social functioning may depart from neurotypical norms. Your answers feed the exercise that follows. The list, in the book's order <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 4–5]<\/span>:<\/p>\n<ol>\n<li>You prefer one-on-one conversations <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You have a small circle of friends <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You are an independent thinker and do not always agree with others <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You tend to have difficulties with authority figures <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You feel less comfortable in unstructured social situations (for example, free-form socialising) than in structured ones (for example, doing an activity together) <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You need depth and complexity in conversations and friendships <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You are easily distracted during a conversation when other conversations are going on in the same space <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You are easily distracted by your own thoughts while talking with others <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You are easily distracted by external stimuli while talking with others <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You find it hard to speak at a socially acceptable volume and often speak too loudly or too quietly <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You prefer to talk during activities that are meant to be enjoyed quietly (for example, watching films) <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You often need a lot of words to say something <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You often don't let others get a word in during a conversation <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You find it hard to start and/or end a conversation <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You often finish other people's sentences <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You have an opinion about everything and voice it right away <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You tire quickly of relationships and friendships <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You often take on other people's tasks without being asked <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You often get irritated when the pace of a conversation seems too slow <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You often get irritated when you see communication as inefficient <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You have less motivation for, or need of, social interaction than other people you know <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>You prefer not to be touched by other people <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>It upsets you when the people around you don't care about larger, systemic problems <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>You need more time alone than most people you have met <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>You need a little more time to think before you answer in a conversation <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>You prefer to talk about your special interests rather than other topics <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>It irritates you when others interrupt your routine tasks or an activity you are doing <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>You only like certain kinds of humour, often not the kinds most people like <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>You find it hard to keep a conversation going on \"отвлеченные темы\" (<em>abstract / off-topic subjects<\/em>). In the extracted text the wording is broken into \"Вам трудно\" … \"поддерживать течение разговора на отвлеченные темы\", split by the \"Другое:\" label <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>Other: a free line for any social difference of your own that is not on the list (\"Другое:\") <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<\/ol>\n<h3>Part B exercise (four reflection questions on coping and self-talk)<\/h3>\n<p><strong>Purpose / when to use.<\/strong> Do this right after the checklist. It takes one key social difference and looks at it from the outside (behaviour) and from the inside (self-talk). The aim is a more respectful inner dialogue. The instruction reads: \"Ответьте на эти вопросы так, как считаете нужным. Доверьтесь своим ощущениям.\" (<em>Answer these questions as you see fit. Trust your feelings.<\/em>) There are no right answers. You go by what feels true <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.<\/p>\n<ol>\n<li><strong>Pick the most troublesome difference.<\/strong> \"Какое социальное различие, отмеченное вами в Части Б [выше], с вашей точки зрения, вызвало наибольший социальный или коммуникативный дискомфорт/ конфликт в важных сферах вашей жизни?\" (<em>Which social difference that you ticked in Part B [above] has, in your view, caused the greatest social or communicative discomfort/conflict in important areas of your life?<\/em>) This narrows the work to the single difference that matters most <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<li><strong>Outward coping.<\/strong> \"Как вы в настоящее время справляетесь с этим социальным различием, когда оно проявляется в присутствии других людей?\" (<em>How do you currently cope with this social difference when it shows up in the presence of other people?<\/em>) This question asks what you do in front of others when the trait appears <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<li><strong>Inward coping.<\/strong> \"Как вы в настоящее время справляетесь с этим социальным различием внутренне, когда оно возникает (что вы говорите себе)?\" (<em>How do you currently cope with this social difference internally when it arises (what do you say to yourself)?<\/em>) This question brings your current self-talk into view <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<li><strong>Reframe the self-talk.<\/strong> \"Как вы могли бы изменить свой внутренний диалог в таких ситуациях, чтобы проявлять еще большее уважение к особенностям вашего мышления [сохраняя при этом уважение к особенностям мышления окружающих вас людей]?\" (<em>How could you change your inner dialogue in such situations so as to show even greater respect for the particularities of your own thinking [while still respecting the particularities of thinking of the people around you]?<\/em>) Respect for yourself and respect for others are meant to be held together here, not traded off <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<\/ol>\n<h2>Tools and resources mentioned<\/h2>\n<ul>\n<li><strong>Diagnostic Interview for ADHD in adults (DIVA)<\/strong>, Kooij, J. J. S., &amp; Francken, M. H. (2007a). The book lists it as a reference for Part B <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<li><strong>Monteiro Interview Guidelines for Diagnosing the Autism Spectrum, Second Edition (MIGDAS-2)<\/strong>, Monteiro, M. J., &amp; Stegall, S. (2018). The book lists it as a reference for Part B <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<li><strong>\"What is Autistic Masking? Insights of a Neurodivergent Clinician\"<\/strong>, Neff, M. A. (n.d.), a blog article on neurodivergentinsights.com. The book lists it as the reference for Part A (the previous part of the workbook) <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span>.\n<\/li>\n<\/ul>\n<h2>Notable quotes<\/h2>\n<blockquote>\n<p>\"Поставьте ✔ рядом с каждым пунктом, который вам откликается\" (<em>Put a ✔ next to every item that resonates with you<\/em>) — the book <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"Доверьтесь своим ощущениям.\" (<em>Trust your feelings.<\/em>) — the book <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>, p. 6]<\/span><\/p>\n<\/blockquote>\n<h2>Caveats, disagreements and open questions<\/h2>\n<ul>\n<li>(!) UNCLEAR: the list is said to cover neurodivergent people in general (autistic people, people with ADHD, gifted people), but it is also described as differences \"обнаруженных у аутичных людей\" (<em>found in autistic people<\/em>). The book does not say how far the items apply to non-autistic neurodivergent people <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>The book hedges its framing. Ticked items point to areas of \"возможного\" (<em>possible<\/em>) deviation from neurotypical norms. The checklist is presented as self-reflection, not as a diagnosis <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 4]<\/span>.\n<\/li>\n<li>(!) UNCLEAR: \"Вы предпочитаете говорить о своих особых интересах, а не на другие темы\" (<em>You prefer to talk about your special interests rather than other topics<\/em>) appears twice on p. 5. It is counted once above (item 26). The repeat looks like a duplicate in the source <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>(!) UNCLEAR: in item 29, the topic scope calls this \"small-talk difficulty\", but the source wording is \"отвлеченные темы\", which literally means abstract or off-topic subjects. The PDF layout also splits the sentence around the \"Другое:\" label <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 5]<\/span>.\n<\/li>\n<li>(!) INCOMPLETE: no scoring or interpretation is given for the number of items ticked <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 4–5]<\/span>.\n<\/li>\n<\/ul>\n<h2>Resources and links<\/h2>\n<p>Every link and file shared in this topic's posts. <strong>Resources<\/strong> can be used directly (files, guides, articles and studies, free tools, project websites, free videos and podcasts); <strong>external links<\/strong> lead to products, courses, services, shops and personal pages. ★ = recommended by the author. Give them to the user when relevant.<\/p>\n<h3>Resources<\/h3>\n<ul>\n<li><strong>Neff, M. A. — What is Autistic Masking? (Insights of a Neurodivergent Clinician)<\/strong> (article) — Blog article by a neurodivergent clinician explaining what autistic masking is; cited in the book's reference list as a source for the masking material. Shared as a reference, not as a personal recommendation. <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>]<\/span> → <a href=\"https://neurodivergentinsights.com/blog/what-is-masking-in-autism\" target=\"_blank\" rel=\"noopener\">neurodivergentinsights.com/blog/what-is-masking-in-autism<\/a>\n<\/li>\n<\/ul>\n<h2>Source messages<\/h2>\n<p>#4 (p. 4), #5 (p. 5), #6 (p. 6)<\/p>"}]}],"pages":{"home":"<h1>Стратегии маскинга (камуфляжа) — Knowledge Base<\/h1>\n<p>A full-insight knowledge base built from the book “Стратегии маскинга (камуфляжа)” by Neuro Spicy RU (2025) by the tg-archivist toolkit. Every knowledge file contains the complete, self-sufficient set of insights for its topic (frameworks, step-by-step methods, exercises and lists reproduced in full), cited to source passages with their page. Topics are discovered from the text (the book's contents is a guide), so a topic may gather pages from several chapters. Nothing is invented; uncertainty is marked <strong>(!)<\/strong>.<\/p>\n<h2>About the book<\/h2>\n<h2>Book in one paragraph<\/h2>\n<p>«Стратегии маскинга (камуфляжа)» (Neuro Spicy RU, 2025) is a short self-assessment workbook in Russian: 6 PDF pages, about 1,000 words. Its running header is «Исследование камуфлирования [+ Другие нейрокомплексные социальные различия]» (\"Exploring camouflaging [+ other neurocomplex social differences]\"). Part A is a tick-box checklist of camouflaging strategies \"common among autistic people\", sorted into compensation, masking and assimilation. A five-question reflection follows it, asking where one trait came from, how it helped, what it cost and when it was not needed. Part B is a checklist of 30 common neurodivergent social differences, followed by a four-question exercise on coping and self-talk. It has no theory chapters or treatment plan.<\/p>\n<h2>Author and voice<\/h2>\n<p>Every page carries the note «Перевод: Нейропряность», so this is a translation published by Neuro Spicy RU (Нейропряность). The original author is not named. The references credit Part A to M. A. Neff, \"What is Autistic Masking? Insights of a Neurodivergent Clinician\" (neurodivergentinsights.com). Part B draws on Kooij &amp; Francken's DIVA (2007) and Monteiro &amp; Stegall's MIGDAS-2 (2018). The voice is plain and second-person, written as instructions and questions («Поставьте ✔…», «Доверьтесь своим ощущениям»). It uses terms such as камуфлирование, маскинг, аллистичный, нейротипичные нормы and нейрокомплексные личности.<\/p>\n<h2>Perspective and stance<\/h2>\n<p>The book is neurodiversity-affirming. Traits are framed as \"possible social deviation from neurotypical norms\", not as deficits. Masking is treated as something that helped in the past and also had a personal cost. The final question asks how to make one's inner dialogue more respectful of one's own way of thinking while still respecting other people's. Its evidence comes from a clinician's blog and two diagnostic interview tools. It has no case stories or research data.<\/p>\n<h2>Audience<\/h2>\n<p>The book addresses autistic people and also other \"neurocomplex\" people (ADHD, gifted and others), including readers who do not identify as autistic. Readers fill it in order: tick items, then answer the exercises.<\/p>\n<h2>How to use this knowledge<\/h2>\n<p>It is useful for listing concrete signs of masking, compensation and assimilation, for listing neurodivergent social differences, and for reflective self-inquiry questions. Attribute as \"According to Neuro Spicy RU in «Стратегии маскинга (камуфляжа)»\" and add the page references given in the knowledge files. Where relevant, mention that it is a translation built on Neff, DIVA and MIGDAS-2. Quote checklist items verbatim when wording matters. The book states no licence or sharing terms.<\/p>\n<h2>Constraints and caveats<\/h2>\n<p>The book is a reflection tool, not a diagnostic instrument, although parts of it come from diagnostic interviews. Ticked items should not be presented as evidence of autism or ADHD. It does not say whether it replaces professional assessment or therapy, and it gives no safety guidance. It contains no scoring, norms or validation data. No commercial offers appear.<\/p>\n<h2>At a glance<\/h2>\n<ul>\n<li><strong>Book:<\/strong> “Стратегии маскинга (камуфляжа)” by Neuro Spicy RU (2025)\n<\/li>\n<li><strong>Source:<\/strong> <code>raw-exports/strategii-maskinga/Стратегии маскинга.pdf<\/code> (pdf, 6 pages) — kept locally, never published\n<\/li>\n<li><strong>Passages:<\/strong> 6 (6 with text; ~1,015 words) — for a PDF one passage = one page, <code>#id<\/code> = PDF page; citations in the knowledge files also give the printed page\n<\/li>\n<li><strong>Topics:<\/strong> 2 in 1 domains (2 extracted, ~3,204 words of knowledge)\n<\/li>\n<li><strong>Excluded as non-knowledge:<\/strong> 0 passages (<a href=\"#\" class=\"nav-link\" data-page=\"excluded\">ledger<\/a>)\n<\/li>\n<li><strong>Structure:<\/strong> <a href=\"00_recon.md\" target=\"_blank\" rel=\"noopener\">book contents and how the text was prepared<\/a>\n<\/li>\n<\/ul>\n<h2>How to use<\/h2>\n<ul>\n<li><strong>Read / study:<\/strong> open a knowledge file below, or <code>library.html<\/code> (offline, every citation expands to the original passage).\n<\/li>\n<li><strong>NotebookLM / learning tools:<\/strong> upload files from <a href=\"notebooklm/README.md\" target=\"_blank\" rel=\"noopener\"><code>notebooklm/<\/code><\/a> — the same full content, packaged per domain.\n<\/li>\n<li><strong>Agents:<\/strong> <a href=\"agent-kb/README.md\" target=\"_blank\" rel=\"noopener\"><code>agent-kb/<\/code><\/a> is a ready-to-install skill (book profile + domain routing tables + one reference file per topic).\n<\/li>\n<li><strong>Whole library:<\/strong> this book is one of several sources; the cross-source hub and guide are in the library root (<code>hub.html<\/code>, <code>KNOWLEDGE_INDEX.md<\/code>, <code>TG_INSIGHTS_GUIDE.md<\/code>).\n<\/li>\n<li><strong>Provenance:<\/strong> <code><span class=\"cite\">[<span class=\"chip\" data-mid=\"40\">#40<\/span>, p. 37]<\/span><\/code> = passage #40 of the book (for a PDF: PDF page 40), printed page 37.\n<\/li>\n<\/ul>\n<h2>How this was built<\/h2>\n<ol>\n<li><strong>Parsing is mechanical<\/strong> — the document's text layer (or local OCR for scanned pages) is cut into passages (<code>parsed/messages.jsonl<\/code>, full text in <code>parsed/transcript.md<\/code>); running headers/footers and page numbers are removed and the table of contents is recovered (<a href=\"00_recon.md\" target=\"_blank\" rel=\"noopener\">recon<\/a>).\n<\/li>\n<li><strong>The book's structure is a guide, not a cage<\/strong> — topics are discovered from per-passage cards with the contents as a hint; every knowledge passage is assigned to ≥1 topic.\n<\/li>\n<li><strong>Knowledge files follow the Insight Extraction Standard<\/strong> (full knowledge, not pointers) and pass mechanical depth QA: coverage, density vs source, complete enumerations, no pointer phrases, valid citations, verbatim quotes.\n<\/li>\n<li><strong>Derived artifacts are mechanical<\/strong> — <code>library.html<\/code>, <code>notebooklm/<\/code>, <code>agent-kb/<\/code>, glossary, people and resources are generated from the knowledge files.\n<\/li>\n<\/ol>\n<p>See <a href=\"99_qa_report.md\" target=\"_blank\" rel=\"noopener\">99_qa_report.md<\/a>.<\/p>","people":"<h1>People — Стратегии маскинга (камуфляжа)<\/h1>\n<p>Authors, guests, experts and thinkers, with what they contribute.<\/p>\n<ul>\n<li><strong>J. J. S. Kooij &amp; M. H. Francken<\/strong> — authors of the Diagnostic Interview for ADHD in adults (DIVA, 2007), listed as a source for Part B [passage #6] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<li><strong>M. A. Neff<\/strong> — neurodivergent clinician; \"What is Autistic Masking? Insights of a Neurodivergent Clinician\" is listed as the source for Part A [passage #6] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<li><strong>M. J. Monteiro &amp; S. Stegall<\/strong> — authors of the Monteiro Interview Guidelines for Diagnosing the Autism Spectrum, Second Edition (MIGDAS-2, 2018), listed as a source for Part B [passage #6] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<\/ul>","glossary":"<h1>Glossary — Стратегии маскинга (камуфляжа)<\/h1>\n<p>Recurring terms, jargon and coined concepts with source-grounded definitions.<\/p>\n<ul>\n<li><strong>аллистичный<\/strong> — allistic: non-autistic (glossed by the book as \"не аутичным людям\") [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/camouflaging-strategies-checklist\">Camouflaging strategies checklist: compensation, masking and assimilation (Part A)<\/a>\n<\/li>\n<li><strong>внутренний диалог<\/strong> — inner dialogue / self-talk: what you tell yourself when a social difference shows up [passage #6] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<li><strong>Камуфлирование / камуфляж / маскировка<\/strong> — camouflaging: the umbrella for strategies autistic and other neurodivergent people use to deviate less visibly from neurotypical social norms; the book splits it into compensation, masking and assimilation [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/camouflaging-strategies-checklist\">Camouflaging strategies checklist: compensation, masking and assimilation (Part A)<\/a>\n<\/li>\n<li><strong>камуфляж/маскировка<\/strong> — camouflaging / masking: strategies neurodivergent people use to fit social norms; the subject of the checklist [passage #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<li><strong>нейрокомплексные личности<\/strong> — \"neurocomplex\" individuals: the book's term for neurodivergent people beyond autism [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/camouflaging-strategies-checklist\">Camouflaging strategies checklist: compensation, masking and assimilation (Part A)<\/a>\n<\/li>\n<li><strong>нейрокомплексные люди<\/strong> — \"neurocomplex people\": the book's term for neurodivergent people (autistic people, people with ADHD, gifted people and others) [passage #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<li><strong>нейроотличные социальные черты/различия<\/strong> — neurodivergent social traits/differences: ways social behaviour departs from neurotypical norms [passage #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<li><strong>социальное отклонение от нейротипичных норм<\/strong> — social deviation from neurotypical norms: what ticking the checklist items is meant to locate [passage #1, #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/camouflaging-strategies-checklist\">Camouflaging strategies checklist: compensation, masking and assimilation (Part A)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a>\n<\/li>\n<li><strong>Стратегии ассимиляции<\/strong> — assimilation strategies: pretending to be \"normal\", wearing a mask or facade, performing, leaning on others or avoiding interaction in order to fit in [passage #2] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/camouflaging-strategies-checklist\">Camouflaging strategies checklist: compensation, masking and assimilation (Part A)<\/a>\n<\/li>\n<li><strong>Стратегии компенсации<\/strong> — compensation strategies: actively learning, scripting and copying social behaviour (scripts, repeated phrases, mimicry, studying social skills from people and media) to make up for social differences [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/camouflaging-strategies-checklist\">Camouflaging strategies checklist: compensation, masking and assimilation (Part A)<\/a>\n<\/li>\n<li><strong>Стратегии маскинга<\/strong> — masking strategies: continuously monitoring and adjusting one's body language, facial expressions and eye contact and managing the impression one makes [passage #1, #2] · <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/camouflaging-strategies-checklist\">Camouflaging strategies checklist: compensation, masking and assimilation (Part A)<\/a>\n<\/li>\n<\/ul>","resources":"<h1>Resources shared in the book<\/h1>\n<p>Things a reader can use directly: attached files (PDF guides, checklists, audio), articles and studies, free guides, tools and apps, websites of projects and organisations, free videos and podcasts. ★ = recommended by the author. Each entry names its source message; the topic heading links to the knowledge file, whose section <em>Resources and links<\/em> lists the same items.<\/p>\n<h2>Camouflaging and neurodivergent social differences: self-assessment workbook → <a href=\"#\" class=\"nav-link\" data-topic=\"camouflaging-self-assessment/neurodivergent-social-differences-checklist\">Neurodivergent social differences checklist and respectful self-talk (Part B)<\/a><\/h2>\n<ul>\n<li><strong>Neff, M. A. — What is Autistic Masking? (Insights of a Neurodivergent Clinician)<\/strong> (article) — Blog article by a neurodivergent clinician explaining what autistic masking is; cited in the book's reference list as a source for the masking material. Shared as a reference, not as a personal recommendation. <span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>]<\/span> → <a href=\"https://neurodivergentinsights.com/blog/what-is-masking-in-autism\" target=\"_blank\" rel=\"noopener\">neurodivergentinsights.com/blog/what-is-masking-in-autism<\/a>\n<\/li>\n<\/ul>","links":"<h1>External links shared in the book<\/h1>\n<p>Links to products and shops (including book store pages), courses and programmes, services, personal and author websites, profiles and channels. ★ = recommended by the author. Each entry names its source message; the topic heading links to the knowledge file, whose section <em>Resources and links<\/em> lists the same items. Useful resources are on the <em>Resources<\/em> page.<\/p>\n<p>(none yet)<\/p>","files":"<h1>Files &amp; media index<\/h1>\n<p>All media referenced in the export with message context and relative path.<\/p>","excluded":"<h1>Excluded passages (not knowledge)<\/h1>\n<p>Front and back matter (title and copyright pages, contents, acknowledgements, divider and blank pages, indexes) and promotion are kept in <code>parsed/messages.jsonl<\/code> for fidelity but are not part of the knowledge files. Nothing is dropped silently — every excluded passage is listed here.<\/p>"},"meta":{"content_count":6,"service_count":0,"topic_count":2,"domain_count":1},"kb_slug":"strategii-maskinga","source":{"kind":"book","units":"passages","byline":"“Стратегии маскинга (камуфляжа)” by Neuro Spicy RU (2025)","request_url":"https://coreference.notion.site/42105961cce6806da4bfc07601c4263e?pvs=105","documents":[{"title":"Стратегии маскинга","format":"pdf","pages":6,"path":"raw-exports/strategii-maskinga/Стратегии маскинга.pdf","href":"raw-exports/strategii-maskinga/%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D0%B8%20%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D0%BD%D0%B3%D0%B0.pdf"}]},"root_rel":"../../.."}</script>
+<script src="library-messages.js"></script>
+<script src="../../../index/notebooklm.js"></script>
+<script>
+window.tgxNLM=(function(){
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function href(rootRel,p){return (rootRel?rootRel+'/':'')+p.split('/').map(encodeURIComponent).join('/')}
+  function copy(text,btn){
+    function done(){var t=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=t},1400)}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done,fallback)}else fallback();
+    function fallback(){var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done()}catch(e){prompt('Copy:',text)}ta.remove()}
+  }
+  var modal=null;
+  function shell(){
+    if(modal)return modal;
+    modal=document.createElement('div');modal.className='tgx-modal tgx-nlm';
+    modal.innerHTML='<div role="dialog" aria-label="NotebookLM files"></div>';
+    modal.addEventListener('click',function(e){if(e.target===modal)close()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+    document.body.appendChild(modal);return modal;
+  }
+  function close(){if(modal)modal.classList.remove('open')}
+  // opts: {rootRel, title, area, kb, topicKey}  (topicKey = "<kb>/<domain>/<topic>")
+  function open(opts){
+    var D=window.TG_NOTEBOOKLM, m=shell(), box=m.firstChild, rr=opts.rootRel||'';
+    if(!D){box.innerHTML='<h4>NotebookLM files</h4><p>The cross-channel NotebookLM index (<code>index/notebooklm.js</code>) is missing. Run <code>python3 tg-archivist/archivist.py sync</code> in the library folder, then reload.</p><div class="tgx-row"><button class="tgx-btn" data-x>Close</button></div>';
+      box.querySelector('[data-x]').onclick=close;m.classList.add('open');return}
+    var t=opts.topicKey?D.topics[opts.topicKey]:null, areaName=opts.area||(t&&t.area), A=D.areas[areaName]||{files:[]};
+    var mine=t&&t.file, h=[];
+    h.push('<h4>NotebookLM — '+esc(opts.title||areaName)+'</h4>');
+    h.push('<p>NotebookLM files are the same full knowledge as plain study text (one file per domain or part of a domain), ready to upload as sources.</p>');
+    if(mine){var f=A.files.filter(function(x){return x.path===mine})[0];
+      h.push('<h5>This topic</h5><ul><li class="here"><a href="'+esc(href(rr,mine))+'" target="_blank">'+esc(mine.split('/').pop())+'</a> <small>· '+esc(f?f.channel:'')+(f?' · '+esc(f.title)+' · ~'+f.words.toLocaleString()+' words':'')+'</small></li></ul>')}
+    var chans={};A.files.forEach(function(f){(chans[f.channel]=chans[f.channel]||[]).push(f)});
+    var n=Object.keys(chans).length, words=A.files.reduce(function(s,f){return s+f.words},0);
+    h.push('<h5>All files on “'+esc(areaName)+'” — '+A.files.length+' file'+(A.files.length===1?'':'s')+' from '+n+' channel'+(n===1?'':'s')+' (~'+words.toLocaleString()+' words)</h5>');
+    if(!A.files.length)h.push('<p>No NotebookLM files for this area yet (topics not extracted).</p>');
+    Object.keys(chans).forEach(function(c){
+      h.push('<p><b>'+esc(c)+'</b></p><ul>'+chans[c].map(function(f){
+        return '<li'+(f.path===mine?' class="here"':'')+'><a href="'+esc(href(rr,f.path))+'" target="_blank">'+esc(f.name)+'</a> <small>· '+esc(f.title)+' · ~'+f.words.toLocaleString()+' words — '+esc(f.topics.join('; '))+'</small></li>'}).join('')+'</ul>')});
+    // full path of a library file, from where this page was opened (file:// → a local path; http(s) → a URL)
+    var base=new URL((rr?rr+'/':'')+'.',location.href);
+    var abs=function(p){var u=new URL(p,base);return u.protocol==='file:'?decodeURIComponent(u.pathname):u.href};
+    if(A.folder){
+      h.push('<h5>Upload them together</h5><p>Ready-made folder with copies of all of these files: <a href="'+esc(href(rr,A.folder+'README.md'))+'" target="_blank" title="Opens the list of files in that folder"><code>'+esc(A.folder)+'</code></a>. In NotebookLM: <i>New notebook → Add source → Upload</i>, then select every <code>.md</code> file in that folder (in the macOS file dialog press <b>⌘⇧G</b> and paste the folder path).</p>');
+      h.push('<div class="tgx-row"><button class="tgx-btn tgx-primary" data-c1>Copy folder path</button><button class="tgx-btn" data-c2>Copy all file paths</button>'+(mine?'<button class="tgx-btn" data-c3>Copy this topic’s file path</button>':'')+'<button class="tgx-btn" data-x>Close</button></div>');
+    } else h.push('<div class="tgx-row"><button class="tgx-btn" data-x>Close</button></div>');
+    var ch=opts.kb&&D.channels[opts.kb];
+    if(ch)h.push('<p style="margin-top:10px"><small>Whole-channel pack of '+esc(ch.title)+': <a href="'+esc(href(rr,ch.readme))+'" target="_blank">'+esc(ch.folder)+'</a></small></p>');
+    box.innerHTML=h.join('');
+    var q=function(s){return box.querySelector(s)};
+    q('[data-x]').onclick=close;
+    if(q('[data-c1]'))q('[data-c1]').onclick=function(){copy(abs(A.folder),this)};
+    if(q('[data-c2]'))q('[data-c2]').onclick=function(){copy(A.files.map(function(f){return abs(f.path)}).join('\n'),this)};
+    if(q('[data-c3]'))q('[data-c3]').onclick=function(){copy(abs(mine),this)};
+    m.classList.add('open');
+  }
+  function count(area){var D=window.TG_NOTEBOOKLM;return D&&D.areas[area]?D.areas[area].files.length:0}
+  return {open:open,close:close,count:count};
+})();
+</script>
+<script>
+
+(function () {
+  var DATA = JSON.parse(document.getElementById('app-data').textContent);
+  // The original posts live in library-messages.js next to this page (kept out of published copies of the library).
+  var messages = window.TG_LIB_MESSAGES || DATA.messages || {}, tree = DATA.tree, pages = DATA.pages;
+  var NO_POSTS = !Object.keys(messages).length;
+  var SRC = DATA.source || { kind: 'channel', units: 'messages' };
+  // A book's own file: opens from raw-exports/ locally; published copies leave it out and offer the request form.
+  var DOCS = SRC.documents || [];
+  function requestLink(label) {
+    return SRC.request_url ? '<a href="' + attrEsc(SRC.request_url) + '" target="_blank" rel="noopener">' + (label || 'Request the book / source') + ' ↗</a>' : '';
+  }
+  function docLink(d, page) {
+    var pdf = (d.format || '').toLowerCase() === 'pdf';
+    return '<a href="' + attrEsc(d.href + (page && pdf ? '#page=' + page : '')) + '" target="_blank" rel="noopener">' +
+      (page && pdf ? 'Open page ' + page + ' in the book' : 'Open the book' + (d.format ? ' (' + esc(d.format.toUpperCase()) + ')' : '')) + ' ↗</a>';
+  }
+  function bookFilesHtml(full) {
+    if (SRC.kind !== 'book') return '';
+    if (NO_POSTS || !DOCS.length) {
+      return full ? '<div class="book-files"><strong>The book itself</strong><p>The book file is not included in this published copy of the library — the knowledge here is synthesized from it. ' +
+        'Want the book or the source? ' + requestLink() + '</p></div>' : requestLink();
+    }
+    if (!full) return DOCS.map(function (d) { return docLink(d); }).join('<br>');
+    return '<div class="book-files"><strong>The book itself</strong><ul>' + DOCS.map(function (d) {
+      return '<li>' + docLink(d) + ' — ' + esc(d.title || '') + (d.pages ? ' · ' + d.pages + ' pages' : '') + '<br><code>' + esc(d.path) + '</code></li>';
+    }).join('') + '</ul><p>Each passage chip (<code>#40</code>) also has a link that opens its page in the file.</p></div>';
+  }
+  var bookFileEl = document.getElementById('book-file');
+  if (bookFileEl) bookFileEl.innerHTML = bookFilesHtml(false);
+
+  var root = document.documentElement;
+  var savedTheme = localStorage.getItem('nb-theme');
+  if (savedTheme) root.setAttribute('data-theme', savedTheme);
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var cur = root.getAttribute('data-theme');
+    var next = cur === 'dark' ? 'light' : (cur === 'light' ? 'dark' : (matchMedia('(prefers-color-scheme: dark)').matches ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('nb-theme', next);
+  });
+
+  var treeEl = document.getElementById('tree');
+  var pageEl = document.getElementById('page');
+  var searchEl = document.getElementById('search');
+  var searchResultsEl = document.getElementById('search-results');
+
+  // ---- build sidebar tree ----
+  var topicIndex = {}; // path -> {domain, topic}
+  tree.forEach(function (domain) {
+    var dNode = document.createElement('div');
+    dNode.className = 'domain-node';
+    var dTitle = document.createElement('div');
+    dTitle.className = 'domain-title';
+    dTitle.innerHTML = '<span class="caret">&#9660;</span><span>' + domain.domain + '</span>';
+    dTitle.addEventListener('click', function () { dNode.classList.toggle('collapsed'); });
+    var ul = document.createElement('ul');
+    ul.className = 'topic-list';
+    domain.topics.forEach(function (topic) {
+      topicIndex[topic.path] = { domain: domain, topic: topic };
+      var li = document.createElement('li');
+      li.className = 'topic-item';
+      var a = document.createElement('a');
+      a.href = '#';
+      a.dataset.topic = topic.path;
+      a.innerHTML = topic.title + '  <span class="count">(' + topic.count + ')</span>';
+      a.addEventListener('click', function (e) { e.preventDefault(); navigateTopic(topic.path); });
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    dNode.appendChild(dTitle);
+    dNode.appendChild(ul);
+    treeEl.appendChild(dNode);
+  });
+
+  document.querySelectorAll('#page-nav a.nav-link').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); navigatePage(a.dataset.page); });
+  });
+
+  function setActiveLink(selector, matchAttr, value) {
+    document.querySelectorAll(selector).forEach(function (el) { el.classList.remove('active'); });
+    if (value) {
+      var el = document.querySelector(selector + '[' + matchAttr + '="' + value + '"]');
+      if (el) el.classList.add('active');
+    }
+  }
+
+  function formatDateRange(dr) {
+    if (!dr || !dr[0]) return '';
+    return dr[0] === dr[1] ? dr[0] : (dr[0] + ' … ' + dr[1]);
+  }
+
+  function renderMsgCard(id) {
+    var rec = messages[String(id)];
+    if (!rec) {
+      return NO_POSTS
+        ? '<div class="msg-not-found">' + (SRC.kind === 'book' ? 'Passage #' + id + ' — the text of the book is not included in this copy of the library; the knowledge above is synthesized from it. ' + requestLink() : 'Post #' + id + ' — the original posts are not included in this copy of the library; the knowledge above is synthesized from them.') + '</div>'
+        : '<div class="msg-not-found">Message #' + id + ' not found in export (deleted or out of range).</div>';
+    }
+    var lines = [];
+    lines.push('<div class="msg-meta-line">');
+    if (rec.reply_to_id) lines.push('&#8618; reply to #' + rec.reply_to_id + ' &nbsp; ');
+    if (rec.forwarded_from) lines.push('forwarded from <strong>' + esc(rec.forwarded_from) + '</strong>' + (rec.forwarded_date ? ' (' + esc(rec.forwarded_date) + ')' : '') + ' &nbsp; ');
+    if (rec.edited) lines.push('(edited) &nbsp; ');
+    lines.push('</div>');
+    if (rec.text) {
+      lines.push('<div class="msg-text">' + esc(rec.text) + '</div>');
+    } else if (rec.type === 'service') {
+      lines.push('<div class="msg-text"><em>[service message' + (rec.service_kind ? ': ' + esc(rec.service_kind) : '') + ']</em> ' + esc(rec.text || '') + '</div>');
+    } else {
+      lines.push('<div class="msg-text"><em>[no text' + ((rec.media && rec.media.length) ? '' : ' or media') + ']</em></div>');
+    }
+    if (rec.source_kind === 'book' && DOCS.length) {
+      var d = DOCS[rec.doc || 0] || DOCS[0];
+      lines.push('<div class="book-open">' + docLink(d, rec.page) + '</div>');
+    }
+    if (rec.poll) {
+      lines.push('<div class="msg-meta-line">Poll: ' + esc(JSON.stringify(rec.poll)) + '</div>');
+    }
+    (rec.media || []).forEach(function (m) {
+      if (m.type === 'photo' && m.relative_path) {
+        lines.push('<img src="' + attrEsc(m.relative_path) + '" loading="lazy" alt="photo" onclick="window.__nbLightbox(this.src)">');
+      } else if (m.relative_path) {
+        lines.push('<a class="media-link" href="' + attrEsc(m.relative_path) + '" target="_blank" rel="noopener">[' + esc(m.type || 'file') + '] ' + esc(m.filename || m.relative_path) + '</a>');
+      } else {
+        lines.push('<div class="msg-meta-line">[' + esc(m.type || 'media') + ' not exported: ' + esc(m.filename || '') + ']</div>');
+      }
+    });
+    (rec.media_text || []).forEach(function (t) {
+      if (t.kind === 'article') {
+        lines.push('<div class="msg-meta-line">Linked Telegraph longread, full text saved in the library (' + esc(t.file || '') +
+          '; original: <a href="' + attrEsc(t.url || '') + '" target="_blank" rel="noopener">' + esc(t.url || '') + '</a>):</div>' +
+          '<div class="msg-text media-text">' + esc(t.text) + '</div>');
+        return;
+      }
+      lines.push('<div class="msg-meta-line">Text transcribed from ' + esc(t.file || 'media') + ':</div><div class="msg-text media-text">' + esc(t.text) + '</div>');
+    });
+    if (rec.embedded_links && rec.embedded_links.length) {
+      lines.push('<div class="msg-meta-line">Links: ' + rec.embedded_links.map(function (l) {
+        return '<a href="' + attrEsc(l) + '" target="_blank" rel="noopener">' + esc(l) + '</a>';
+      }).join(', ') + '</div>');
+    }
+    var head = rec.source_kind === 'book'
+      ? '<span>#' + id + '</span> <strong>' + esc(rec.loc || '') + '</strong> <span>' + esc(rec.section || '') + '</span>'
+      : '<span>#' + id + '</span> <strong>' + esc(rec.author || rec.from_name || '') + '</strong> <span>' + esc(rec.date || '') + '</span>';
+    return (
+      '<div class="msg-card" data-mid="' + id + '">' +
+      '<div class="msg-card-head msg-card-toggle">' + head + '</div>' +
+      '<div class="msg-card-body">' + lines.join('') + '</div>' +
+      '</div>'
+    );
+  }
+
+  // Source-list cards ("Show all source messages", search jumps): the head folds/unfolds the body.
+  // Each head is wired exactly once (data-wired), so a click always toggles exactly once.
+  function wireMsgCards(container) {
+    container.querySelectorAll('.msg-card-head').forEach(function (head) {
+      if (head.dataset.wired) return;
+      head.dataset.wired = '1';
+      head.addEventListener('click', function () {
+        var card = head.parentElement;
+        if (card._chip) { closeInline(card._chip); return; }
+        card.classList.toggle('open');
+      });
+    });
+  }
+
+  // Inline citation cards: every chip owns its own card. First click opens the original message right
+  // under the chip's paragraph/list item; a second click on the same chip (or on the card's head / ×)
+  // removes the card and puts the page back where it was.
+  var contentEl = document.getElementById('content');
+  function blockFor(chip) {
+    var b = chip.closest('li, p, blockquote, td, th, h1, h2, h3, h4, h5, h6, .topic-card');
+    if (!b || !pageEl.contains(b)) {
+      b = chip;
+      while (b.parentElement && b.parentElement !== pageEl) b = b.parentElement;
+    }
+    return b;
+  }
+  function placeCard(chip, card) {
+    var b = blockFor(chip);
+    var tag = b.tagName;
+    if (tag === 'LI') {  // inside the item, before any nested list, so list numbering stays intact
+      var nested = null;
+      for (var i = 0; i < b.children.length; i++) {
+        if (/^(UL|OL)$/.test(b.children[i].tagName)) { nested = b.children[i]; break; }
+      }
+      if (nested) b.insertBefore(card, nested); else b.appendChild(card);
+    } else if (tag === 'TD' || tag === 'TH') {
+      b.appendChild(card);
+    } else {
+      // after the block, but after any cards other chips of the same block already opened
+      var after = b;
+      while (after.nextElementSibling && after.nextElementSibling.classList.contains('msg-card') && after.nextElementSibling._chip) {
+        after = after.nextElementSibling;
+      }
+      after.insertAdjacentElement('afterend', card);
+    }
+  }
+  function closeInline(chip) {
+    var card = chip._card;
+    if (!card) return;
+    card.remove();
+    chip._card = null;
+    chip.classList.remove('on');
+    // put the chip back exactly where it was on screen before the message was opened
+    if (chip._at != null) contentEl.scrollTop += chip.getBoundingClientRect().top - chip._at;
+  }
+  function openInline(chip) {
+    var mid = chip.dataset.mid;
+    var holder = document.createElement('div');
+    holder.innerHTML = renderMsgCard(mid);
+    var card = holder.firstChild;
+    card.classList.add('open', 'inline');
+    var head = card.querySelector('.msg-card-head');
+    if (head) head.insertAdjacentHTML('beforeend', '<span class="msg-close" title="Close">&times;</span>');
+    card._chip = chip;
+    chip._card = card;
+    chip._at = chip.getBoundingClientRect().top;
+    chip.classList.add('on');
+    placeCard(chip, card);
+    wireMsgCards(card);
+    var r = card.getBoundingClientRect(), c = contentEl.getBoundingClientRect();
+    if (r.bottom > c.bottom || r.top < c.top) card.scrollIntoView({ block: 'nearest' });
+  }
+  function wireChips(container) {
+    container.querySelectorAll('.chip[data-mid]').forEach(function (chip) {
+      if (chip.dataset.wired) return;
+      chip.dataset.wired = '1';
+      chip.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (chip._card && chip._card.isConnected) closeInline(chip);
+        else openInline(chip);
+      });
+    });
+  }
+
+  function wireNavLinks(container) {
+    container.querySelectorAll('.nav-link').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (a.dataset.topic) navigateTopic(a.dataset.topic);
+        else if (a.dataset.page) navigatePage(a.dataset.page);
+      });
+    });
+  }
+
+  function navigateTopic(path) {
+    var entry = topicIndex[path];
+    if (!entry) return;
+    var domain = entry.domain, topic = entry.topic;
+    setActiveLink('.topic-item a', 'data-topic', path);
+    setActiveLink('#page-nav a', 'data-page', null);
+    var html = [];
+    html.push('<div class="topic-header"><span class="domain-tag">' + esc(domain.domain) + '</span>' +
+      '<span>' + topic.count + ' ' + SRC.units + '</span><span>' + esc(SRC.kind === 'book' ? (topic.pages || '') : formatDateRange(topic.date_range)) + '</span>' +
+      (window.tgxNLM ? '<button class="tgx-nlm-btn" id="nlm-btn" title="NotebookLM file of this topic, plus every channel\'s files on the same area">NotebookLM</button>' : '') +
+      '</div>');
+    html.push('<h1>' + esc(topic.title) + '</h1>');
+    if (topic.summary || (topic.answers || []).length || (topic.frameworks || []).length || (topic.concepts || []).length) {
+      var card = '<div class="topic-card">';
+      if (topic.summary) card += '<p>' + esc(topic.summary) + '</p>';
+      if ((topic.answers || []).length) card += '<div class="tc-label">Answers</div><ul>' + topic.answers.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul>';
+      if ((topic.frameworks || []).length) card += '<div class="tc-label">Frameworks &amp; methods</div><ul>' + topic.frameworks.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul>';
+      if ((topic.concepts || []).length) card += '<div class="tc-label">Concepts — the same subject in every channel</div><p class="tc-concepts">' +
+        topic.concepts.map(function (c) { return '<a class="tc-concept" href="' + esc((DATA.root_rel || '.') + '/hub.html#concept=' + encodeURIComponent(c)) + '" title="Open the Knowledge Hub filtered to this concept across all channels">' + esc(c) + '</a>'; }).join(' ') +
+        ((topic.also_areas || []).length ? '<br><span class="tc-also">Also relevant to: ' + topic.also_areas.map(esc).join(', ') + '</span>' : '') + '</p>';
+      html.push(card + '</div>');
+    }
+    html.push(topic.html);
+    html.push('<button id="toggle-all-sources">Show all ' + topic.ids.length + ' source ' + SRC.units + '</button>');
+    html.push('<div id="all-sources"></div>');
+    pageEl.innerHTML = html.join('\n');
+    wireChips(pageEl);
+    wireNavLinks(pageEl);
+    var nlmBtn = document.getElementById('nlm-btn');
+    if (nlmBtn) nlmBtn.addEventListener('click', function () {
+      window.tgxNLM.open({ rootRel: DATA.root_rel, topicKey: DATA.kb_slug + '/' + path, title: topic.title,
+                           area: domain.area, kb: DATA.kb_slug });
+    });
+    var btn = document.getElementById('toggle-all-sources');
+    var allEl = document.getElementById('all-sources');
+    var shown = false;
+    btn.addEventListener('click', function () {
+      shown = !shown;
+      if (shown && !allEl.dataset.built) {
+        allEl.innerHTML = topic.ids.slice().sort(function (a, b) { return a - b; }).map(renderMsgCard).join('');
+        allEl.dataset.built = '1';
+        wireMsgCards(allEl);
+      }
+      allEl.style.display = shown ? 'block' : 'none';
+      btn.textContent = (shown ? 'Hide' : 'Show all ') + topic.ids.length + ' source ' + SRC.units;
+    });
+    contentEl.scrollTop = 0;
+    location.hash = 'topic/' + path;
+  }
+
+  function navigatePage(key) {
+    setActiveLink('#page-nav a', 'data-page', key);
+    setActiveLink('.topic-item a', 'data-topic', null);
+    pageEl.innerHTML = (key === 'files' ? bookFilesHtml(true) : '') + (pages[key] || '<p><em>Missing page.</em></p>');
+    wireChips(pageEl);
+    wireNavLinks(pageEl);
+    contentEl.scrollTop = 0;
+    location.hash = 'page/' + key;
+  }
+
+  // ---- search ----
+  var searchTimer = null;
+  searchEl.addEventListener('input', function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(runSearch, 120);
+  });
+
+  function runSearch() {
+    var q = searchEl.value.trim().toLowerCase();
+    if (!q) {
+      searchResultsEl.classList.add('hidden');
+      searchResultsEl.innerHTML = '';
+      document.querySelectorAll('.domain-node, .topic-item').forEach(function (el) {
+        el.classList.remove('hidden-by-search');
+      });
+      return;
+    }
+    // filter tree by topic title/scope
+    tree.forEach(function (domain) {
+      var domainMatch = domain.domain.toLowerCase().indexOf(q) !== -1;
+      var anyTopicVisible = false;
+      var domainNode = Array.prototype.filter.call(treeEl.children, function (n) {
+        return n.querySelector('.domain-title span:last-child').textContent === domain.domain;
+      })[0];
+      domain.topics.forEach(function (topic) {
+        var match = domainMatch || topic.title.toLowerCase().indexOf(q) !== -1 ||
+          topic.scope.toLowerCase().indexOf(q) !== -1;
+        var li = domainNode.querySelector('a[data-topic="' + topic.path + '"]').closest('li');
+        li.classList.toggle('hidden-by-search', !match);
+        if (match) anyTopicVisible = true;
+      });
+      domainNode.classList.toggle('hidden-by-search', !anyTopicVisible);
+    });
+
+    // full-text search across message text (cap results)
+    var results = [];
+    for (var id in messages) {
+      var rec = messages[id];
+      if (rec.type !== 'content') continue;
+      var full = (rec.text || '') + ' ' + (rec.media_text || []).map(function (t) { return t.text; }).join(' ');
+      if (!full.trim()) continue;
+      if (full.toLowerCase().indexOf(q) !== -1) {
+        rec = Object.assign({}, rec, { text: full });
+        results.push(rec);
+        if (results.length >= 40) break;
+      }
+    }
+    if (results.length) {
+      searchResultsEl.classList.remove('hidden');
+      searchResultsEl.innerHTML = results.map(function (rec) {
+        var idx = rec.text.toLowerCase().indexOf(q);
+        var start = Math.max(0, idx - 30);
+        var snippet = esc(rec.text.substring(start, start + 90).replace(/\n/g, ' '));
+        return '<div class="sr-item" data-mid="' + rec.id + '">' +
+          '<div>#' + rec.id + ' &mdash; …' + snippet + '…</div>' +
+          '<div class="sr-meta">' + (rec.source_kind === 'book' ? esc(rec.loc || '') + ' · ' + esc(rec.section || '') : esc(rec.date || '') + ' · ' + esc(rec.author || '')) + '</div>' +
+          '</div>';
+      }).join('');
+      searchResultsEl.querySelectorAll('.sr-item').forEach(function (item) {
+        item.addEventListener('click', function () { jumpToMessage(item.dataset.mid); });
+      });
+    } else {
+      searchResultsEl.classList.add('hidden');
+      searchResultsEl.innerHTML = '';
+    }
+  }
+
+  function findTopicForMessage(mid) {
+    var n = parseInt(mid, 10);
+    for (var i = 0; i < tree.length; i++) {
+      var topics = tree[i].topics;
+      for (var j = 0; j < topics.length; j++) {
+        if (topics[j].ids.indexOf(n) !== -1) return topics[j].path;
+      }
+    }
+    return null;
+  }
+
+  function jumpToMessage(mid) {
+    var path = findTopicForMessage(mid);
+    if (path) {
+      navigateTopic(path);
+      setTimeout(function () {
+        var btn = document.getElementById('toggle-all-sources');
+        if (btn) btn.click();
+        setTimeout(function () {
+          var card = pageEl.querySelector('.msg-card[data-mid="' + mid + '"]');
+          if (card) { card.classList.add('open'); card.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        }, 30);
+      }, 30);
+    } else {
+      pageEl.innerHTML = '<h1>Message #' + mid + '</h1>' + renderMsgCard(mid);
+      wireMsgCards(pageEl);
+      pageEl.querySelector('.msg-card').classList.add('open');
+    }
+  }
+
+  // ---- lightbox ----
+  var lightbox = document.createElement('div');
+  lightbox.className = 'lightbox';
+  lightbox.innerHTML = '<img>';
+  document.body.appendChild(lightbox);
+  lightbox.addEventListener('click', function () { lightbox.classList.remove('open'); });
+  window.__nbLightbox = function (src) {
+    lightbox.querySelector('img').src = src;
+    lightbox.classList.add('open');
+  };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+  function attrEsc(s) { return esc(s).replace(/"/g, '&quot;'); }
+
+  // ---- initial route ----
+  var hash = location.hash.replace(/^#/, '');
+  if (hash.indexOf('topic/') === 0) navigateTopic(hash.slice(6));
+  else if (hash.indexOf('page/') === 0) navigatePage(hash.slice(5));
+  else navigatePage('home');
+})();
+
+
+(function(){
+  var KEY='tgx-help-'+"library-strategii-maskinga", URL="http://127.0.0.1:8765", REQ="https://coreference.notion.site/41d05961cce680c9a13dff2c1faba52a?pvs=105";
+  var help=document.getElementById('tgx-help'), tog=document.getElementById('tgx-toggle');
+  function set(open){help.classList.toggle('open',open);tog.setAttribute('aria-pressed',open?'true':'false');
+    try{localStorage.setItem(KEY,open?'1':'0')}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
+  set(saved===null?false:saved==='1');
+  tog.addEventListener('click',function(){set(!help.classList.contains('open'))});
+  var modal=document.getElementById('tgx-modal'), wait=document.getElementById('tgx-wait'), how=document.getElementById('tgx-how');
+  function ping(){var c=window.AbortController?new AbortController():null, t=c&&setTimeout(function(){c.abort()},1200);
+    return fetch(URL+'/api/ping',{mode:'cors',cache:'no-store',signal:c?c.signal:undefined}).then(function(r){clearTimeout(t);return r.ok}).catch(function(){clearTimeout(t);return false})}
+  function show(starting){wait.style.display=starting?'':'none';how.style.display=starting?'none':'';modal.classList.add('open')}
+  // Not running: ask the launcher app (tg-archivist://, installed by the Archivist on its first start) to start it.
+  // The launcher opens the panel itself once it answers; if nothing answers within ~12 s, show how to start it by hand.
+  function launch(){show(true);location.href='tg-archivist://start';var t0=Date.now();
+    (function poll(){ping().then(function(ok){if(ok){modal.classList.remove('open');return}
+      if(Date.now()-t0<12000)setTimeout(poll,500);else show(false)})})()}
+  function go(){var here=location.origin===URL; if(here){location.href='/#add';return}
+    var done=false, t=setTimeout(function(){if(!done){done=true;launch()}},1500);
+    ping().then(function(ok){if(done)return;done=true;clearTimeout(t);if(ok){window.open(URL+'/#add','_blank')}else{launch()}});}
+  // Published copy (no toolkit: tg-archivist/app/local.js did not load): the button invites requests for new sources.
+  var pub=!window.TGX_ARCHIVIST&&location.origin!==URL, add=document.getElementById('tgx-add'), req=document.getElementById('tgx-req');
+  if(pub&&add.classList.contains('tgx-btn')){add.innerHTML='＋ <span class="tgx-l">Request a channel</span>';
+    add.title='Suggest a Telegram channel or another source to be added to this library';add.href=REQ}
+  add.addEventListener('click',function(e){e.preventDefault();if(pub)req.classList.add('open');else go()});
+  document.getElementById('tgx-req-close').addEventListener('click',function(){req.classList.remove('open')});
+  req.addEventListener('click',function(e){if(e.target===req)req.classList.remove('open')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){req.classList.remove('open');modal.classList.remove('open')}});
+  document.getElementById('tgx-retry').addEventListener('click',function(){modal.classList.remove('open');go()});
+  document.getElementById('tgx-close').addEventListener('click',function(){modal.classList.remove('open')});
+})();
+
+</script>
+</body>
+</html>

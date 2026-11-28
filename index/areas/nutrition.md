@@ -110,3 +110,13 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - How the channel teaches lowering emotional vulnerability through the body and daily life — the DBT ЗАБОТА (PLEASE-style) skill and how to actually follow it, which foods are linked to mood swings, a 7-step method for building a daily routine with BPD, a 5-point self-care protocol after a shocking event, and why boring evidence-based basics beat searching for a "magic pill".
 - Concepts: `self-care`, `dialectical-behavior-therapy`, `emotional-regulation`, `habit-formation`, `nutrition-basics`
 
+### Nutrition basics: energy balance, protein, vegetables and the free-sugar limit  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Wellness, Gadgets, Longevity
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/nutrition-energy-protein-sugar.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- The book's four basic rules of healthy eating — don't overeat (and how to estimate your calorie needs and intake), eat enough protein (WHO 0.8 g/kg vs the 1–1.7 g/kg many researchers suggest), eat at least 400 g of vegetables and fruit a day, and keep free sugars within 5–10% of daily energy, with what counts as free sugar.
+- Concepts: `nutrition-basics`, `sugar-and-glucose`, `self-tracking`
+
+### Sensory comfort tools: self-soothing kit, safe foods and comfort playlists  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/sensory-kit-safe-foods-playlists.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- How to assemble a portable five-senses sensory self-soothing kit in three steps (with the book's full list of kit item ideas), how to build a safe-food list sorted into comfort foods, sensory foods and routine stabilizers to cut decision load during burnout, and how to prepare visual and audio playlists that act as "comfort blankets" during sensory overload.
+- Concepts: `sensory-processing`, `executive-function`, `insistence-on-sameness`, `self-care`, `autistic-burnout`
+

@@ -8,6 +8,9 @@ Cross-channel domain index: every knowledge base's topics on this subject. Open 
 - `sources/tg-channels/na-balanse/notebooklm/body-2.md` — На балансе с Катей Стрельниковой · Movement & Body (part 2 of 3) (~11,753 words): Body image, face and beauty
 - `sources/tg-channels/na-balanse/notebooklm/body-3.md` — На балансе с Катей Стрельниковой · Movement & Body (part 3 of 3) (~3,661 words): Eating disorder recovery, weight genetics and body acceptance
 - `sources/tg-channels/deep-mind2.0/notebooklm/body-embodiment.md` — deep mind 2.0 · Body & Embodiment (~4,746 words): Embodiment and body practices
+- `sources/books/mind-body-techniques-for-aspergers/notebooklm/grounding-posture-presence-1.md` — Mind/Body Techniques for Asperger's Syndrome · Grounding, posture, presence and balance (part 1 of 2) (~10,440 words): Standing on your own two feet: motor challenges in ASD and the basic points of alignment; 'Standing your ground' and 'Making gold coins': grounding stance exercises; Posture and energy flow: floor exercise with a dowel and 'Sitting on your throne'; Presence and extension: character mimic and the unbreakable arm
+- `sources/books/mind-body-techniques-for-aspergers/notebooklm/grounding-posture-presence-2.md` — Mind/Body Techniques for Asperger's Syndrome · Grounding, posture, presence and balance (part 2 of 2) (~2,867 words): The art of balancing: basic balancing exercise and learning new skills kindly
+- `sources/books/mind-body-techniques-for-aspergers/notebooklm/power-of-movement.md` — Mind/Body Techniques for Asperger's Syndrome · The power of movement: walking and aikido (~6,783 words): Moving as one piece: vision–intention–planning strategy and the proper walking exercise; Aikido's irimi, tenkan and kaiten: getting off the line of fire in daily conflicts
 
 ## На балансе с Катей Стрельниковой  (`na-balanse`) — domain “Movement & Body”
 
@@ -62,6 +65,70 @@ Channel skill (adopt its persona and constraints): `sources/tg-channels/deep-min
 - Concepts: `embodiment`, `physical-activity`, `burnout`, `trauma-and-nervous-system` · also relevant to: Rest & Burnout, Psychotherapy & Inner Work
 - Resources and links: 13 resources, 3 external links (section *Resources and links* of the file) · ★ Embodiment conference (embconf.body4biz.ru); Fast anti-stress centering practice (deep mind consulting, SoundCloud); Gentle flow yoga practice (YouTube); TRE: tension, stress and trauma release exercises (YouTube); Yin Yoga practice (YouTube)
 
+## Mind/Body Techniques for Asperger's Syndrome  (`mind-body-techniques-for-aspergers`) — domain “Grounding, posture, presence and balance”
+
+Channel skill (adopt its persona and constraints): `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+
+### Standing on your own two feet: motor challenges in ASD and the basic points of alignment
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/points-of-alignment-standing.md` · 14 passages · pp. 64–77
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/grounding-posture-presence-1.md`
+- Ron Rubio's account of the motor, balance and body-awareness difficulties he sees in people with ASD/AS and their social cost, the postural damage done by heavy backpacks and screens, and the Pathfinder "Basic points of alignment", an eight-step standing method from tripod feet to a neutral head that ends in "pro-active standing".
+- Answers: What motor and coordination problems does Ron Rubio see in people with Asperger's/ASD? · Why do clumsiness and poor balance matter socially for autistic teenagers? · How do heavy backpacks and computer use affect posture in AS adolescents? · What does it mean to be disconnected from or not grounded in your body, and how does it show? · What are the Pathfinder basic points of alignment and how do I do them step by step? · What are the tripod points of the feet and the "three-pronged plug" visualization? · What are the sunburst points and how should energy be balanced between them? · What is a neutral head position and what happens when the head is in front of or behind the torso? · Why keep the knees unlocked when standing, and what is "unkinking the hose"? · What is pro-active standing?
+- Frameworks: Basic points of alignment (Pathfinder, 8 steps) · Tripod points of the feet with the three-pronged plug visualization · Sunburst points visualization · Pro-active standing · Building-a-structure imagery (clear mind first, then the body's foundation)
+- Concepts: `dyspraxia`, `embodiment`, `sensory-processing`, `strength-and-balance-training` · also relevant to: Neurodiversity
+
+### 'Standing your ground' and 'Making gold coins': grounding stance exercises
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/standing-your-ground-gold-coins.md` · 7 passages · pp. 78–84
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/grounding-posture-presence-1.md`
+- Two scripted exercises from Ron Rubio for grounding and posture. 'Standing your ground' is a warrior stance with a visualization, a review of the points of alignment and misogi breathing. 'Making gold coins' is an isometric palm-press that teaches the principle of "honoring gravity" (push down to lengthen up). The file also gives the common errors, how instructors use the stance to focus a class or calm an anxious client, and a short note on connection in relationships.
+- Answers: How do I lead the 'Standing your ground' exercise step by step? · What are the points of alignment to review in a grounding stance? · How wide should the warrior stance be? · How can a teacher use a standing pose to focus a class before a study session or test? · What does "honoring gravity" or "oppositional forces" mean in Rubio's approach? · How is the 'Making gold coins' exercise done, and what is it for? · What are the common mistakes when pressing the palms together, and how are they corrected? · How do the tripod points of the feet "plug into earth" to lengthen the spine? · What does being grounded have to do with connection between two people?
+- Frameworks: "Standing your ground" exercise (12-step script) · Points of alignment review · Honoring gravity: Opposition forces at play · "Making gold coins" exercise (10-step script) · "Standing your ground" repeat with tripod-point pressing (three-prong plug image)
+- Concepts: `embodiment`, `somatic-regulation`, `stress-and-anxiety`, `martial-arts` · also relevant to: Mind & Emotions
+
+### Posture and energy flow: floor exercise with a dowel and 'Sitting on your throne'
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/posture-floor-exercise-sitting-throne.md` · 12 passages · pp. 87–98
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/grounding-posture-presence-1.md`
+- Ron Rubio's account of posture as the non-verbal expression of the inner self and as the condition for free energy flow (the kinked-hose image), why posture collapses in young people with Asperger's Syndrome, and two scripted exercises to read aloud to a group — the basic floor exercise with a dowel for the upper back and the pro-active "Sitting on your throne" sitting exercise — plus posture self-check questions.
+- Answers: Why does posture matter so much for people with Asperger's Syndrome? · What is the kinked garden hose illustration of posture and energy flow? · How do trauma, bullying, backpacks, puberty and fashion affect an adolescent's posture? · How do I lead the basic floor exercise with a dowel for the upper back, step by step? · What are the three main points of the dowel floor exercise? · What questions can I ask myself to check my standing posture? · How do I do the "Sitting on your throne" exercise and when should I use it in class? · What are the incorrect sitting postures to avoid? · Is it normal to feel tired after practising proper sitting posture?
+- Frameworks: Kinked garden hose illustration (posture and energy flow) · Basic floor exercise (for the upper back) with a dowel — 18-step script · Three main points of the floor exercise · Posture self-check questions · "Sitting on your throne" exercise (pro-active sitting) — 12-step script · Three incorrect sitting postures
+- Concepts: `embodiment`, `trauma-and-nervous-system`, `depression` · also relevant to: Neurodiversity
+
+### Presence and extension: character mimic and the unbreakable arm
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/presence-and-extension.md` · 7 passages · pp. 98–104
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/grounding-posture-presence-1.md`
+- What Ron Rubio means by presence and extension, why he considers them essential for empowering withdrawn people with Asperger's syndrome (AS) / autism spectrum disorder (ASD), how he builds presence by affirming inner strengths alongside body awareness, and the complete scripts for two group exercises he reads aloud — the theater "character mimic" exercise and the aikido "unbreakable arm" exercise. It also covers the closing instructor's note on the "throne" sitting posture and the opening of his section on balancing.
+- Answers: What is presence and why does it matter for people with Asperger's? · Why do many AS clients seem to have a withdrawn or invisible presence? · How does Ron Rubio start building presence in an AS mentee? · How do I run the character mimic exercise step by step? · What does extension mean in dance, martial arts and social life? · How do I lead the aikido unbreakable arm exercise, and what mistakes should I watch for? · How can an instructor use the "throne" sitting posture in a lesson? · Why is balancing important for people with ASD?
+- Frameworks: Building presence (grounding inner strengths + awakening body awareness) · Character mimic exercise (9 steps) · Unbreakable arm exercise (10 steps) · Throne sitting posture as an attention cue (instructor's note)
+- Concepts: `embodiment`, `self-esteem`, `martial-arts`, `guided-visualization` · also relevant to: Neurodiversity, Mind & Emotions
+
+### The art of balancing: basic balancing exercise and learning new skills kindly
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/art-of-balancing.md` · 8 passages · pp. 104–111
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/grounding-posture-presence-2.md`
+- Ron Rubio's teaching on balance as centering and being "one". It covers his pirouette lesson from dance training, the full scripted one-leg Basic balancing exercise done with a chair and breath, the five-point Checklist for balancing, his dance teacher's four notes, the reminders for learning new things kindly, and his summary of posture, presence and extension.
+- Answers: Why does Rubio think balancing matters so much for people with ASD and AS? · What does being "one" mean when you balance? · What did Rubio learn from his ballet master about pirouettes? · How do I lead the basic balancing exercise with a chair, step by step? · What are the standing leg and the working leg? · Why should I keep breathing and look straight ahead while balancing? · What is on the checklist for balancing? · How do I keep my self-critical voice quiet while learning a new skill? · How do I make the balancing exercise harder as students improve?
+- Frameworks: Basic balancing exercise (instructor script, one leg with a chair) · Checklist for balancing (5 points) · The dance teacher's four notes on balancing · Reminders for the process of learning something new
+- Concepts: `strength-and-balance-training`, `embodiment`, `self-compassion`, `dyspraxia` · also relevant to: Mind & Emotions
+
+## Mind/Body Techniques for Asperger's Syndrome  (`mind-body-techniques-for-aspergers`) — domain “The power of movement: walking and aikido”
+
+Channel skill (adopt its persona and constraints): `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+
+### Moving as one piece: vision–intention–planning strategy and the proper walking exercise
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/power-of-movement/moving-as-one-piece-walking.md` · 15 passages · pp. 112–126
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/power-of-movement.md`
+- Ron Rubio's three-step mentoring strategy for teaching movement (vision, intention, planning), his mantra "Movement disrupts stagnation", the martial-arts idea of "moving as one piece", his catalogue of walking types (general, social/strutting and ASD-specific), and the complete 26-step scripted Pathfinder proper-walking exercise ending in grounded heel–ball–toe walking.
+- Answers: How should a mentor or parent plan the teaching of a new movement to someone with Asperger's? · What are the three steps of Ron Rubio's mentoring strategy for movement? · What does "Movement disrupts stagnation" mean and why does the author repeat it? · What does "moving as one piece" mean and where does the idea come from? · What typical walking patterns does the author observe in people in general and in people with ASD? · Why can stylized "strut" walking be a problem? · How do I run the Pathfinder proper walking exercise step by step with a group? · What are the points of alignment used before walking? · What is heel–ball–toe walking and why does it protect the ankles and back? · What changes do parents notice when their AS sons gain proficiency in movement?
+- Frameworks: Three-step mentoring strategy for movement (vision, intention, planning) · Pathfinder affirmation "Movement disrupts stagnation" · Moving as one piece · Basic walking behaviors (four types) · ASD walking types (three types) · Points of alignment (review checklist) · Proper walking exercise (26 scripted steps) · Aikido opening strategy: off the line of fire, blend, harmonious resolution
+- Concepts: `dyspraxia`, `embodiment`, `physical-activity`, `executive-function`, `martial-arts` · also relevant to: Neurodiversity
+
+### Aikido's irimi, tenkan and kaiten: getting off the line of fire in daily conflicts
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/power-of-movement/aikido-line-of-fire-conflict.md` · 17 passages · pp. 126–142
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/power-of-movement.md`
+- How Ron Rubio uses the three basic aikido movements — irimi (enter), tenkan (turn) and kaiten (pivot) — and the sword-based idea of the "line of fire" to teach mentees with Asperger's syndrome to step out of, blend with and harmoniously resolve daily conflicts, with the full instructor's script for each movement and the closing role-play discussion.
+- Answers: What is the "line of fire" in aikido and how does it relate to everyday conflicts? · What are the three basic aikido movements and how do they differ? · How do I teach irimi step by step to a group of students? · How is tenkan performed and how does it differ from kaiten? · What is the difference between sliding and stepping in aikido footwork? · Why use a shinai or wooden sword when teaching moving off the line of fire? · How can aikido movement be turned into a conflict-resolution lesson with role play? · What daily challenges does the author treat as "attacks" to be blended with? · How should one walk heel–ball–toes and why?
+- Frameworks: Three-part aikido strategy against an attack (move off the line, blend, resolve harmoniously) · Irimi ("to enter") exercise — 13 steps · Tenkan ("to turn") exercise — 10 steps · Kaiten ("to pivot") exercise — 13 steps · Shinai / bokken line-of-fire drill · Closing conflict-resolution discussion and role play (blending vs clashing) · Heel–ball–toes walking (closing steps of the walking exercise)
+- Concepts: `martial-arts`, `interpersonal-conflict`, `embodiment`, `emotional-regulation` · also relevant to: Mind & Emotions, Relationships & Family
+
 ## Also relevant — topics filed under another area
 
 These topics' primary area is elsewhere, but they substantially teach this subject too. Read them like the topics above (same rules: the channel's skill first, then the file in full).
@@ -100,4 +167,19 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - File: `sources/books/nd-friendly-dbt-workbook/topics/nd-sensory-needs/hyper-and-hyposensitivity.md` · channel skill: `sources/books/nd-friendly-dbt-workbook/agent-kb/SKILL.md`
 - What a sensory profile is, the eight senses (five external plus vestibular, proprioception and interoception), the definitions of hypersensitivity and hyposensitivity, and the book's full per-sense tables of examples and management strategies for both — from noise-cancelling headphones and seamless socks to weighted blankets, chewellery and a sensory diet.
 - Concepts: `sensory-processing`, `self-advocacy-accommodations`, `neurodiversity`
+
+### The Pathfinder holistic mind/body model for Asperger's and autism  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Neurodiversity
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/pathfinder-holistic-model.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- What the Pathfinder holistic mind/body model is, who it is for, and why Ron Rubio (backed by the forewords of psychologists Irene Brody and Anthony Castrogiovanni) holds that autistic/AS clients need a direct, nonverbal, relationship-based, whole-person approach: the sacred "point of contact" and trust, the mentor as a path of service, the question "What is sacred and holy to you?", and a holistic intake that looks far beyond the diagnosis.
+- Concepts: `neurodiversity`, `mentoring`, `embodiment`, `neurodivergent-communication`, `self-esteem`, `martial-arts`
+
+### The Breath Foundation: fundamental and belly breathing scripts  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/fundamental-and-belly-breathing.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- How Ron Rubio's Pathfinder mentoring opens every session with breath awareness and small sure steps, anchors goals in the breath, counts exercises in breath cycles, uses short breathing breaks in classrooms, and teaches the scripted fundamental breathing (in through the nose, out through the mouth) and belly breathing exercises with their common errors.
+- Concepts: `somatic-regulation`, `emotional-regulation`, `stress-and-anxiety`, `goal-setting`
+
+### Physical activity: WHO 150–300 minutes, strength and balance training  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Wellness, Gadgets, Longevity
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/physical-activity-strength-balance.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- How much moderate activity the WHO recommends (150–300 minutes a week plus two strength sessions) and how many years of life following it adds, why long sitting harms health, how grip strength relates to cardiovascular death risk, how to choose a sport, and how to test and train balance to cut the risk of falls.
+- Concepts: `physical-activity`, `strength-and-balance-training`, `longevity`
 

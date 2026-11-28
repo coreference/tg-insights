@@ -1,0 +1,1096 @@
+{
+ "domains": [
+  {
+   "domain": "Color healing through history: mystics, amulets, auras and chromopaths",
+   "slug": "color-healing-history",
+   "area": "Science & Research",
+   "topics": [
+    {
+     "title": "Birren's approach: the case for factual, evidence-based color therapy",
+     "slug": "birren-approach-evidence-based-color-therapy",
+     "scope": "The book's prefaces and introduction: why Birren separates credible data from hyperbole, how psychosomatic medicine revives color therapy, and his own career and consulting cases (red room, mill walls, safety code).",
+     "themes": [
+      "color-therapy",
+      "scientific-thinking"
+     ],
+     "also_areas": [
+      "Wellness, Gadgets, Longevity"
+     ],
+     "concepts": [
+      "color-therapy",
+      "scientific-thinking",
+      "psychosomatic-medicine",
+      "color-psychology",
+      "workplace-safety"
+     ],
+     "ids": [
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      70
+     ],
+     "count": 8
+    },
+    {
+     "title": "Color symbolism in ancient religion, races, cardinal directions and astrology",
+     "slug": "ancient-color-symbolism-religion-astrology",
+     "scope": "How early cultures tied color to the sun and the divine: Egyptian, Eastern, Hebrew and Christian sacred colors, color-coded races and castes, colors of the four quarters, planets, ziggurats, zodiac and the Golden Age.",
+     "themes": [
+      "color-symbolism"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "color-symbolism",
+      "color-psychology"
+     ],
+     "ids": [
+      7,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+     ],
+     "count": 12
+    },
+    {
+     "title": "Ancient philosophers and physicians on color: elements, Hippocrates, Galen, Avicenna and Paracelsus",
+     "slug": "ancient-philosophers-physicians-color-medicine",
+     "scope": "Color in early science and medicine: Egyptian remedies, Greek theories of primary colors and elements, Celsus and Galen, Avicenna's diagnosis and treatment by hue, alchemy and Paracelsus, up to germ theory.",
+     "themes": [
+      "history-of-medicine",
+      "color-therapy"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "history-of-medicine",
+      "color-therapy",
+      "color-symbolism",
+      "clinical-signs",
+      "esoteric-healing"
+     ],
+     "ids": [
+      24,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+     ],
+     "count": 14
+    },
+    {
+     "title": "Amulets, gems and folk color remedies against disease and the evil eye",
+     "slug": "amulets-gems-folk-color-remedies",
+     "scope": "Protective and healing color magic: evil-eye amulets, gem therapy lists, sympathetic red and yellow remedies, colors in sacrifice, weather magic and omens, and what survives of superstition today.",
+     "themes": [
+      "color-symbolism",
+      "folk-healing"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "esoteric-healing",
+      "color-symbolism",
+      "history-of-medicine",
+      "color-therapy"
+     ],
+     "ids": [
+      9,
+      23,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+     ],
+     "count": 16
+    },
+    {
+     "title": "The human aura: mystic color readings and early laboratory claims (Leadbeater, Kilner, Bagnall)",
+     "slug": "human-aura-mystics-kilner-bagnall",
+     "scope": "Theosophical aura colors and their meanings for character and emotion, aural healing by mental colors, and Kilner's and Bagnall's screens for seeing the aura, with the author's skeptical assessment.",
+     "themes": [
+      "aura",
+      "color-therapy"
+     ],
+     "also_areas": [
+      "Wellness, Gadgets, Longevity"
+     ],
+     "concepts": [
+      "esoteric-healing",
+      "color-therapy",
+      "color-symbolism",
+      "guided-visualization",
+      "scientific-thinking"
+     ],
+     "ids": [
+      6,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+     ],
+     "count": 12
+    },
+    {
+     "title": "19th-century chromopathy: Pancoast, Babbitt, Hessey and their color prescriptions",
+     "slug": "chromopathy-pancoast-babbitt-prescriptions",
+     "scope": "The American color-healing revival: red and blue light polarity, Babbitt's thermal-luminous-electrical primaries, Thermolume and solar-charged water, Hessey's vibrations, and the chromopaths' ailment-to-color charts, with medical skepticism.",
+     "themes": [
+      "chromopathy",
+      "color-therapy"
+     ],
+     "also_areas": [
+      "Wellness, Gadgets, Longevity"
+     ],
+     "concepts": [
+      "color-therapy",
+      "history-of-medicine",
+      "phototherapy",
+      "esoteric-healing",
+      "wellness-industry-critique"
+     ],
+     "ids": [
+      8,
+      22,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+     ],
+     "count": 16
+    }
+   ]
+  },
+  {
+   "domain": "Biological effects of light and color",
+   "slug": "biological-effects-of-light",
+   "area": "Science & Research",
+   "topics": [
+    {
+     "title": "The electromagnetic spectrum and radiant-energy medicine: UV, infrared, X-rays and heliotherapy",
+     "slug": "electromagnetic-spectrum-radiant-energy-medicine",
+     "scope": "From Newton's prism to the electromagnetic spectrum; medical uses and hazards of radio waves, infrared, ultraviolet (vitamin D, tanning, bactericidal), X-rays and radium, and the history of sun therapy and Finsen's work.",
+     "themes": [
+      "phototherapy"
+     ],
+     "also_areas": [
+      "Wellness, Gadgets, Longevity"
+     ],
+     "concepts": [
+      "phototherapy",
+      "history-of-medicine",
+      "biomedical-research"
+     ],
+     "ids": [
+      11,
+      21,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+     ],
+     "count": 14
+    },
+    {
+     "title": "Light, color and plant growth: photosynthesis and day length",
+     "slug": "light-color-plant-growth-photoperiodism",
+     "scope": "Experiments with colored light on plants (Pleasanton's blue glass to Withrow and Hoover), why intensity and duration matter more than hue, short- and long-day plants and commercial flowering control, Ott's time-lapse findings.",
+     "themes": [
+      "photoperiodism"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "photoperiodism",
+      "phototherapy"
+     ],
+     "ids": [
+      20,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      318
+     ],
+     "count": 11
+    },
+    {
+     "title": "Light and color in animal life: color vision, luminescence, camouflage and photoperiod",
+     "slug": "light-color-animal-life",
+     "scope": "How animals sense and use light: light responses in simple organisms, insect, fish, bird and mammal color vision, insect attraction to colors, bioluminescence, protective coloration and color change, and day length driving fur, breeding and migration.",
+     "themes": [
+      "animal-senses",
+      "photoperiodism"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "animal-senses",
+      "color-vision",
+      "photoperiodism"
+     ],
+     "ids": [
+      5,
+      10,
+      18,
+      19,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      319,
+      320
+     ],
+     "count": 23
+    },
+    {
+     "title": "Color in medical diagnosis: skin, blood and eye signs of disease",
+     "slug": "color-medical-diagnosis-signs",
+     "scope": "Physicians' distrust of color therapy contrasted with color as a diagnostic sign: skin and tongue colors of disease, the oxyhemograph, colored vision in illness, eye signs of infections and vitamin deficiencies, retinal color fields in mental disorders.",
+     "themes": [
+      "clinical-signs"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "clinical-signs",
+      "color-therapy",
+      "color-vision",
+      "psychiatric-diagnosis"
+     ],
+     "ids": [
+      12,
+      14,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+     ],
+     "count": 15
+    },
+    {
+     "title": "Direct biological action of visible light: photosensitization, red vs blue and muscle tonus",
+     "slug": "visible-light-biological-action-red-blue",
+     "scope": "Evidence that visible color acts on the organism beyond vision: dye photosensitization, urticaria solare, red and blue light on growth, wounds and blood pressure, Fere's tonus and arm-deviation tests, and Gerard's red-vs-blue arousal experiments with uses for anxiety and hypertension.",
+     "themes": [
+      "color-therapy",
+      "phototherapy"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "color-therapy",
+      "phototherapy",
+      "psychosomatic-medicine",
+      "color-psychology",
+      "stress-and-anxiety"
+     ],
+     "ids": [
+      17,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      313,
+      314,
+      315,
+      316,
+      317
+     ],
+     "count": 20
+    }
+   ]
+  },
+  {
+   "domain": "Psychological effects of color",
+   "slug": "psychological-effects-of-color",
+   "area": "Mind & Emotions",
+   "topics": [
+    {
+     "title": "Emotional reactions to color: warm vs cool, arousal, time and weight judgments",
+     "slug": "emotional-reactions-warm-cool-colors",
+     "scope": "How colors affect mood and behavior: Jaensch's warm- and cold-color personality types, psychosomatic basis, myths about red, excitement rankings, reaction time, Goldstein's findings on red disruption vs green calm, and reversal effects that call for color sequences.",
+     "themes": [
+      "color-psychology"
+     ],
+     "also_areas": [
+      "Environment & Design"
+     ],
+     "concepts": [
+      "color-psychology",
+      "sensory-perception",
+      "psychosomatic-medicine",
+      "introversion-extraversion",
+      "color-therapy",
+      "healing-environments"
+     ],
+     "ids": [
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      186,
+      187,
+      188,
+      192
+     ],
+     "count": 10
+    },
+    {
+     "title": "Color with neurotics and psychotics: Deutsch's color rooms, Auroratone and mental hospitals",
+     "slug": "color-neurotics-psychotics-deutsch",
+     "scope": "Clinical use of color in psychiatry: Deutsch's light impression method and case histories, colored-light music films for depression, Ponza's rooms and Worcester State Hospital tests, and color choices as signs of psychosis (Szondi, Mosse).",
+     "themes": [
+      "color-therapy",
+      "psychiatry"
+     ],
+     "also_areas": [
+      "Psychiatry & Mental Health"
+     ],
+     "concepts": [
+      "color-therapy",
+      "psychosomatic-medicine",
+      "depression",
+      "psychiatric-diagnosis",
+      "color-psychology"
+     ],
+     "ids": [
+      25,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203
+     ],
+     "count": 12
+    },
+    {
+     "title": "Color and the other senses: sound, music, odor and synesthesia",
+     "slug": "color-sound-music-synesthesia",
+     "scope": "Cross-sensory links: Kravkov's and Zietz's sound effects on color sensitivity, color music and color organs, Karwoski-Odbert color hearing, color and odor, and Galton's color-thinkers with lifelong letter and number colors.",
+     "themes": [
+      "synesthesia"
+     ],
+     "also_areas": [
+      "Neuro- & Cognitive Science"
+     ],
+     "concepts": [
+      "sensory-perception",
+      "music-and-brain",
+      "color-psychology"
+     ],
+     "ids": [
+      26,
+      189,
+      190,
+      191,
+      204,
+      205,
+      206,
+      207,
+      208,
+      234,
+      235,
+      236
+     ],
+     "count": 12
+    },
+    {
+     "title": "Color associations: appetite, warmth, language, form, personality and symbolism",
+     "slug": "color-associations-appetite-language-personality",
+     "scope": "What colors are associated with: appetizing food colors, warm and cool hues, color idioms, color-form pairings, color preference by personality (extroverts red, introverts blue), and religious, heraldic and academic color codes.",
+     "themes": [
+      "color-psychology",
+      "color-symbolism"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "color-psychology",
+      "color-symbolism",
+      "introversion-extraversion",
+      "sensory-perception"
+     ],
+     "ids": [
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215
+     ],
+     "count": 7
+    },
+    {
+     "title": "The anatomy of beauty: universal color preferences and color harmony",
+     "slug": "color-preferences-harmony",
+     "scope": "Research on what colors people like: infants' and cross-cultural preference rankings, Guilford's and Godlove's harmony rules, Jaensch's sunlight theory of preference (brunets vs blonds, aging lens), and the elements of color sensation and naming.",
+     "themes": [
+      "color-harmony"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "color-harmony",
+      "color-psychology",
+      "sensory-perception",
+      "color-vision"
+     ],
+     "ids": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224
+     ],
+     "count": 9
+    },
+    {
+     "title": "Color as sensation: modes of appearance, color constancy, Purkinje effect and illusions",
+     "slug": "color-sensation-constancy-illusions",
+     "scope": "Why color is a sensation, not a wavelength: film, surface and volume colors, black as a true color, Hering's gray card, subjective illusions, color constancy under changing light, the Purkinje shift and Helson's colored-illuminant findings.",
+     "themes": [
+      "sensory-perception"
+     ],
+     "also_areas": [
+      "Neuro- & Cognitive Science"
+     ],
+     "concepts": [
+      "sensory-perception",
+      "color-vision",
+      "color-psychology"
+     ],
+     "ids": [
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233
+     ],
+     "count": 10
+    },
+    {
+     "title": "Afterimages, eidetic imagery and red in ESP experiments",
+     "slug": "afterimages-eidetic-imagery-esp",
+     "scope": "Flight of colors and afterimages, Jaensch's eidetic images and tests for eidetic personality in children, their links to art and psychiatry, and the Murphy-Taves finding that red-on-white cards lowered ESP scores.",
+     "themes": [
+      "eidetic-imagery"
+     ],
+     "also_areas": [
+      "Neuro- & Cognitive Science"
+     ],
+     "concepts": [
+      "eidetic-imagery",
+      "sensory-perception",
+      "color-vision",
+      "color-psychology"
+     ],
+     "ids": [
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243
+     ],
+     "count": 7
+    }
+   ]
+  },
+  {
+   "domain": "The eye and color vision",
+   "slug": "eye-and-color-vision",
+   "area": "Neuro- & Cognitive Science",
+   "topics": [
+    {
+     "title": "How we see: evolution and anatomy of the eye, rods and cones, afterimages and the dynamics of seeing",
+     "slug": "eye-anatomy-dynamics-of-seeing",
+     "scope": "Evolution of eyes in animals, the human eye as camera, rods, cones, fovea and visual pathways, visual purple and vitamin A, speed of vision, the blind spot and afterimages, and why mood and the autonomic nervous system shape seeing.",
+     "themes": [
+      "color-vision"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "color-vision",
+      "sensory-perception",
+      "animal-senses"
+     ],
+     "ids": [
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259
+     ],
+     "count": 13
+    },
+    {
+     "title": "Color vision theories, color blindness and night vision",
+     "slug": "color-vision-theories-color-blindness-night-vision",
+     "scope": "Hering, Ladd-Franklin and Young-Helmholtz theories, inherited and acquired color blindness and quack cures, anoxia, the Purkinje shift and dark adaptation, red light and goggles for night duty, and Kekcheev's sensory stimulation of dark adaptation.",
+     "themes": [
+      "color-vision"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "color-vision",
+      "sensory-perception",
+      "lighting-ergonomics"
+     ],
+     "ids": [
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272
+     ],
+     "count": 13
+    }
+   ]
+  },
+  {
+   "domain": "Functional color, lighting and color prescriptions",
+   "slug": "functional-color-and-lighting",
+   "area": "Environment & Design",
+   "topics": [
+    {
+     "title": "Eyestrain and good seeing conditions: glare, brightness and illumination levels",
+     "slug": "eyestrain-good-seeing-conditions",
+     "scope": "What eyestrain really is, causes of visual defects, why brightness distribution and glare matter more than light level, the best color of light, and Birren's foot-candle and reflectance recommendations.",
+     "themes": [
+      "lighting-ergonomics"
+     ],
+     "also_areas": [
+      "Attention & Digital Wellbeing"
+     ],
+     "concepts": [
+      "lighting-ergonomics",
+      "color-vision",
+      "fatigue",
+      "healing-environments"
+     ],
+     "ids": [
+      15,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283
+     ],
+     "count": 12
+    },
+    {
+     "title": "Color conditioning in industry and offices: visibility, legibility, reflectance and results",
+     "slug": "color-conditioning-industry-offices",
+     "scope": "Functional color as a measurable discipline: visibility and legibility of color combinations, the case against white walls, reflectance specifications for walls, floors and machines, industrial color types, and survey and government-office productivity results.",
+     "themes": [
+      "functional-color",
+      "lighting-ergonomics"
+     ],
+     "also_areas": [
+      "Leadership & Organizations"
+     ],
+     "concepts": [
+      "lighting-ergonomics",
+      "healing-environments",
+      "employee-wellbeing",
+      "color-psychology"
+     ],
+     "ids": [
+      16,
+      37,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294
+     ],
+     "count": 13
+    },
+    {
+     "title": "The safety color code: hazard colors and accident reduction",
+     "slug": "safety-color-code",
+     "scope": "The wartime safety color code (yellow stumbling, orange cutting, green first aid, red fire, blue caution) and its measured cuts in accident rates in plants, the Navy and New York Transit.",
+     "themes": [
+      "workplace-safety"
+     ],
+     "also_areas": [
+      "Leadership & Organizations"
+     ],
+     "concepts": [
+      "workplace-safety",
+      "lighting-ergonomics",
+      "color-psychology"
+     ],
+     "ids": [
+      13,
+      39,
+      294,
+      295,
+      296
+     ],
+     "count": 5
+    },
+    {
+     "title": "Color prescriptions: the meaning of each hue, excitation and sedation sequences, and specs for hospitals, schools and homes",
+     "slug": "color-prescriptions-hospitals-schools-homes",
+     "scope": "Birren's practical color therapy: aesthetic and methodological conditions, effects of red, orange, yellow, green, blue and neutrals, monotony vs variety, warm-to-cool sequences, room-by-room specifications, and his final centrifugal vs centripetal conclusions.",
+     "themes": [
+      "color-therapy",
+      "healing-environments"
+     ],
+     "also_areas": [
+      "Wellness, Gadgets, Longevity",
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "healing-environments",
+      "color-therapy",
+      "color-psychology",
+      "introversion-extraversion",
+      "lighting-ergonomics"
+     ],
+     "ids": [
+      38,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      321,
+      322,
+      323
+     ],
+     "count": 16
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Title page of Birren's Color Psychology and Color Therapy"
+  },
+  {
+   "id": 2,
+   "kind": "other",
+   "gist": "Internet Archive digitization notice"
+  },
+  {
+   "id": 3,
+   "kind": "other",
+   "gist": "Library stamp and date-due page"
+  },
+  {
+   "id": 4,
+   "kind": "other",
+   "gist": "Illegible library card/binding scan"
+  },
+  {
+   "id": 27,
+   "kind": "other",
+   "gist": "Book title page, University Books"
+  },
+  {
+   "id": 28,
+   "kind": "other",
+   "gist": "Copyright page (1961, 1950)"
+  },
+  {
+   "id": 29,
+   "kind": "other",
+   "gist": "Dedication to Deane B. Judd"
+  },
+  {
+   "id": 30,
+   "kind": "other",
+   "gist": "Illegible scan page"
+  },
+  {
+   "id": 31,
+   "kind": "other",
+   "gist": "Table of contents: five parts and 21 chapters"
+  },
+  {
+   "id": 32,
+   "kind": "other",
+   "gist": "Illegible scan page"
+  },
+  {
+   "id": 34,
+   "kind": "other",
+   "gist": "Garbled illegible OCR page"
+  },
+  {
+   "id": 40,
+   "kind": "other",
+   "gist": "Birren's clients list and favorite color (maroon); end of Morrow introduction"
+  },
+  {
+   "id": 42,
+   "kind": "other",
+   "gist": "Illegible scan page"
+  },
+  {
+   "id": 43,
+   "kind": "other",
+   "gist": "Part 1 divider: The Historical Aspects"
+  },
+  {
+   "id": 108,
+   "kind": "other",
+   "gist": "Garbled OCR page with no legible content"
+  },
+  {
+   "id": 109,
+   "kind": "other",
+   "gist": "Part divider page: The Biological Aspects"
+  },
+  {
+   "id": 110,
+   "kind": "other",
+   "gist": "Garbled divider page with no legible content"
+  },
+  {
+   "id": 176,
+   "kind": "other",
+   "gist": "Illegible OCR noise page, no readable content"
+  },
+  {
+   "id": 177,
+   "kind": "other",
+   "gist": "Part divider page: The Psychological Aspects"
+  },
+  {
+   "id": 178,
+   "kind": "other",
+   "gist": "Blank or decorative page"
+  },
+  {
+   "id": 185,
+   "kind": "other",
+   "gist": "Garbled, rotated OCR of a table of color associations; unreadable"
+  },
+  {
+   "id": 244,
+   "kind": "other",
+   "gist": "Illegible garbled OCR page with no usable text"
+  },
+  {
+   "id": 245,
+   "kind": "other",
+   "gist": "Near-empty page of OCR noise, likely a part/chapter divider"
+  },
+  {
+   "id": 246,
+   "kind": "other",
+   "gist": "Illegible OCR noise, likely an illustration or blank page"
+  },
+  {
+   "id": 309,
+   "kind": "other",
+   "gist": "Illegible scan, part divider page"
+  },
+  {
+   "id": 310,
+   "kind": "other",
+   "gist": "Illegible garbled scan page"
+  },
+  {
+   "id": 311,
+   "kind": "other",
+   "gist": "Part 5 divider: New Biological and Psychological Findings"
+  },
+  {
+   "id": 312,
+   "kind": "other",
+   "gist": "Illegible garbled scan page"
+  },
+  {
+   "id": 324,
+   "kind": "other",
+   "gist": "Illegible garbled scan page"
+  },
+  {
+   "id": 325,
+   "kind": "other",
+   "gist": "Bibliography start (Abbott to Birren)"
+  },
+  {
+   "id": 326,
+   "kind": "other",
+   "gist": "Bibliography (Birren to Evans)"
+  },
+  {
+   "id": 327,
+   "kind": "other",
+   "gist": "Bibliography (Eysenck to Hall)"
+  },
+  {
+   "id": 328,
+   "kind": "other",
+   "gist": "Bibliography (Hall to Jeans)"
+  },
+  {
+   "id": 329,
+   "kind": "other",
+   "gist": "Bibliography (Johnston to Logan)"
+  },
+  {
+   "id": 330,
+   "kind": "other",
+   "gist": "Bibliography (Luckiesh to Redgrove)"
+  },
+  {
+   "id": 331,
+   "kind": "other",
+   "gist": "Bibliography (Reeder to Waite)"
+  },
+  {
+   "id": 332,
+   "kind": "other",
+   "gist": "Bibliography (Wald to Yogo) and additional revised-edition entries"
+  },
+  {
+   "id": 333,
+   "kind": "other",
+   "gist": "Additional bibliography (Gerard to Waite)"
+  },
+  {
+   "id": 334,
+   "kind": "other",
+   "gist": "Illegible garbled scan page"
+  },
+  {
+   "id": 335,
+   "kind": "other",
+   "gist": "Index start, entries A to B"
+  },
+  {
+   "id": 336,
+   "kind": "other",
+   "gist": "Subject index entries, Blunt to Color perception (continues)"
+  },
+  {
+   "id": 337,
+   "kind": "other",
+   "gist": "Subject index entries, Color preferences to Duplicity theory"
+  },
+  {
+   "id": 338,
+   "kind": "other",
+   "gist": "Subject index entries, Du Pont to Garth"
+  },
+  {
+   "id": 339,
+   "kind": "other",
+   "gist": "Subject index entries, Gems to India"
+  },
+  {
+   "id": 340,
+   "kind": "other",
+   "gist": "Subject index entries, Infrared rays to Machinery"
+  },
+  {
+   "id": 341,
+   "kind": "other",
+   "gist": "Subject index entries, Maier to Planets"
+  },
+  {
+   "id": 342,
+   "kind": "other",
+   "gist": "Subject index entries, Plants to Schanz"
+  },
+  {
+   "id": 343,
+   "kind": "other",
+   "gist": "Subject index entries, Schizophrenics to U.S. Public Health Service"
+  },
+  {
+   "id": 344,
+   "kind": "other",
+   "gist": "Subject index entries, Unity of senses to Zoroastrian scriptures"
+  },
+  {
+   "id": 345,
+   "kind": "promo",
+   "gist": "Publisher's ad catalog 'Library of the Mystic Arts' listing occult and religion books with prices (items 3-15)"
+  },
+  {
+   "id": 346,
+   "kind": "promo",
+   "gist": "Publisher's ad catalog 'Library of the Mystic Arts' continued, occult/tarot/mysticism titles with prices (items 16-33)"
+  },
+  {
+   "id": 348,
+   "kind": "other",
+   "gist": "Illegible scan noise, no readable content"
+  },
+  {
+   "id": 350,
+   "kind": "other",
+   "gist": "Barcode/ISBN number only"
+  },
+  {
+   "id": 352,
+   "kind": "other",
+   "gist": "Blank or illegible page"
+  },
+  {
+   "id": 355,
+   "kind": "other",
+   "gist": "Illegible scan noise, no readable content"
+  },
+  {
+   "id": 356,
+   "kind": "other",
+   "gist": "Library stamp and printer/ISBN barcode text"
+  },
+  {
+   "id": 358,
+   "kind": "other",
+   "gist": "Kessinger Publishing imprint and ISBN, back cover"
+  }
+ ]
+}

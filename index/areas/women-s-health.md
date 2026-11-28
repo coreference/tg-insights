@@ -63,3 +63,8 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - Which physical conditions research links to autism (GI problems, food allergies, hypermobility/hEDS, POTS, menstrual problems, fibromyalgia via central sensitization, eight kinds of sleep disorders and their causes), what a 2026 Edinburgh study found about autistic people with hypermobility, why supplements do not cure autism, how melatonin shifted delayed sleep phase in adults with ADHD, and what research says about ADHD in perimenopause.
 - Concepts: `ehlers-danlos-hypermobility`, `sleep-hygiene`, `circadian-rhythm`, `supplements`, `womens-health`, `chronic-pain`
 
+### Is Asperger syndrome a male condition? Gender ratio, women's camouflaging and same-sex couples  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Neurodiversity
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-basics/asperger-gender-ratio-women.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Why many more men than women are diagnosed with Asperger syndrome, why women on the spectrum go undetected (imitating social skills, at a cost to their well-being), whom AS women tend to choose as partners, what Maxine Aston has seen in gay, lesbian and transgendered couples, and why more men and women are being diagnosed today, with a gender difference in how each becomes aware of it.
+- Concepts: `masking-camouflaging`, `gender-expectations`, `psychiatric-diagnosis`, `neurodiverse-relationships`
+

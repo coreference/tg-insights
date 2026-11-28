@@ -1,0 +1,40 @@
+{
+ "domains": [
+  {
+   "domain": "Managing stress peaks with the PCR protocol",
+   "slug": "pcr-stress-management",
+   "area": "Mind & Emotions",
+   "topics": [
+    {
+     "title": "PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance",
+     "slug": "pcr-plan-cope-recover",
+     "scope": "The three-step Plan-Cope-Recover cycle: mapping common stressors and anticipating triggers, flattening a distress peak with thought-, behavior-, socioemotional- and physiology-based coping strategies, and recovering by increasing positive and reducing negative sensory, cognitive, behavioral and socioemotional stimulation (with worksheets).",
+     "themes": [
+      "stress-response",
+      "coping-strategies",
+      "recovery"
+     ],
+     "also_areas": [
+      "Rest & Burnout"
+     ],
+     "concepts": [
+      "stress-and-anxiety",
+      "distress-tolerance",
+      "uncertainty-resilience",
+      "rest-and-recovery",
+      "sensory-processing",
+      "burnout"
+     ],
+     "ids": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "count": 4
+    }
+   ]
+  }
+ ],
+ "excluded": []
+}

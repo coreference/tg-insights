@@ -1,0 +1,467 @@
+{
+ "domains": [
+  {
+   "domain": "Understanding quality of life",
+   "slug": "understanding-quality-of-life",
+   "area": "Balance & Life Philosophy",
+   "topics": [
+    {
+     "title": "What quality of life is: history, critique and approaches",
+     "slug": "quality-of-life-concept-history",
+     "scope": "How the concept of quality of life arose after WWII, how medicine, sociology, economics and psychology define it, its critique as subjective, and the split into objective and subjective indicators; the forewords' focus on controllable factors and the closing call to act on one insight.",
+     "themes": [
+      "quality-of-life",
+      "wellbeing-measurement"
+     ],
+     "also_areas": [
+      "Science & Research"
+     ],
+     "concepts": [
+      "quality-of-life",
+      "happiness-wellbeing",
+      "uncertainty-resilience"
+     ],
+     "ids": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      70
+     ],
+     "count": 10
+    },
+    {
+     "title": "The WHO quality-of-life questionnaire (WHOQOL): six domains and self-check questions",
+     "slug": "whoqol-six-domains",
+     "scope": "The WHO 100-question instrument and its six domains (physical health, psychological state, independence, social relations, environment, spirituality), with the sample questions the book uses to open each practice chapter for self-reflection.",
+     "themes": [
+      "who-questionnaire",
+      "self-assessment"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "quality-of-life",
+      "self-reflection-tools",
+      "happiness-wellbeing"
+     ],
+     "ids": [
+      12,
+      13,
+      15,
+      17,
+      30,
+      42,
+      46,
+      53,
+      63
+     ],
+     "count": 9
+    }
+   ]
+  },
+  {
+   "domain": "Physical health and independence",
+   "slug": "physical-health-and-independence",
+   "area": "Wellness, Gadgets, Longevity",
+   "topics": [
+    {
+     "title": "Health basics and prevention: disability paradox, check-ups, smoking and alcohol",
+     "slug": "health-prevention-checkups-smoking-alcohol",
+     "scope": "WHO definition of health and the disability paradox, preventive check-ups for people without complaints, the years gained by quitting smoking, and why there is no safe alcohol dose (doses, low-risk limits, how risk grows).",
+     "themes": [
+      "prevention",
+      "bad-habits"
+     ],
+     "also_areas": [
+      "Chronic Illness & Disability"
+     ],
+     "concepts": [
+      "preventive-health-screening",
+      "alcohol-free-living",
+      "smoking-cessation",
+      "quality-of-life",
+      "chronic-illness",
+      "longevity"
+     ],
+     "ids": [
+      16,
+      17,
+      18,
+      27,
+      28
+     ],
+     "count": 5
+    },
+    {
+     "title": "Physical activity: WHO 150–300 minutes, strength and balance training",
+     "slug": "physical-activity-strength-balance",
+     "scope": "How much moderate activity WHO recommends and what it adds to lifespan, harm of sitting, two strength sessions a week and grip strength, choosing an enjoyable sport, and balance training against falls (one-leg test, 10–15 min three times a week).",
+     "themes": [
+      "exercise",
+      "strength",
+      "balance"
+     ],
+     "also_areas": [
+      "Movement & Body"
+     ],
+     "concepts": [
+      "physical-activity",
+      "strength-and-balance-training",
+      "longevity"
+     ],
+     "ids": [
+      19,
+      20,
+      43
+     ],
+     "count": 3
+    },
+    {
+     "title": "Nutrition basics: energy balance, protein, vegetables and the free-sugar limit",
+     "slug": "nutrition-energy-protein-sugar",
+     "scope": "Avoiding overeating and estimating calorie needs, protein norms (WHO 0.8 g/kg vs higher suggestions), 400 g of vegetables and fruit a day, and the WHO free-sugar limit of 5–10% of energy, including what counts as free sugar.",
+     "themes": [
+      "nutrition"
+     ],
+     "also_areas": [
+      "Nutrition"
+     ],
+     "concepts": [
+      "nutrition-basics",
+      "sugar-and-glucose",
+      "self-tracking"
+     ],
+     "ids": [
+      21,
+      22,
+      23
+     ],
+     "count": 3
+    },
+    {
+     "title": "Sleep: 7–9 hours, sleep hygiene rules and when insomnia needs a doctor",
+     "slug": "sleep-hygiene-and-insomnia",
+     "scope": "Why adults need 7–9 hours (brain clearing, hormones, Alzheimer's and diabetes risk), regular schedule, wind-down, caffeine, dark cool bedroom and morning daylight, insomnia criteria and treating it together with depression and anxiety.",
+     "themes": [
+      "sleep"
+     ],
+     "also_areas": [
+      "Sleep"
+     ],
+     "concepts": [
+      "sleep-hygiene",
+      "brain-health",
+      "circadian-rhythm",
+      "caffeine",
+      "stress-and-anxiety"
+     ],
+     "ids": [
+      24,
+      25,
+      26
+     ],
+     "count": 3
+    },
+    {
+     "title": "Independence: mobility, daily functioning and getting a second medical opinion",
+     "slug": "independence-mobility-second-opinion",
+     "scope": "What WHO means by independence (mobility, doing daily tasks unaided, dependence on medication and care) and how to seek a second medical opinion: how often diagnoses differ, choosing an equally qualified doctor, honesty and questions.",
+     "themes": [
+      "independence",
+      "patient-advocacy"
+     ],
+     "also_areas": [
+      "Chronic Illness & Disability"
+     ],
+     "concepts": [
+      "patient-advocacy",
+      "quality-of-life"
+     ],
+     "ids": [
+      41,
+      42,
+      44
+     ],
+     "count": 3
+    }
+   ]
+  },
+  {
+   "domain": "Psychological state",
+   "slug": "psychological-state",
+   "area": "Mind & Emotions",
+   "topics": [
+    {
+     "title": "Balancing emotions: savoring, the 'Three Good Events' exercise and limiting negative input",
+     "slug": "positive-negative-emotions-three-good-events",
+     "scope": "Seligman's view of positivity as partly a choice, the 'Three Good Events' journaling exercise step by step, curiosity and hobbies, avoiding unhealthy coping and stressful media, fun as a need and exercise for emotion regulation.",
+     "themes": [
+      "positive-emotions",
+      "emotion-regulation"
+     ],
+     "also_areas": [
+      "Rest & Burnout"
+     ],
+     "concepts": [
+      "happiness-wellbeing",
+      "emotional-regulation",
+      "meditation-mindfulness",
+      "hobbies-and-play",
+      "stress-and-anxiety",
+      "digital-hygiene"
+     ],
+     "ids": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "count": 7
+    },
+    {
+     "title": "Getting professional help: choosing psychotherapy (CBT, ACT) or coaching",
+     "slug": "psychotherapy-and-coaching-choice",
+     "scope": "When psychotherapy helps (disorders, problems, feeling stuck), evidence-based approaches such as CBT, ACT and psychodynamic therapy, online and free options, why rapport matters and changing therapist is fine; how coaching differs and checking ICF certification.",
+     "themes": [
+      "psychotherapy",
+      "coaching"
+     ],
+     "also_areas": [
+      "Psychotherapy & Inner Work",
+      "Behaviour Change, Coaching"
+     ],
+     "concepts": [
+      "psychotherapy",
+      "cognitive-behavioral-therapy",
+      "acceptance-commitment-therapy",
+      "health-coaching",
+      "ethics-in-inner-work"
+     ],
+     "ids": [
+      36,
+      37,
+      66
+     ],
+     "count": 3
+    },
+    {
+     "title": "Keeping the brain sharp: neuroplasticity and cognitive reserve",
+     "slug": "neuroplasticity-cognitive-reserve",
+     "scope": "Learning new things and dancing as brain training, building cognitive reserve through new experiences, socialising and exercise, and what erodes cognition (chronic stress, bad habits, poor sleep, isolation).",
+     "themes": [
+      "cognition",
+      "brain-health"
+     ],
+     "also_areas": [
+      "Neuro- & Cognitive Science",
+      "Wellness, Gadgets, Longevity"
+     ],
+     "concepts": [
+      "brain-health",
+      "brain-development",
+      "physical-activity",
+      "longevity"
+     ],
+     "ids": [
+      38,
+      39
+     ],
+     "count": 2
+    }
+   ]
+  },
+  {
+   "domain": "Social ties",
+   "slug": "social-ties",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Relationships, friendship and volunteering as health factors",
+     "slug": "relationships-friendship-volunteering",
+     "scope": "The Harvard study on relationships as the top predictor of health and happiness, caring for a partner, how friendships change with age and why loneliness is as harmful as smoking, volunteering and helping others, and learning to talk with a partner about sexual desires.",
+     "themes": [
+      "relationships",
+      "loneliness",
+      "volunteering"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "relationships-family",
+      "community-belonging",
+      "happiness-wellbeing",
+      "altruism-volunteering",
+      "longevity"
+     ],
+     "ids": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ],
+     "count": 6
+    }
+   ]
+  },
+  {
+   "domain": "Environment and money",
+   "slug": "environment-and-money",
+   "area": "Wellness, Gadgets, Longevity",
+   "topics": [
+    {
+     "title": "Healthy home environment: air quality, noise and a separate workspace",
+     "slug": "air-noise-home-workspace",
+     "scope": "WHO environment domain; outdoor and indoor air pollution (fine-particle limits, monitoring, extractor and HEPA purifier), noise norms and soundproofing, and setting up a home workspace with separate room, hours and a 'fake commute' walk.",
+     "themes": [
+      "environment",
+      "home"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "environmental-health",
+      "remote-work",
+      "work-life-balance",
+      "quality-of-life"
+     ],
+     "ids": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ],
+     "count": 6
+    },
+    {
+     "title": "Money, income and life satisfaction",
+     "slug": "money-income-life-satisfaction",
+     "scope": "What research says about income and happiness (satisfaction keeps rising with income), income and life expectancy, and the modifiable neighbourhood factors (clean air, medicine, sport, community) behind longer lives at modest income.",
+     "themes": [
+      "money",
+      "life-satisfaction"
+     ],
+     "also_areas": [
+      "Society & Politics"
+     ],
+     "concepts": [
+      "income-and-wellbeing",
+      "happiness-wellbeing",
+      "longevity"
+     ],
+     "ids": [
+      58,
+      59,
+      60,
+      61
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Spirituality, meaning and rituals",
+   "slug": "spirituality-meaning-rituals",
+   "area": "Balance & Life Philosophy",
+   "topics": [
+    {
+     "title": "Finding meaning: VIA character strengths and the 7-values exercise",
+     "slug": "meaning-via-strengths-values",
+     "scope": "Beliefs and faith as a source of wellbeing, how meaning lowers health risks, the free VIA-IS test of 24 character strengths and aligning work with your top five, and the values exercise (pick 15, keep 7, compare life with them).",
+     "themes": [
+      "meaning",
+      "values",
+      "strengths"
+     ],
+     "also_areas": [
+      "Behaviour Change, Coaching"
+     ],
+     "concepts": [
+      "meaning-purpose",
+      "character-strengths",
+      "self-reflection-tools",
+      "happiness-wellbeing"
+     ],
+     "ids": [
+      62,
+      63,
+      64,
+      65
+     ],
+     "count": 4
+    },
+    {
+     "title": "Rituals: managing emotions, productivity and social bonds",
+     "slug": "rituals-emotions-bonds",
+     "scope": "What rituals are and their three functions — curbing anxiety and restoring a sense of control, supporting productivity, and strengthening social bonds even at a distance — and adding pleasant repeated actions in uncertain times.",
+     "themes": [
+      "rituals"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "rituals",
+      "uncertainty-resilience",
+      "stress-and-anxiety",
+      "motivation",
+      "community-belonging"
+     ],
+     "ids": [
+      67,
+      68
+     ],
+     "count": 2
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Title page: «Качество жизни. Краткий курс» by Reminder and «Проще говоря»"
+  },
+  {
+   "id": 2,
+   "kind": "other",
+   "gist": "Colophon: about publishers Reminder and «Проще говоря», contacts, ad disclosure"
+  },
+  {
+   "id": 3,
+   "kind": "other",
+   "gist": "Table of contents: theory part and six practice chapters (WHO domains)"
+  },
+  {
+   "id": 40,
+   "kind": "other",
+   "gist": "Epigraph by Chekhov on intellectual and moral development bringing more pleasure in life"
+  },
+  {
+   "id": 51,
+   "kind": "other",
+   "gist": "Epigraph by Anne Lamott on good marriage and friendship"
+  },
+  {
+   "id": 69,
+   "kind": "other",
+   "gist": "Epigraph by Annie Dillard on how you spend days being how you spend life"
+  },
+  {
+   "id": 71,
+   "kind": "other",
+   "gist": "Page with only the heading \"Publisher and community\"; no teachable content"
+  }
+ ]
+}

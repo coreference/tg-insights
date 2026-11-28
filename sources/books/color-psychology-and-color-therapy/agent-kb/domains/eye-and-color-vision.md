@@ -1,0 +1,20 @@
+# The eye and color vision — routing table (Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life)
+
+Pick every topic whose *Answers* or *Frameworks* match the request, then read its reference file in full.
+
+## How we see: evolution and anatomy of the eye, rods and cones, afterimages and the dynamics of seeing
+- File: `../references/eye-and-color-vision--eye-anatomy-dynamics-of-seeing.md` · 13 passages · pp. 205–217
+- Light version (NotebookLM study text, whole domain part): `notebooklm/eye-and-color-vision.md` in the book folder
+- Birren's chapter "The Anomalies of Seeing" covers how eyes evolved in animals, the human eye as a camera, rods, cones, the fovea and the brain's visual pathways, visual purple and vitamin A, the speed of vision, the blind spot, and afterimages. Its main argument is that vision happens as much in the brain as in the eye, that seeing is dynamic, and that seeing changes with health, mood and the autonomic nervous system, which is why a cheerful, well-planned color environment matters.
+- Answers: How did eyes evolve from simple light-sensitive cells to the human eye? · How does the human eye work like a camera, and what does each part do? · What is the difference between rods and cones, and what is the duplicity theory? · Why does the fovea see fine detail and color while the periphery detects faint light and motion? · How are the two retinas wired to the two halves of the brain? · What is visual purple, and how is it linked to vitamin A and general health? · Why don't we notice the blind spot, and how big is it? · What are afterimages, and do they happen in the eye or in the brain? · Why do blinking blue signals need a slower flash rate than red ones? · How do mood, illness and the autonomic nervous system affect what we see?
+- Frameworks: Evolutionary ladder of eyes (amoeba to man) · Camera model of the human eye (cornea, iris and pupil, lens, retina) · Duplicity theory (rods for low-intensity vision, cones for high-intensity vision) · Crossed wiring of the visual pathways (half-retinas to cerebral hemispheres) · Visual purple cycle and vitamin A distribution
+- Concepts (cross-channel tags): color-vision, sensory-perception, animal-senses
+
+## Color vision theories, color blindness and night vision
+- File: `../references/eye-and-color-vision--color-vision-theories-color-blindness-night-vision.md` · 13 passages · pp. 218–230
+- Light version (NotebookLM study text, whole domain part): `notebooklm/eye-and-color-vision.md` in the book folder
+- How Birren presents the main theories of color vision (Hering, Ladd-Franklin, Miller, Young-Helmholtz), the forms, frequency and causes of color blindness and why the quack cures fail, how oxygen shortage affects sight, and how night vision works — the Purkinje effect, dark adaptation, red light and red goggles for night duty, and the Russian (Kekcheev) work on speeding dark adaptation by stimulating other senses.
+- Answers: What are the main theories of color vision and what does each explain? · What is the Young-Helmholtz trichromatic theory and why is color work based on three primaries? · How common is color blindness in men and women and how is it inherited? · What is the difference between anomalous trichromats and dichromats? · Can congenital color blindness be cured? · How does lack of oxygen affect vision? · What is the Purkinje effect and why does red look darker in dim light? · Why are red light and red goggles used by pilots and sailors on night duty? · How long does dark adaptation take and can it be accelerated? · Why should dim objects be looked at out of the corner of the eye at night?
+- Frameworks: Hering Theory (three reversible processes) · Ladd-Franklin Theory (evolutionary stages of the color sense) · Miller Theory · Young-Helmholtz Theory (three cone types) · Classification of color blindness (anomalous trichromats, dichromats, rare forms) · Home experiments on peripheral and dark-adapted vision · Red light for night duty (two uses) · Methods of accelerating dark adaptation
+- Concepts (cross-channel tags): color-vision, sensory-perception, lighting-ergonomics
+

@@ -27,6 +27,12 @@ Cross-channel domain index: every knowledge base's topics on this subject. Open 
 - `sources/tg-channels/autizm-i-sdvg-v-opyte-i-knizhkah/notebooklm/emotions-alexithymia.md` — Аутизм и СДВГ в опыте и книжках · Emotions and alexithymia (~4,401 words): Alexithymia and interoception in autism
 - `sources/books/nd-friendly-dbt-workbook/notebooklm/nd-distress-tolerance.md` — The Neurodivergent Friendly Workbook of DBT Skills · Distress tolerance and meltdowns (~5,244 words): Distress tolerance basics: the STOP skill and a personal crisis plan; Calming the body fast: mammalian diving reflex and the TIPP skill; Managing meltdowns: signs, aftercare, prevention, Meltdown Mapping and a tip sheet for loved ones; Sensory self-soothing, IMPROVE the environment, stims and special interests as regulation
 - `sources/books/nd-friendly-dbt-workbook/notebooklm/nd-emotional-regulation.md` — The Neurodivergent Friendly Workbook of DBT Skills · Emotional regulation (~5,022 words): Understanding emotions: their role, the emotional triangle and emotional responses; Alexithymia and describing your emotions; The Window of Tolerance and emotional dysregulation in neurodivergent people; Check the Facts and Act Intentionally (neurodivergent-friendly Opposite Action)
+- `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-1.md` — Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life · Psychological effects of color (part 1 of 2) (~9,870 words): Emotional reactions to color: warm vs cool, arousal, time and weight judgments; Color with neurotics and psychotics: Deutsch's color rooms, Auroratone and mental hospitals; Color and the other senses: sound, music, odor and synesthesia
+- `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-2.md` — Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life · Psychological effects of color (part 2 of 2) (~11,309 words): Color associations: appetite, warmth, language, form, personality and symbolism; The anatomy of beauty: universal color preferences and color harmony; Color as sensation: modes of appearance, color constancy, Purkinje effect and illusions; Afterimages, eidetic imagery and red in ESP experiments
+- `sources/books/mind-body-techniques-for-aspergers/notebooklm/breath-and-mind-foundation.md` — Mind/Body Techniques for Asperger's Syndrome · Breath and mind foundation (~9,745 words): The Breath Foundation: fundamental and belly breathing scripts; Misogi breathing: clearing the slate for transitions and after meltdowns; Taming the 'chattering mind': mindfulness and clearing the mind space; 'Clear vase' visualization for a fragmented self-image and trauma
+- `sources/books/kachestvo-zhizni/notebooklm/psychological-state.md` — Качество жизни · Psychological state (~3,546 words): Balancing emotions: savoring, the 'Three Good Events' exercise and limiting negative input; Getting professional help: choosing psychotherapy (CBT, ACT) or coaching; Keeping the brain sharp: neuroplasticity and cognitive reserve
+- `sources/books/pcr-protocol/notebooklm/pcr-stress-management.md` — PCR Protocol: Plan-Cope-Recover · Managing stress peaks with the PCR protocol (~1,718 words): PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance
+- `sources/books/autistic-burnout-toolkit-ru/notebooklm/emotional-awareness-tools.md` — Аутичное выгорание: инструменты · Emotional awareness tools (~3,432 words): Naming emotions: emotion wheel and emotion matrix; Journaling prompts and burnout metaphors; Mood mandala and habit trackers
 
 ## На балансе с Катей Стрельниковой  (`na-balanse`) — domain “Mind & Emotions”
 
@@ -383,6 +389,170 @@ Channel skill (adopt its persona and constraints): `sources/books/nd-friendly-db
 - Answers: What does Check the Facts mean in a neurodivergent-friendly DBT? · Should I check whether my emotions fit the facts? · Why check my needs before checking the facts? · How do I decide whether to act on an emotion? · What is Act Intentionally and why did the author rename Act Opposite? · What can I do instead of throwing something when I'm angry? · What can I do when I feel lonely or sad? · What can I do when I feel scared or anxious? · How do I reflect on which emotional regulation skills help me?
 - Frameworks: Check the Facts (Is it helpful?) — three prompts · Check if it's helpful decision flowchart · Act Intentionally (renamed Act Opposite) · Intentional actions for anger/frustration, loneliness/sadness, fear/anxiety · Emotional regulation summary reflection
 - Concepts: `emotional-regulation`, `dialectical-behavior-therapy`, `stress-and-anxiety` · also relevant to: Psychotherapy & Inner Work
+
+## Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life  (`color-psychology-and-color-therapy`) — domain “Psychological effects of color”
+
+Channel skill (adopt its persona and constraints): `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+
+### Emotional reactions to color: warm vs cool, arousal, time and weight judgments
+- File: `sources/books/color-psychology-and-color-therapy/topics/psychological-effects-of-color/emotional-reactions-warm-cool-colors.md` · 10 passages · pp. 137–150
+- Light version: `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-1.md`
+- How Faber Birren presents the emotional and psychosomatic effects of color — Jaensch's warm- and cold-color dominant personality types, the warm/active vs cool/passive mood split, excitement rankings, reaction-time and illumination findings, Kurt Goldstein's clinical work on red disruption vs green calm, color effects on time, length and weight judgments, and the reversal principle that calls for color sequences in therapy.
+- Answers: Which personality types prefer warm colors and which prefer cool colors? · What did Jaensch find about warm-color dominant and cold-color dominant people? · Is it true that a red room can drive a person mad? · Which colors are the most exciting and which the most calming according to research? · Does red light speed up reaction time? · What did Kurt Goldstein find about red and green and the body's equilibrium? · How does colored light change how we judge time, length and weight? · Which colors should be used in offices, factories, restaurants and on containers that are carried? · Why should color therapy use sequences of colors rather than a single color? · Why can green be pleasant in one situation and repulsive in another?
+- Frameworks: Jaensch's warm-color dominant vs cold-color dominant typology · Warm/active vs cool/passive mood scheme of color · Objective vs subjective color impressions · Harmon's brightness-and-activity rule (big-muscle vs sedentary tasks) · Goldstein's arm-deviation indicator of color influence · Functional color applications from time, length and weight estimations · Reversal principle and color sequences in therapy · Goldstein's red-for-incitement / green-for-execution generalization
+- Concepts: `color-psychology`, `sensory-perception`, `psychosomatic-medicine`, `introversion-extraversion`, `color-therapy`, `healing-environments` · also relevant to: Environment & Design
+
+### Color with neurotics and psychotics: Deutsch's color rooms, Auroratone and mental hospitals
+- File: `sources/books/color-psychology-and-color-therapy/topics/psychological-effects-of-color/color-neurotics-psychotics-deutsch.md` · 12 passages · PDF p. 25 – p. 161
+- Light version: `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-1.md`
+- How Faber Birren presents the clinical use of color with nervous (neurotic) and mental (psychotic) patients — Felix Deutsch's "light influence / light impression" distinction, his colored-room method, case histories with pulse and blood-pressure figures and four conclusions; Stokes's Auroratone color-music films for depressed patients; Ponza's 1875 red and blue rooms; the 1938 Worcester State Hospital colored-light tests; and color preferences read as signs of particular psychoses (Szondi, Emery, Mosse).
+- Answers: How did Felix Deutsch use colored rooms to treat patients with nervous heart complaints? · What is the difference between light influence and light impression? · Does a particular color (red or green) have a fixed therapeutic effect, according to Deutsch? · What pulse and blood-pressure changes did Deutsch record in his red-room and green-room cases? · What are Deutsch's four conclusions about color and the vascular system? · What were the Auroratone films and how did they help depressed patients? · What did Ponza's red and blue rooms (1875) and the Worcester State Hospital tests (1938) find? · Why does Birren say the red and blue asylum rooms were abandoned and why the Worcester tests may be invalid? · Which colors are associated with mania, hysteria, schizophrenia, paranoia and depression? · Why is yellow called the color of schizophrenia and green the color of hysterical escape?
+- Frameworks: Deutsch's light influence vs light impression · Deutsch's colored-room (window) procedure · Deutsch's four conclusions on color and the vascular system · Association mechanism of color therapy (Deutsch) · Szondi's color–psychosis pairings · Mosse's escape model of mental disease and color
+- Concepts: `color-therapy`, `psychosomatic-medicine`, `depression`, `psychiatric-diagnosis`, `color-psychology` · also relevant to: Psychiatry & Mental Health
+
+### Color and the other senses: sound, music, odor and synesthesia
+- File: `sources/books/color-psychology-and-color-therapy/topics/psychological-effects-of-color/color-sound-music-synesthesia.md` · 12 passages · PDF p. 26 – p. 194
+- Light version: `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-1.md`
+- How Faber Birren presents the links between color and the other senses: Zietz's and Kravkov's experiments showing that sound shifts hue appearance and color sensitivity, color-music correspondences and color organs, Karwoski and Odbert's color-hearing study, color and odor ("unity of the senses"), and Galton's synesthetic "color-thinkers" whose letter and number colors stay the same for life.
+- Answers: Does sound change how we see colors? · What did Kravkov find about sound and the eye's sensitivity to red and green? · How do high and low tones change the appearance of hues (Zietz)? · Why are colored lights used instead of painted surfaces in color tests? · Which colors did Newton assign to the notes of the musical scale? · What share of people associate colors with music (Karwoski and Odbert)? · What is a color organ and what did Birren think the Chromaton could be used for? · Which colors are the best "smelling" colors? · What is synesthesia and are color-letter associations inborn? · What did Galton's color-thinkers report about the colors of vowels and numbers?
+- Frameworks: Kravkov's four effects of sound on color sensibility · Zietz's pitch-shift of hues · Newton's color-to-note scale · Karwoski-Odbert correspondences of music and color (tempo, pitch, volume as dimensions)
+- Concepts: `sensory-perception`, `music-and-brain`, `color-psychology` · also relevant to: Neuro- & Cognitive Science
+
+### Color associations: appetite, warmth, language, form, personality and symbolism
+- File: `sources/books/color-psychology-and-color-therapy/topics/psychological-effects-of-color/color-associations-appetite-language-personality.md` · 7 passages · pp. 167–173
+- Light version: `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-2.md`
+- Birren's survey of what colors are associated with — which hues, tints and shades look appetizing in food, why colors feel warm or cool (and his rebuttal of skeptics), English color idioms, an abstract color–form scheme, color preference as a clue to personality, and the color codes of the Catholic rite, heraldry and American academic faculties.
+- Answers: Which colors make food look appetizing and which ones put people off? · Why is blue a poor food color but a good background for food? · Are warm and cool colors real or an illusion? · What did Newhall's study find about which colors look warmest and coolest? · What do red, yellow, green, blue, black and white mean in English idioms? · Which geometric form goes with each color according to Birren? · Do extroverts and introverts prefer different colors? · What do the colors of Roman Catholic vestments signify? · What do the heraldic tinctures gules, azure, or, vert, argent, sable, tenné and murrey mean? · Which colors identify the faculties of American universities and colleges?
+- Frameworks: Appetite scale of hues, tints and shades · Color–form correspondences (six hues) · Color preference and personality pairings · Roman Catholic vestment color symbolism · Heraldic tinctures and their meanings · American academic faculty color code (since 1893)
+- Concepts: `color-psychology`, `color-symbolism`, `introversion-extraversion`, `sensory-perception`
+
+### The anatomy of beauty: universal color preferences and color harmony
+- File: `sources/books/color-psychology-and-color-therapy/topics/psychological-effects-of-color/color-preferences-harmony.md` · 9 passages · pp. 174–182
+- Light version: `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-2.md`
+- Birren's account of the research on color preference — infants' and children's rankings, the adult "eternal and international" order (blue, red, green, violet, orange, yellow), cross-cultural and sex comparisons, preferred combinations, Guilford's and Godlove's laws of harmony, Jaensch's sunlight/skylight theory and the aging-lens explanation, and the psychological simplification of color sensation into four primaries and seven classes.
+- Answers: What colors do people universally prefer, and in what order? · How do color preferences change from infancy through childhood to adulthood? · Do men and women, or different nationalities, prefer different colors? · Which color combinations are rated most pleasing? · What are Guilford's rules for harmonious color combinations? · What is Godlove's natural order for combining light and dark colors? · Why do brunets prefer red and blonds prefer blue according to Jaensch? · Why does a liking for blue increase with age? · How many colors can the eye actually distinguish, and how many color names do people use? · What are the seven classifications of color sensation and the four psychological primaries?
+- Frameworks: The universal color preference order (childhood and adult rankings) · Guilford's natural laws of harmony (related and complementary combinations; clear-cut color forms) · Godlove's natural order for light-and-dark combinations · Natural sequences for harmonizing modified colors · Jaensch's sunlight/skylight theory (red-sighted vs green-sighted) · The color triangle and seven classifications of color sensation
+- Concepts: `color-harmony`, `color-psychology`, `sensory-perception`, `color-vision`
+
+### Color as sensation: modes of appearance, color constancy, Purkinje effect and illusions
+- File: `sources/books/color-psychology-and-color-therapy/topics/psychological-effects-of-color/color-sensation-constancy-illusions.md` · 10 passages · pp. 182–191
+- Light version: `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-2.md`
+- Faber Birren argues that color is a sensation, not a wavelength. He covers the seven basic classes of color sensation, the modes of appearance (film, surface and volume colors), black as a real color, Hering's gray-card experiment, other perceptual and subjective illusions, color constancy under changing and colored light, the Purkinje effect, and Harry Helson's findings on gray samples under colored illuminants.
+- Answers: Why is color a psychological sensation rather than a physical property of light? · What are the seven classes into which all color sensations fall? · What is the difference between related (surface) colors, unrelated (film) colors and volume colors? · Is black a color, and why does adding black to orange make brown? · How does Hering's experiment make a white card look gray without changing the light it reflects? · What is color constancy and how does it work under strong, weak and colored light? · What is the Purkinje effect and why do reds look black at twilight? · What did Harry Helson find when he lit gray samples with colored light? · Why do people see only a few colors and have only about thirty color names?
+- Frameworks: The natural color triangle and seven classes of color sensation · Modes of appearance (unrelated/film, related/surface, volume colors) · Hering's gray-card experiment · Helson's three effects of colored illuminants on gray samples
+- Concepts: `sensory-perception`, `color-vision`, `color-psychology` · also relevant to: Neuro- & Cognitive Science
+
+### Afterimages, eidetic imagery and red in ESP experiments
+- File: `sources/books/color-psychology-and-color-therapy/topics/psychological-effects-of-color/afterimages-eidetic-imagery-esp.md` · 7 passages · pp. 195–201
+- Light version: `sources/books/color-psychology-and-color-therapy/notebooklm/psychological-effects-of-color-2.md`
+- How the "flight of colors" and complementary afterimages unfold after looking at a bright light, Jaensch's three types of mental image and his three-step test for finding eidetic children, what eidetic imagery is said to mean for art, education and psychiatry, and the Murphy–Taves finding that red-on-white cards lowered ESP scores.
+- Answers: What colors do you see after looking at the sun or a bright light, and in what order? · What is the difference between a memory image, an afterimage and an eidetic image? · How did Jaensch test children for an eidetic personality? · Why does eidetic imagery disappear with age? · How do calcium and potassium affect the eidetic disposition according to Jaensch? · What does eidetic imagery have to do with art, primitive art, hallucinations and psychiatry? · What did Murphy and Taves find about red cards in ESP experiments? · Why might red on white lower telepathy scores?
+- Frameworks: Flight of colors sequences (strong vs weak stimulus) · Jaensch's three types of mental images · Jaensch's three test procedures for the eidetic personality
+- Concepts: `eidetic-imagery`, `sensory-perception`, `color-vision`, `color-psychology` · also relevant to: Neuro- & Cognitive Science
+
+## Mind/Body Techniques for Asperger's Syndrome  (`mind-body-techniques-for-aspergers`) — domain “Breath and mind foundation”
+
+Channel skill (adopt its persona and constraints): `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+
+### The Breath Foundation: fundamental and belly breathing scripts
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/fundamental-and-belly-breathing.md` · 8 passages · pp. 39–46
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/breath-and-mind-foundation.md`
+- How Ron Rubio's Pathfinder mentoring opens every session with breath awareness and small sure steps, anchors goals in the breath, counts exercises in breath cycles, uses short breathing breaks in classrooms, and teaches the scripted fundamental breathing (in through the nose, out through the mouth) and belly breathing exercises with their common errors.
+- Answers: How does a Pathfinder mentoring session with a person with Asperger's or ASD begin? · What does it mean to anchor goals in the breath and why does the author do it while the mentee is breathing? · What is a breath cycle and why count exercises in breath cycles instead of repetitions? · How can a teacher use breathing breaks with a class of autistic students? · What are the exact steps of the fundamental breathing exercise and what should the instructor say? · What mistakes do people make when breathing out through the mouth? · What is belly breathing, why does it matter, and how do you teach it step by step? · Why does stress make people breathe into the chest and shoulders?
+- Frameworks: Small, sure steps of success (principle of change) · Anchoring goals in the breath · Breath cycle count · Classroom breathing break (five minutes of movement games, stretching and breathing) · Fundamental breathing exercise (nose in, mouth out) — 7-step script · Belly breathing exercise — 10-step script
+- Concepts: `somatic-regulation`, `emotional-regulation`, `stress-and-anxiety`, `goal-setting` · also relevant to: Movement & Body, Rest & Burnout, Neurodiversity
+
+### Misogi breathing: clearing the slate for transitions and after meltdowns
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/misogi-clearing-breath.md` · 8 passages · pp. 47–54
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/breath-and-mind-foundation.md`
+- Ron Rubio's misogi ("purification") breathing, which he calls "clearing the slate" or "emptying the cup": what it is for (pausing before transitions, coming down from meltdowns, letting go of anchors left by past failures), why the emptied space has to be filled with positive mentoring, the white-light visualization, the kinesthetic version for clients who cannot visualize, and the full 12-step misogi-with-movement script with its figure cues.
+- Answers: What is misogi breathing and what does the word mean? · How can breathing help an autistic teen get ready for a transition or recover from a meltdown? · Why does a student with a history of failure sabotage new attempts, and how should a teacher respond? · What does "emptying the cup" or "clearing the slate" mean in Rubio's approach? · How do I lead the misogi with body movement exercise step by step? · Why does Rubio use white light in the visualization? · What can I do if a client with Asperger's cannot visualize? · Can misogi be done in class without moving? · What should I do when a student says breathing exercises are boring?
+- Frameworks: Misogi breathing concept (clearing the slate / emptying the cup) · Filling the void (martial-art premise applied to mentoring) · White light visualization · Kinesthetic adaptation of misogi visualization (David's language) · Misogi with body movement exercise (12-step read-aloud script)
+- Concepts: `somatic-regulation`, `meltdowns-shutdowns`, `guided-visualization`, `insistence-on-sameness`, `aphantasia` · also relevant to: Meditation & Contemplation, Neurodiversity
+
+### Taming the 'chattering mind': mindfulness and clearing the mind space
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/chattering-mind-mindfulness.md` · 5 passages · pp. 55–59
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/breath-and-mind-foundation.md`
+- Ron Rubio's account of the "chattering mind" (unchecked inner dialogue drawn from memories and fantasies), why it pulls ASD/AS students out of the present and into fixation on past failure, how memories are triggered by sensory cues, and the full seven-step "Clearing the mind space" white-light visualization with the teaching mantra "You control your mind".
+- Answers: What is the "chattering mind" and where does the term come from? · Why do students with autism or Asperger's "disappear" or refuse to try new tasks? · How do past memories trigger emotions that have nothing to do with the present moment? · How can a teacher quieten a student's chattering mind that is replaying past humiliation? · Should you argue with your inner chatter or just observe it? · How do I lead the "Clearing the mind space" visualization step by step? · What mantra does Rubio use to teach control of the mind? · Why does mindfulness matter for learning movement, social skills or driving? · What does the mind–body "holistic premise" mean for changing behavior?
+- Frameworks: "Clearing the mind space" visualization (7 steps with instructor's notes) · Baby-learning-to-walk model of mental growth (crawl, sit, stand with support, let go)
+- Concepts: `meditation-mindfulness`, `rumination`, `guided-visualization`, `neurodiversity` · also relevant to: Meditation & Contemplation, Neurodiversity
+
+### 'Clear vase' visualization for a fragmented self-image and trauma
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/clear-vase-visualization.md` · 5 passages · pp. 24–63
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/breath-and-mind-foundation.md`
+- Ron Rubio's three-step foundation (focus on the breath → clear the mind → accomplish what you want), his holistic view of the client as a whole person, and the complete 25-step "Clear vase" body misogi script, a guided visualization in which a transparent body-shaped vase is filled with a healing colored liquid to counter the fragmented self-image left by injury, surgery, abuse, bullying-related trauma and ASD.
+- Answers: What is the "Clear vase" visualization and how do I lead it? · What are the three steps of Rubio's foundation for calming an unsettled mind? · Why do people with Asperger's or ASD see themselves "in pieces", and how does this visualization help? · Who is the Clear vase exercise used with, and where did it come from? · What should an instructor do before and after reading the Clear vase script? · Why does Rubio ask about diet, sleep, nail-biting, shoes and family history when he meets a client? · How does the way clients talk about their ailments affect their healing? · Why focus on present-moment achievements with ASD young people?
+- Frameworks: Foundation sequence (1) focus on the breath (2) clear the mind (3) accomplish what you want · Holistic intake — gathering clues to "see" the whole client · "Clear vase" visualization — the whole mind/body misogi (instructor's notes + 25-step script)
+- Concepts: `guided-visualization`, `self-identity`, `trauma-and-nervous-system`, `embodiment`, `self-esteem` · also relevant to: Psychotherapy & Inner Work, Meditation & Contemplation, Neurodiversity
+
+## Качество жизни  (`kachestvo-zhizni`) — domain “Psychological state”
+
+Channel skill (adopt its persona and constraints): `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+
+### Balancing emotions: savoring, the 'Three Good Events' exercise and limiting negative input
+- File: `sources/books/kachestvo-zhizni/topics/psychological-state/positive-negative-emotions-three-good-events.md` · 7 passages · pp. 29–35
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/psychological-state.md`
+- How the book frames psychological state (after the WHO) and how to shift the balance of emotions: a self-check questionnaire, Seligman's idea that positivity is largely a choice, savoring, the "Three Good Events" journaling exercise step by step, curiosity and hobbies, limiting stress sources and distressing media, fun as a need (Mike Rucker) and physical activity for emotion regulation.
+- Answers: Which aspects of psychological state does the WHO distinguish? · What questions can I ask myself to assess my psychological state? · Can I feel more positive emotions when nothing objectively good is happening? · How do I do the "Three Good Events" exercise? · What does it mean to "savor" positive emotions and does it work? · Which emotions count as negative according to the WHO? · How can I reduce the health impact of negative emotions and stressful news? · Why does the book recommend hobbies and physical activity for mood? · Is fun really a human need?
+- Frameworks: WHO dimensions of psychological state · Psychological state self-check questionnaire · "Three Good Events" exercise (Три хороших события) · Ways to reduce the influence of negative emotions on health
+- Concepts: `happiness-wellbeing`, `emotional-regulation`, `meditation-mindfulness`, `hobbies-and-play`, `stress-and-anxiety`, `digital-hygiene` · also relevant to: Rest & Burnout
+
+### Getting professional help: choosing psychotherapy (CBT, ACT) or coaching
+- File: `sources/books/kachestvo-zhizni/topics/psychological-state/psychotherapy-and-coaching-choice.md` · 3 passages · pp. 36–66
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/psychological-state.md`
+- The book's guidance on getting professional help — the three situations in which psychotherapy is useful, which researched therapy types to choose, offline/online and free options, why therapist–client rapport matters as much as the method and why changing therapist is normal; and how coaching differs from therapy and how to check a coach (ICF certificate).
+- Answers: When should I go to psychotherapy? · Is psychotherapy only for people with a mental disorder? · Which type of psychotherapy should I choose? · Can I get psychotherapy online or for free? · What should I do if my therapist doesn't suit me? · Does the therapy method matter more than the relationship with the therapist? · How is a coach different from a psychotherapist? · When is coaching appropriate and when is it not? · How do I choose a good coach?
+- Frameworks: Three cases when psychotherapy is useful · Choosing a therapist (researched methods, formats, free options, rapport, switching) · Psychotherapy vs coaching distinction
+- Concepts: `psychotherapy`, `cognitive-behavioral-therapy`, `acceptance-commitment-therapy`, `health-coaching`, `ethics-in-inner-work` · also relevant to: Psychotherapy & Inner Work, Behaviour Change, Coaching
+
+### Keeping the brain sharp: neuroplasticity and cognitive reserve
+- File: `sources/books/kachestvo-zhizni/topics/psychological-state/neuroplasticity-cognitive-reserve.md` · 2 passages · pp. 38–39
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/psychological-state.md`
+- How the book recommends keeping thinking and memory in good shape: develop neuroplasticity by learning new skills (dancing being, per neurophysiologist Vyacheslav Dubynin, the best activity in old age), build cognitive reserve through new experiences, socialising and physical activity, and avoid what lowers cognition (prolonged stress, bad habits, sleep deprivation, social isolation).
+- Answers: What is neuroplasticity and how can I develop it? · Why is dancing considered good for the brain in old age? · What is cognitive reserve and why does it matter? · How do I build cognitive reserve? · Does running or walking help the brain? · What harms memory and thinking? · What should I start doing now to keep my brain sharp at 70?
+- Frameworks: Two routes to keeping thinking and memory sharp (develop neuroplasticity, replenish cognitive reserve) · Ways to fill cognitive reserve with new impressions · Factors that lower cognitive abilities
+- Concepts: `brain-health`, `brain-development`, `physical-activity`, `longevity` · also relevant to: Neuro- & Cognitive Science, Wellness, Gadgets, Longevity
+
+## PCR Protocol: Plan-Cope-Recover  (`pcr-protocol`) — domain “Managing stress peaks with the PCR protocol”
+
+Channel skill (adopt its persona and constraints): `sources/books/pcr-protocol/agent-kb/SKILL.md`
+
+### PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance
+- File: `sources/books/pcr-protocol/topics/pcr-stress-management/pcr-plan-cope-recover.md` · 4 passages · pp. 1–4
+- Light version: `sources/books/pcr-protocol/notebooklm/pcr-stress-management.md`
+- The full Plan-Cope-Recover (PCR) protocol by Jennifer Williams — identify your most common stressors, plan to keep stress from accelerating into a distress peak, cope with four categories of strategies (thought-, behavior-, socioemotionally- and physiologically-based) to avoid or flatten the peak, and recover by increasing positive and reducing negative sensory, cognitive, behavioral and socioemotional stimulation — with every worksheet prompt reproduced.
+- Answers: What is the PCR (Plan-Cope-Recover) protocol and what are its three steps? · What is a distress peak and what if my distress seems disproportionate to the stressor? · How do I plan for my most common stressors? · What kinds of coping strategies are there, with examples? · What should I do when my coping strategies are not working well enough? · What does recovery after a stressful event involve and how long does it take? · How do I recover during busy periods without burning out? · How do I fill in the positive and negative sources of stimulation worksheets?
+- Frameworks: PCR Protocol (Plan-Cope-Recover) · My Most Common Stressors worksheet · Planning worksheet (5 plans for common stressors) · Four categories of coping strategies (thought-, behavior-, socioemotionally-, physiologically-based) · Coping worksheet (helpful strategies + when they fall short) · Recovery stimulation worksheets (positive sources to increase, negative sources to reduce; sensory, cognitive, behavioral, socioemotional)
+- Concepts: `stress-and-anxiety`, `distress-tolerance`, `uncertainty-resilience`, `rest-and-recovery`, `sensory-processing`, `burnout` · also relevant to: Rest & Burnout
+
+## Аутичное выгорание: инструменты  (`autistic-burnout-toolkit-ru`) — domain “Emotional awareness tools”
+
+Channel skill (adopt its persona and constraints): `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+
+### Naming emotions: emotion wheel and emotion matrix
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/emotional-awareness-tools/emotion-wheel-and-matrix.md` · 3 passages · pp. 53–55
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/emotional-awareness-tools.md`
+- Five practices the toolkit offers for getting better at noticing and naming emotions (emotion wheel, emotion matrix, props such as music and photos, journaling, reading about characters' inner worlds), plus the full arousal-by-pleasantness emotion matrix with its emotion words and a daily "put a cross in the quadrant" exercise for days when words do not come.
+- Answers: How can I learn to identify and name my emotions if I have alexithymia? · What is the emotion matrix and how is it organised? · Which emotions belong to high arousal / low arousal and pleasant / unpleasant? · What can I do if I cannot find words for what I feel today? · How can music or photos help autistic people express emotions? · Does journaling or reading fiction help with emotional vocabulary? · What is an emotion wheel used for?
+- Frameworks: Five practices for identifying and naming emotions · Emotion matrix (arousal × pleasantness) · Daily emotion-matrix quadrant exercise
+- Concepts: `alexithymia`, `emotional-intelligence`, `journaling`, `emotional-regulation` · also relevant to: Neurodiversity
+
+### Journaling prompts and burnout metaphors
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/emotional-awareness-tools/journaling-and-burnout-metaphors.md` · 3 passages · pp. 56–58
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/emotional-awareness-tools.md`
+- Why keeping a journal (written or art) helps when feelings are hard to put into words, five starter prompts about emotions in burnout and recovery, five community metaphors for how autistic burnout feels, and an exercise to create your own metaphor.
+- Answers: How can journaling help me in autistic burnout? · What should I write about in a burnout journal if I don't know where to start? · Does a journal have to be written, or can I draw? · What does autistic burnout feel like, in metaphors from autistic people? · How do I make my own metaphor for burnout? · How can a journal help with self-advocacy?
+- Frameworks: Benefits of journaling (three groups) · Five journaling prompts for burnout and recovery · Craft-your-own burnout metaphor exercise
+- Concepts: `journaling`, `autistic-burnout`, `art-therapy`, `self-reflection-tools` · also relevant to: Rest & Burnout, Neurodiversity
+
+### Mood mandala and habit trackers
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/emotional-awareness-tools/mood-mandala-and-habit-trackers.md` · 4 passages · pp. 20–63
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/emotional-awareness-tools.md`
+- How the toolkit uses a mood mandala (a circular monthly mood tracker colored with an emotion color key) to build emotional awareness and spot mood patterns, and how its habit trackers, including a weekly tracker for stress-cycle-completing activities, support routines, motivation and accountability.
+- Answers: What is a mood mandala and how do I fill it in? · Which emotions are in the toolkit's mood mandala color key? · Why track mood in a mandala rather than a list? · What is a habit tracker for, according to the toolkit? · How do I track activities that complete the stress cycle? · How much time a day should I spend on completing the stress cycle? · How is the weekly habit tracker laid out?
+- Frameworks: Mood mandala (monthly mood tracker with emotion color key) · Stress-cycle completion habit tracker (weekly) · Habit tracker templates
+- Concepts: `self-tracking`, `habit-formation`, `emotional-intelligence`, `stress-cycle-completion`, `emotional-regulation` · also relevant to: Behaviour Change, Coaching
 
 ## Also relevant — topics filed under another area
 
@@ -792,4 +962,134 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - File: `sources/books/nd-friendly-dbt-workbook/topics/nd-sensory-needs/sensory-toolkit-and-safe-space.md` · channel skill: `sources/books/nd-friendly-dbt-workbook/agent-kb/SKILL.md`
 - How to set up a sensory safe space to escape to (finding a space, choosing lighting, choosing seating by the input you need, and eight items to fill it with) and how to build a sensory toolkit for distress or sensory overload — four tips, the book's full lists of visual, sound, touch and smell items, and a build-your-own worksheet with a prompt per sense.
 - Concepts: `sensory-processing`, `self-care`, `distress-tolerance`
+
+### Direct biological action of visible light: photosensitization, red vs blue and muscle tonus  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Science & Research
+- File: `sources/books/color-psychology-and-color-therapy/topics/biological-effects-of-light/visible-light-biological-action-red-blue.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- Faber Birren's case that visible light and color act on the body apart from vision — dye photosensitization (Raab), food- and contact-induced light sensitivity, urticaria solare, Japanese red/blue studies on growth, milk, blood pressure and wounds, the separate effects of red and blue light, Feré's tonus units and the Metzger/Ehrenwald arm-deviation tests, and Robert Gerard's controlled red-vs-blue arousal experiments with their proposed clinical uses (blue for anxiety, hypertension, insomnia; red for depression and hypotension).
+- Concepts: `color-therapy`, `phototherapy`, `psychosomatic-medicine`, `color-psychology`, `stress-and-anxiety`
+
+### Color prescriptions: the meaning of each hue, excitation and sedation sequences, and specs for hospitals, schools and homes  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Environment & Design
+- File: `sources/books/color-psychology-and-color-therapy/topics/functional-color-and-lighting/color-prescriptions-hospitals-schools-homes.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- Birren's practical "prescription of color": the conditions a color scheme must meet (aesthetic and methodical), the effects of red, orange, yellow, green, blue, purple and the neutrals, why variety and sequence beat monotony, his two hypothetical excitation and sedation sequences, room-by-room specifications for hospitals, schools, airplanes and ships, and homes, and his final conclusions on centrifugal versus centripetal color and light.
+- Concepts: `healing-environments`, `color-therapy`, `color-psychology`, `introversion-extraversion`, `lighting-ergonomics`
+
+### Warrior and hero archetypes as a teaching vehicle (berserker vs healer warrior)  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Neurodiversity
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/warrior-hero-archetypes.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- How Ron Rubio uses the warrior and hero archetypes, which his mostly male AS mentees already know from fantasy games, to build courage, discipline and integrity. Covers the berserker-to-healer warrior scale and the need to switch berserker energy on and off, the hero energy, the opening "pep talk" that sets up a trusting mentor relationship, and a case where interview clothes were reframed as a warrior's costume.
+- Concepts: `mentoring`, `martial-arts`, `motivation`, `emotional-regulation`, `self-esteem`
+
+### 'Eye of the hurricane': the mentor staying calm through meltdowns and strategic retreat  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Neurodiversity
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/eye-of-the-hurricane-calm-mentor.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- How Ron Rubio's Pathfinder mentor models calm under fire for students with Asperger's Syndrome (AS): honest self-disclosure through teaching stories, knowing when to push and when to show compassion, "strategic retreat" to defuse a brewing meltdown, the "Eye of the hurricane" image and affirmation drawn from aikido, and three focused (misogi) breaths to center before class or a crisis.
+- Concepts: `meltdowns-shutdowns`, `emotional-regulation`, `mentoring`, `somatic-regulation`, `martial-arts`
+
+### Grounded listening for parents, teachers and mentors  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Neurodiversity
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/grounded-listening-for-mentors.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's training note for adults: before an adult can listen to, validate and win the trust of an Asperger's (AS) teen, they have to be grounded in their own body and emotions. It covers the chain from grounding to listening, validation, trust and finally mentoring; being the "witness" instead of rushing to fix; speaking with breath, space and timing; and "sit on your throne or stand your ground". The note comes right after the end of a palm-pressing exercise and a grounding cue for the "Standing your ground" exercise, which are recorded here too.
+- Concepts: `emotional-validation`, `mentoring`, `embodiment`, `somatic-regulation`, `emotional-regulation`
+
+### 'Standing your ground' and 'Making gold coins': grounding stance exercises  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/standing-your-ground-gold-coins.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Two scripted exercises from Ron Rubio for grounding and posture. 'Standing your ground' is a warrior stance with a visualization, a review of the points of alignment and misogi breathing. 'Making gold coins' is an isometric palm-press that teaches the principle of "honoring gravity" (push down to lengthen up). The file also gives the common errors, how instructors use the stance to focus a class or calm an anxious client, and a short note on connection in relationships.
+- Concepts: `embodiment`, `somatic-regulation`, `stress-and-anxiety`, `martial-arts`
+
+### Presence and extension: character mimic and the unbreakable arm  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/presence-and-extension.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- What Ron Rubio means by presence and extension, why he considers them essential for empowering withdrawn people with Asperger's syndrome (AS) / autism spectrum disorder (ASD), how he builds presence by affirming inner strengths alongside body awareness, and the complete scripts for two group exercises he reads aloud — the theater "character mimic" exercise and the aikido "unbreakable arm" exercise. It also covers the closing instructor's note on the "throne" sitting posture and the opening of his section on balancing.
+- Concepts: `embodiment`, `self-esteem`, `martial-arts`, `guided-visualization`
+
+### The art of balancing: basic balancing exercise and learning new skills kindly  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/art-of-balancing.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's teaching on balance as centering and being "one". It covers his pirouette lesson from dance training, the full scripted one-leg Basic balancing exercise done with a chair and breath, the five-point Checklist for balancing, his dance teacher's four notes, the reminders for learning new things kindly, and his summary of posture, presence and extension.
+- Concepts: `strength-and-balance-training`, `embodiment`, `self-compassion`, `dyspraxia`
+
+### Aikido's irimi, tenkan and kaiten: getting off the line of fire in daily conflicts  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/power-of-movement/aikido-line-of-fire-conflict.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- How Ron Rubio uses the three basic aikido movements — irimi (enter), tenkan (turn) and kaiten (pivot) — and the sword-based idea of the "line of fire" to teach mentees with Asperger's syndrome to step out of, blend with and harmoniously resolve daily conflicts, with the full instructor's script for each movement and the closing role-play discussion.
+- Concepts: `martial-arts`, `interpersonal-conflict`, `embodiment`, `emotional-regulation`
+
+### Dating, attraction, flirting and coping with rejection ('freeze framing')  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/discovering-relationships/dating-attraction-and-rejection.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's guidance for autistic (ASD) readers on first dates, handling desperation by delaying gratification, understanding attraction and the panic it can cause (explained through monotropism and literal thinking), checking whether attraction is mutual and asking someone out, reading smiles and flirting, choosing where to meet people (pubs and clubs vs personal columns), going "steady as she goes", disclosing a diagnosis, and recovering from rejection, including letting go of being "frozen" in anger or fear ("freeze framing").
+- Concepts: `dating-and-courtship`, `romantic-love`, `rejection-sensitivity`, `emotional-regulation`, `diagnosis-disclosure`, `monotropism`
+
+### Building a safe place: self-worth, autonomy, accepting company and staying sane  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/making-it-work-and-safe-place/building-a-safe-place.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's teaching on making relationships a "safe place": valuing yourself so you refuse abuse and give your partner room, checking gossip directly with the partner, keeping a separate "you", "me" and "us", tolerating the discomfort of disagreement, getting outdoors, choosing true friends over people-pleasing, keeping your own identity and community (including far-away friends and online groups), and balancing relationships, work, leisure, rest and study.
+- Concepts: `self-esteem`, `boundaries`, `self-identity`, `community-belonging`, `domestic-abuse`, `work-life-balance`
+
+### Letting go of the past: bad memories, the burning ritual and rebuilding  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/making-it-work-and-safe-place/letting-go-of-the-past.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's approach to letting go of hurtful past events and rebuilding afterwards. It covers clearing emotional "clutter" one corner at a time, starving bad memories, redirecting or reframing thoughts, writing down and burning a record of past injustices, choosing scars over festering sores, turning a loss into a gain (the parrot-and-earring story), and why getting out of chronic depression takes other people.
+- Concepts: `rumination`, `rituals`, `journaling`, `post-traumatic-growth`, `depression`, `emotional-regulation`
+
+### Accepting your AS, self-knowledge and building self-esteem  — *also relevant* · The Asperger Love Guide (`the-asperger-love-guide`) · primary area: Neurodiversity
+- File: `sources/books/the-asperger-love-guide/topics/you-first-readiness/accepting-as-and-self-esteem.md` · channel skill: `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+- Why and how an adult with Asperger's syndrome (AS) should get secure in themselves before dating, according to Edmonds and Worton. Covers accepting the diagnosis as a grieving process, getting to know yourself without over-analysing, the causes and signs of low self-esteem, Aspie strengths and self-esteem strategies, positive thinking, change with support, individuality and interest groups, authenticity, and taking responsibility, including for safety.
+- Concepts: `self-esteem`, `neurodiversity`, `psychiatric-diagnosis`, `grief-and-loss`, `stigma-and-acceptance`, `community-belonging`
+
+### Art as self-therapy: the hidden self, protective layers and being 'in the zone'  — *also relevant* · An Exact Mind: An Artist with Asperger Syndrome (`an-exact-mind`) · primary area: Neurodiversity
+- File: `sources/books/an-exact-mind/topics/art-of-an-exact-mind/art-as-self-therapy-and-inner-self.md` · channel skill: `sources/books/an-exact-mind/agent-kb/SKILL.md`
+- Peter Myers' own captions on what drawing means to him — a self-initiated therapy that helped him through clinical depression, a "self with self" connection that brings wholeness and peace, a way of being "in the zone" through dots and lines — and the recurring visual vocabulary he uses for a hidden core self (central core, multi-layered walls, portal, dormant tree, maze with a steel sentinel façade, protective "Waall").
+- Concepts: `art-therapy`, `self-identity`, `masking-camouflaging`, `depression`, `special-interests-hyperfocus`
+
+### Relationships, friendship and volunteering as health factors  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Relationships & Family
+- File: `sources/books/kachestvo-zhizni/topics/social-ties/relationships-friendship-volunteering.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- The book's "Social ties" chapter: a six-question self-assessment of one's social life, the Harvard happiness study's conclusion that strong relationships are the dominant factor in longevity, how the number of friends changes with age and why loneliness is as harmful as heavy obesity or 15 cigarettes a day, why helping others makes people happier, and how to start talking with a partner about sex.
+- Concepts: `relationships-family`, `community-belonging`, `happiness-wellbeing`, `altruism-volunteering`, `longevity`
+
+### Rituals: managing emotions, productivity and social bonds  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Balance & Life Philosophy
+- File: `sources/books/kachestvo-zhizni/topics/spirituality-meaning-rituals/rituals-emotions-bonds.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- How the book defines a ritual (a repeated action that has meaning only for the people who do it, religious or secular), the three useful functions research gives rituals (managing emotions, productivity and social bonds), and its advice to notice your rituals and add pleasant repeated actions when life is uncertain.
+- Concepts: `rituals`, `uncertainty-resilience`, `stress-and-anxiety`, `motivation`, `community-belonging`
+
+### Feelings in Colour chart: naming emotions with colours and numbers  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/as-nt-communication/feelings-in-colour-chart.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why the AS partner often cannot put feelings into words (alexithymia, underdeveloped theory of mind) and how Maxine Aston's Feelings in Colour chart replaces emotion words with agreed colours plus a 1–10 intensity number — a "cognitive shortcut" — including a colour for needing space, a colour for love, combining colours, the example chart, the 8-step instructions and the blank worksheet.
+- Concepts: `alexithymia`, `emotional-intelligence`, `neurodivergent-communication`, `neurodiverse-relationships`
+
+### Good arguing: three rules, anger thermometer, whole sentences and the unresolved-issues bucket  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/as-nt-communication/good-arguing-and-unresolved-issues.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Maxine Aston's method for arguing well in an Asperger (AS) / neurotypical (NT) couple. It covers the three rules for good arguing, the 'pebbles in the bucket' image for stored grievances, the 1–10 frustration or anger thermometer with calming strategies, the whole sentence strategy with four worked examples, and the bucket-and-notes method with the Unresolved Issues sheets for dealing with old issues one at a time.
+- Concepts: `couple-conflict-resolution`, `emotional-regulation`, `nonviolent-communication`, `domestic-abuse`, `neurodiverse-relationships`
+
+### After the diagnosis: acceptance, loss, anger and hope for the couple  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Neurodiversity
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/diagnosis-and-help/after-asperger-diagnosis.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- What Maxine Aston says happens emotionally after a partner is diagnosed with Asperger syndrome: taking time to accept it, explaining it to others with the dyslexia comparison, the non-AS partner's relief, exhaustion, loss and anger, why big decisions should wait until the anger has passed, and how the diagnosis lets past hurts be read differently, with realistic hope.
+- Concepts: `neurodiverse-relationships`, `grief-and-loss`, `diagnosis-disclosure`, `stigma-and-acceptance`, `emotional-intelligence`
+
+### Complete messages, 'I' statements and respond-don't-react  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-couple-communication/complete-messages-i-statements.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Maxine Aston's communication strategies for the non-Asperger partner — choosing the right time and place, giving "complete messages" (facts, thoughts, feelings, needs), replacing accusatory "you" statements with "I" statements, responding rather than reacting, and never assuming the other knows what you think or feel — with her worked couple examples.
+- Concepts: `nonviolent-communication`, `neurodivergent-communication`, `neurodiverse-relationships`, `emotional-regulation`
+
+### Anger in Asperger relationships: fear of confrontation, the colour system and fight/flight responses  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/anger-abuse-boundaries/anger-colour-system-fight-flight.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- How anger plays out when one partner has Asperger syndrome, as Maxine Aston describes it. The AS partner's outsized fear of confrontation and habit of reading anger where there is none; stopping rows early with agreed rules and a green/amber/red colour system; the harm of the non-Asperger partner's suppressed anger and positive outlets for it; respect and abuse in both directions; sudden "fight response" outbursts and "automatic pilot" triggers; and the more common "flight" shutdown.
+- Concepts: `emotional-regulation`, `meltdowns-shutdowns`, `neurodiverse-relationships`, `emotional-avoidance`, `depression`
+
+### Asperger syndrome cannot be blamed for everything: abuse, displaced anger and clear rules  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/anger-abuse-boundaries/asperger-no-excuse-abuse-boundaries.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Maxine Aston argues that Asperger syndrome (AS) never excuses violence, verbal abuse, control, gambling or infidelity. She describes the typical sudden, short-lived AS outburst and what it leaves behind, shows how anger can be displaced from somewhere else (the newspaper case), and gives practical ways to handle verbal abuse objectively and to set tight, explicit boundaries early.
+- Concepts: `domestic-abuse`, `boundaries`, `neurodiverse-relationships`, `emotional-regulation`, `meltdowns-shutdowns`
+
+### Relaxation techniques: deep breathing, PMR, visualization and guided meditation  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/relaxation-breathing-pmr-visualization.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Four calming practices the toolkit offers for autistic burnout. They are 4-count-in / 6-count-out diaphragmatic breathing, progressive muscle relaxation from the feet up, a five-senses visualization of a calm place that ends with grounding, and guided meditations against rumination. The file gives what each one does, the full steps, and the meditations and sources the book names.
+- Concepts: `somatic-regulation`, `meditation-mindfulness`, `rumination`, `stress-and-anxiety`, `autistic-burnout`
+
+### Completing the stress cycle and nervous system resets  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/completing-the-stress-cycle.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's four-phase stress cycle model (stress activation, mobilization for action, removal of the stressor, body recovery that relies on safety signals), the eight ways it lists to complete the cycle, a daily 20-minute habit with a weekly habit tracker, and a 13-item menu of quick nervous-system reset ideas credited to Dr. Neff.
+- Concepts: `stress-cycle-completion`, `somatic-regulation`, `emotional-regulation`, `stress-and-anxiety`, `sensory-processing`, `habit-formation`
+
+### Sensory comfort tools: self-soothing kit, safe foods and comfort playlists  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/sensory-kit-safe-foods-playlists.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- How to assemble a portable five-senses sensory self-soothing kit in three steps (with the book's full list of kit item ideas), how to build a safe-food list sorted into comfort foods, sensory foods and routine stabilizers to cut decision load during burnout, and how to prepare visual and audio playlists that act as "comfort blankets" during sensory overload.
+- Concepts: `sensory-processing`, `executive-function`, `insistence-on-sameness`, `self-care`, `autistic-burnout`
+
+### Thought dump technique  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/thought-dump-technique.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's "thought dump" (сброс мыслей) technique — writing or drawing everything in your head without filtering, to clear mental clutter, catch ideas from the burnout workbook, notice recurring stress and burnout patterns, and then sort the dump into "ideas to consider" and a "list to explore" on the accompanying worksheets.
+- Concepts: `journaling`, `rumination`, `stress-and-anxiety`, `self-reflection-tools`, `autistic-burnout`
 

@@ -1,0 +1,613 @@
+{
+ "domains": [
+  {
+   "domain": "Pathfinder mentoring: holism, warriorship and the mentor's stance",
+   "slug": "pathfinder-mentoring",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "The Pathfinder holistic mind/body model for Asperger's and autism",
+     "slug": "pathfinder-holistic-model",
+     "scope": "Why autistic/AS clients need a holistic, direct, nonverbal and relationship-based approach: the Pathfinder model, the 'point of contact' and trust, the mentor as path of service, holistic intake beyond the diagnosis, and asking what is sacred to the client.",
+     "themes": [
+      "holism",
+      "mentoring"
+     ],
+     "also_areas": [
+      "Movement & Body",
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "neurodiversity",
+      "mentoring",
+      "embodiment",
+      "neurodivergent-communication",
+      "self-esteem",
+      "martial-arts"
+     ],
+     "ids": [
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ],
+     "count": 14
+    },
+    {
+     "title": "Warrior and hero archetypes as a teaching vehicle (berserker vs healer warrior)",
+     "slug": "warrior-hero-archetypes",
+     "scope": "Using the warrior/hero archetype to give AS young people courage, discipline and integrity: berserker vs healer warrior energies and control, the teacher's opening 'pep talk', and a case of reframing job-interview clothes as a warrior's costume.",
+     "themes": [
+      "warriorship"
+     ],
+     "also_areas": [
+      "Behaviour Change, Coaching",
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "mentoring",
+      "martial-arts",
+      "motivation",
+      "emotional-regulation",
+      "self-esteem"
+     ],
+     "ids": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35
+     ],
+     "count": 8
+    },
+    {
+     "title": "'Eye of the hurricane': the mentor staying calm through meltdowns and strategic retreat",
+     "slug": "eye-of-the-hurricane-calm-mentor",
+     "scope": "How the mentor models calm under fire: self-disclosure, knowing when to push or show compassion, strategic retreat to defuse a brewing meltdown, the 'eye of the hurricane' affirmation and three misogi breaths to center before class.",
+     "themes": [
+      "mentor-self-regulation"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "meltdowns-shutdowns",
+      "emotional-regulation",
+      "mentoring",
+      "somatic-regulation",
+      "martial-arts"
+     ],
+     "ids": [
+      33,
+      35,
+      36,
+      37,
+      38
+     ],
+     "count": 5
+    },
+    {
+     "title": "Sempai–kohai: peer mentoring and leadership by age in groups",
+     "slug": "sempai-kohai-peer-mentoring",
+     "scope": "The martial-arts senior/junior model applied to AS classes: older students given responsibility and leadership, younger ones learning by watching, virtues modeled by the mentor, and the cycle of kohai becoming sempai.",
+     "themes": [
+      "group-structure"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "mentoring",
+      "martial-arts",
+      "community-belonging",
+      "emotional-regulation"
+     ],
+     "ids": [
+      38,
+      39,
+      40
+     ],
+     "count": 3
+    },
+    {
+     "title": "Grounded listening for parents, teachers and mentors",
+     "slug": "grounded-listening-for-mentors",
+     "scope": "Why adults must stay physically grounded themselves to listen, validate and build trust before mentoring; speaking with breath, space and timing while sitting on the throne or standing your ground.",
+     "themes": [
+      "mentor-self-regulation"
+     ],
+     "also_areas": [
+      "Relationships & Family",
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "emotional-validation",
+      "mentoring",
+      "embodiment",
+      "somatic-regulation",
+      "emotional-regulation"
+     ],
+     "ids": [
+      86,
+      87,
+      88
+     ],
+     "count": 3
+    }
+   ]
+  },
+  {
+   "domain": "Breath and mind foundation",
+   "slug": "breath-and-mind-foundation",
+   "area": "Mind & Emotions",
+   "topics": [
+    {
+     "title": "The Breath Foundation: fundamental and belly breathing scripts",
+     "slug": "fundamental-and-belly-breathing",
+     "scope": "Starting every session with breath awareness and small steps, anchoring goals in the breath, the breath cycle and classroom breathing breaks, and step-by-step fundamental (nose in, mouth out) and belly breathing exercises with common errors.",
+     "themes": [
+      "breathing"
+     ],
+     "also_areas": [
+      "Movement & Body",
+      "Rest & Burnout",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "somatic-regulation",
+      "emotional-regulation",
+      "stress-and-anxiety",
+      "goal-setting"
+     ],
+     "ids": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+     ],
+     "count": 8
+    },
+    {
+     "title": "Misogi breathing: clearing the slate for transitions and after meltdowns",
+     "slug": "misogi-clearing-breath",
+     "scope": "Misogi (purification) breathing as 'emptying the cup': pausing before transitions, recovering from meltdowns, undoing failure-driven negative anchors, white-light visualization, kinesthetic adaptation for clients who can't visualize, and the misogi-with-movement script.",
+     "themes": [
+      "breathing"
+     ],
+     "also_areas": [
+      "Meditation & Contemplation",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "somatic-regulation",
+      "meltdowns-shutdowns",
+      "guided-visualization",
+      "insistence-on-sameness",
+      "aphantasia"
+     ],
+     "ids": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ],
+     "count": 8
+    },
+    {
+     "title": "Taming the 'chattering mind': mindfulness and clearing the mind space",
+     "slug": "chattering-mind-mindfulness",
+     "scope": "The chattering mind as unchecked inner dialogue and AS fixation on past failures; observing chatter instead of engaging, and the 'Clearing the mind space' white-light visualization with the mantra 'You control your mind'.",
+     "themes": [
+      "mindfulness"
+     ],
+     "also_areas": [
+      "Meditation & Contemplation",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "meditation-mindfulness",
+      "rumination",
+      "guided-visualization",
+      "neurodiversity"
+     ],
+     "ids": [
+      57,
+      58,
+      59,
+      60,
+      61
+     ],
+     "count": 5
+    },
+    {
+     "title": "'Clear vase' visualization for a fragmented self-image and trauma",
+     "slug": "clear-vase-visualization",
+     "scope": "The foundation sequence (breath, clear mind, goal) and the 'Clear vase' body misogi: filling a transparent body-vase with healing color to counter fragmented self-image after injury, bullying-related trauma and ASD; full script with setup and closing.",
+     "themes": [
+      "visualization"
+     ],
+     "also_areas": [
+      "Psychotherapy & Inner Work",
+      "Meditation & Contemplation",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "guided-visualization",
+      "self-identity",
+      "trauma-and-nervous-system",
+      "embodiment",
+      "self-esteem"
+     ],
+     "ids": [
+      26,
+      62,
+      63,
+      64,
+      65
+     ],
+     "count": 5
+    }
+   ]
+  },
+  {
+   "domain": "Grounding, posture, presence and balance",
+   "slug": "grounding-posture-presence",
+   "area": "Movement & Body",
+   "topics": [
+    {
+     "title": "Standing on your own two feet: motor challenges in ASD and the basic points of alignment",
+     "slug": "points-of-alignment-standing",
+     "scope": "Clumsiness, apraxia, poor balance and proprioception in ASD and their social cost; backpack and screen posture; the Pathfinder points of alignment: tripod feet, live arches, soft knees, floating pelvis, belly breath, sunburst points and neutral head.",
+     "themes": [
+      "posture"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "dyspraxia",
+      "embodiment",
+      "sensory-processing",
+      "strength-and-balance-training"
+     ],
+     "ids": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+     ],
+     "count": 14
+    },
+    {
+     "title": "'Standing your ground' and 'Making gold coins': grounding stance exercises",
+     "slug": "standing-your-ground-gold-coins",
+     "scope": "The warrior-stance 'Standing your ground' exercise with alignment review and misogi, its use to focus a class or calm anxious clients, honoring gravity, and the 'Making gold coins' isometric palm-press with common errors.",
+     "themes": [
+      "grounding"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "embodiment",
+      "somatic-regulation",
+      "stress-and-anxiety",
+      "martial-arts"
+     ],
+     "ids": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+     ],
+     "count": 7
+    },
+    {
+     "title": "Posture and energy flow: floor exercise with a dowel and 'Sitting on your throne'",
+     "slug": "posture-floor-exercise-sitting-throne",
+     "scope": "Posture as non-verbal expression and energy flow (the kinked hose), how trauma, bullying and depression show in AS posture, the basic dowel floor exercise, posture self-check questions and the pro-active 'Sitting on your throne' sitting exercise for tests and computer work.",
+     "themes": [
+      "posture"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "embodiment",
+      "trauma-and-nervous-system",
+      "depression"
+     ],
+     "ids": [
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+     ],
+     "count": 12
+    },
+    {
+     "title": "Presence and extension: character mimic and the unbreakable arm",
+     "slug": "presence-and-extension",
+     "scope": "Building presence in withdrawn AS clients by affirming inner strengths and body awareness, the 'character mimic' theater exercise, extension as stepping out of the social comfort zone, and the aikido 'unbreakable arm' exercise.",
+     "themes": [
+      "presence"
+     ],
+     "also_areas": [
+      "Neurodiversity",
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "embodiment",
+      "self-esteem",
+      "martial-arts",
+      "guided-visualization"
+     ],
+     "ids": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+     ],
+     "count": 7
+    },
+    {
+     "title": "The art of balancing: basic balancing exercise and learning new skills kindly",
+     "slug": "art-of-balancing",
+     "scope": "Balance as centering and being 'one'; the pirouette lesson (reference point, don't try too hard); the step-by-step basic one-leg balancing exercise with breath, the balancing checklist and reminders to treat mistakes as practice; summary of posture, presence and extension.",
+     "themes": [
+      "balance"
+     ],
+     "also_areas": [
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "strength-and-balance-training",
+      "embodiment",
+      "self-compassion",
+      "dyspraxia"
+     ],
+     "ids": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+     ],
+     "count": 8
+    }
+   ]
+  },
+  {
+   "domain": "The power of movement: walking and aikido",
+   "slug": "power-of-movement",
+   "area": "Movement & Body",
+   "topics": [
+    {
+     "title": "Moving as one piece: vision–intention–planning strategy and the proper walking exercise",
+     "slug": "moving-as-one-piece-walking",
+     "scope": "The three-step mentoring strategy for movement (vision, intention, realistic planning for motor-planning weakness), 'Movement disrupts stagnation', observing walking types and social strutting, ASD gait patterns, and the full grounded heel-ball-toe walking exercise.",
+     "themes": [
+      "movement"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "dyspraxia",
+      "embodiment",
+      "physical-activity",
+      "executive-function",
+      "martial-arts"
+     ],
+     "ids": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+     ],
+     "count": 15
+    },
+    {
+     "title": "Aikido's irimi, tenkan and kaiten: getting off the line of fire in daily conflicts",
+     "slug": "aikido-line-of-fire-conflict",
+     "scope": "Martial attack as a metaphor for daily conflicts and transitions; blending instead of clashing; step-by-step irimi (enter), tenkan (turn) and kaiten (pivot) exercises; and role-play discussion teaching conflict resolution with students' own problems.",
+     "themes": [
+      "conflict"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "martial-arts",
+      "interpersonal-conflict",
+      "embodiment",
+      "emotional-regulation"
+     ],
+     "ids": [
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144
+     ],
+     "count": 17
+    }
+   ]
+  },
+  {
+   "domain": "Rites of passage for autistic adolescents",
+   "slug": "rites-of-passage-domain",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Rites of passage: initiation, responsibility and 'core awakening' for AS teens",
+     "slug": "rites-of-passage-initiation",
+     "scope": "How fast, screen-driven culture and generational disconnection affect ASD teens, traditional coming-of-age initiations, and using indigenous rites-of-passage stories and personal ceremonies to motivate responsible, age-appropriate behavior.",
+     "themes": [
+      "rites-of-passage"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "rites-of-passage",
+      "mentoring",
+      "digital-hygiene",
+      "rituals"
+     ],
+     "ids": [
+      145,
+      146,
+      147,
+      148
+     ],
+     "count": 4
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Front cover: title, subtitle 'The Way of the Pathfinder', Ron Rubio, forewords by Irene Brody and Anthony Castrogiovanni"
+  },
+  {
+   "id": 3,
+   "kind": "other",
+   "gist": "Front cover title only"
+  },
+  {
+   "id": 4,
+   "kind": "promo",
+   "gist": "'Of related interest' list of other Jessica Kingsley titles on Asperger's, yoga and creative activities"
+  },
+  {
+   "id": 5,
+   "kind": "other",
+   "gist": "Title page with publisher Jessica Kingsley Publishers"
+  },
+  {
+   "id": 6,
+   "kind": "other",
+   "gist": "Copyright and cataloguing page (2008, Jessica Kingsley Publishers)"
+  },
+  {
+   "id": 7,
+   "kind": "other",
+   "gist": "Dedication to the author's maternal grandfather, a Filipino Navy officer and Bataan Death March survivor"
+  },
+  {
+   "id": 9,
+   "kind": "other",
+   "gist": "Table of contents: preface, forewords, seven chapters from Core Concepts to Rites of Passage, bibliography, index"
+  },
+  {
+   "id": 14,
+   "kind": "other",
+   "gist": "Acknowledgments: thanks to dance teachers (Alvin Ailey, Zena Rommett) and aikido teachers"
+  },
+  {
+   "id": 15,
+   "kind": "other",
+   "gist": "Acknowledgments (cont.): martial arts teachers, editors and publisher"
+  },
+  {
+   "id": 149,
+   "kind": "other",
+   "gist": "Bibliography, first page"
+  },
+  {
+   "id": 150,
+   "kind": "other",
+   "gist": "Bibliography, continued"
+  },
+  {
+   "id": 151,
+   "kind": "other",
+   "gist": "Index, first page (A–D)"
+  },
+  {
+   "id": 152,
+   "kind": "other",
+   "gist": "Index, second page (D–P)"
+  },
+  {
+   "id": 153,
+   "kind": "other",
+   "gist": "Index, last page (P–W)"
+  }
+ ]
+}

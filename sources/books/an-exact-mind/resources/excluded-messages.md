@@ -1,0 +1,20 @@
+# Excluded passages (not knowledge)
+
+Front and back matter (title and copyright pages, contents, acknowledgements, divider and blank pages, indexes) and promotion are kept in `parsed/messages.jsonl` for fidelity but are not part of the knowledge files. Nothing is dropped silently — every excluded passage is listed here.
+
+- [#1] · p. Cover · **other** — Cover: title and authors · (card step)
+- [#3] · p. 1 · **other** — Half-title page · (card step)
+- [#4] · p. 2 · **promo** — List of related Jessica Kingsley titles on Asperger Syndrome and autism · (card step)
+- [#5] · p. 3 · **other** — Title page with publisher · (card step)
+- [#6] · p. 4 · **other** — Copyright and publication details · (card step)
+- [#7] · p. 5 · **other** — Table of contents · (card step)
+- [#8] · p. 6 · **other** — List of black-and-white and colour plate artworks with page numbers · (card step)
+- [#12] · p. 10 · **other** — Caption for artwork 3 'Untitled' (2002), dimensions and dates only · (card step)
+- [#13] · p. 11 · **other** — Acknowledgements of research funders · (card step)
+- [#16] · p. 14 · **other** — Caption for 'Peter's Hand – MK-VII', part of the Peter's Hand and One Line Maze series · (card step)
+- [#32] · p. 30 · **other** — Caption for 'Peter's Hand – MK-XI-C', organic fluid pattern with optical effect · (card step)
+- [#48] · p. 46 · **other** — Captions for 'Peter's Hand – MK-V' and 'Symbolic Impressions MK-79' (donated to NAS, auctioned at their London ball) · (card step)
+- [#52] · p. 50 · **other** — Caption for 'Spy-Key', similar to Zig-e-zag, a sharp-edged spinning-spark pattern · (card step)
+- [#77] · p. 75 · **other** — Caption-only page for untitled picture #28 with size, date and cross-reference · (card step)
+- [#80] · p. 78 · **other** — Artwork caption #29: Myers's self-made Christmas card design, a habit since 1998 · (card step)
+- [#81] · p. 79 · **other** — Further reading list: Baron-Cohen, Frith, Happé, Hermelin, Russell, Selfe, Wiltshire, Wing references on autism theories · (card step)

@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Why Self-Control Seems (but May Not Be) Limited — Knowledge Base — Interactive Library</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+:root {
+  --bg: #ffffff; --bg-alt: #f6f5f3; --fg: #1c1b19; --fg-muted: #6b6558;
+  --border: #e3ded4; --accent: #8a6d3b; --accent-fg: #ffffff;
+  --chip-bg: #f0e6d2; --chip-fg: #6b4f1d; --code-bg: #f0efec;
+  --link: #7a5a20; --shadow: rgba(0,0,0,.08);
+}
+:root[data-theme="dark"] {
+  --bg: #1b1a17; --bg-alt: #242320; --fg: #e9e5da; --fg-muted: #a89f8c;
+  --border: #3a372f; --accent: #d3ad6c; --accent-fg: #1b1a17;
+  --chip-bg: #3a2f1c; --chip-fg: #e3c383; --code-bg: #262420;
+  --link: #d3ad6c; --shadow: rgba(0,0,0,.4);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1b1a17; --bg-alt: #242320; --fg: #e9e5da; --fg-muted: #a89f8c;
+    --border: #3a372f; --accent: #d3ad6c; --accent-fg: #1b1a17;
+    --chip-bg: #3a2f1c; --chip-fg: #e3c383; --code-bg: #262420;
+    --link: #d3ad6c; --shadow: rgba(0,0,0,.4);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  background: var(--bg); color: var(--fg);
+}
+#app { display: flex; height: 100vh; overflow: hidden; }
+#sidebar {
+  width: 340px; min-width: 260px; max-width: 45vw; resize: horizontal; overflow: auto;
+  background: var(--bg-alt); border-right: 1px solid var(--border);
+  display: flex; flex-direction: column; padding: 12px;
+}
+#sidebar-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#sidebar-head h1 { font-size: 15px; line-height: 1.3; margin: 4px 0; flex: 1; }
+#theme-toggle {
+  background: var(--bg); border: 1px solid var(--border); color: var(--fg);
+  border-radius: 6px; width: 30px; height: 30px; cursor: pointer; font-size: 15px;
+}
+#search {
+  width: 100%; padding: 7px 10px; margin: 8px 0; border-radius: 6px;
+  border: 1px solid var(--border); background: var(--bg); color: var(--fg); font-size: 13px;
+}
+#search-results { font-size: 12.5px; margin-bottom: 8px; max-height: 240px; overflow: auto; }
+#search-results.hidden { display: none; }
+#search-results .sr-item { padding: 5px 6px; border-radius: 5px; cursor: pointer; }
+#search-results .sr-item:hover { background: var(--chip-bg); }
+#search-results .sr-meta { color: var(--fg-muted); font-size: 11px; }
+#page-nav { display: flex; flex-direction: column; gap: 2px; margin-bottom: 10px; }
+#page-nav a {
+  padding: 5px 8px; border-radius: 5px; color: var(--fg); text-decoration: none; font-size: 13px;
+}
+#page-nav a:hover, #page-nav a.active { background: var(--chip-bg); color: var(--link); }
+#tree { flex: 1; overflow: auto; font-size: 13px; }
+.domain-node { margin-bottom: 2px; }
+.domain-title {
+  cursor: pointer; font-weight: 600; padding: 6px 6px; border-radius: 5px;
+  display: flex; align-items: center; gap: 6px; user-select: none;
+}
+.domain-title:hover { background: var(--chip-bg); }
+.domain-title .caret { display: inline-block; transition: transform .15s; font-size: 10px; color: var(--fg-muted); }
+.domain-node.collapsed .caret { transform: rotate(-90deg); }
+.domain-node.collapsed .topic-list { display: none; }
+.topic-list { list-style: none; margin: 0 0 4px 0; padding-left: 14px; }
+.topic-item a {
+  display: block; padding: 4px 8px; border-radius: 5px; color: var(--fg);
+  text-decoration: none; font-size: 12.5px; line-height: 1.35;
+}
+.topic-item a:hover, .topic-item a.active { background: var(--chip-bg); color: var(--link); }
+.topic-item .count { color: var(--fg-muted); font-size: 11px; }
+.book-byline { font-size: 12px; color: var(--fg-muted); padding: 2px 8px 6px; }
+#book-file { padding: 0 8px 8px; font-size: 12.5px; }
+#book-file a, .book-open a, .book-files a { color: var(--accent); }
+.book-open { font-size: 12.5px; margin: 6px 0 2px; }
+.book-files { border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin: 0 0 18px; }
+.hidden-by-search { display: none !important; }
+
+#content { flex: 1; overflow: auto; padding: 28px 40px 80px; }
+.prose { max-width: 880px; margin: 0 auto; line-height: 1.65; }
+.prose h1 { font-size: 26px; margin-top: 0; }
+.prose h2 { font-size: 19px; margin-top: 32px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+.prose h3 { font-size: 15.5px; margin-top: 22px; }
+.prose p { margin: 12px 0; }
+.prose ul { padding-left: 22px; }
+.prose li { margin: 6px 0; }
+.prose blockquote {
+  margin: 14px 0; padding: 6px 16px; border-left: 3px solid var(--accent);
+  background: var(--bg-alt); color: var(--fg);
+}
+.prose code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+.prose a { color: var(--link); }
+.prose table.md-table { border-collapse: collapse; margin: 14px 0; font-size: 13.5px; }
+.prose table.md-table th, .prose table.md-table td {
+  border: 1px solid var(--border); padding: 6px 10px; text-align: left;
+}
+.topic-header {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; color: var(--fg-muted);
+  font-size: 13px; margin-bottom: 6px;
+}
+.topic-header .domain-tag {
+  background: var(--chip-bg); color: var(--chip-fg); padding: 2px 8px; border-radius: 999px; font-size: 11.5px;
+}
+
+.chip, .cite .chip {
+  display: inline-block; background: var(--chip-bg); color: var(--chip-fg);
+  border-radius: 4px; padding: 0 5px; font-size: 12px; cursor: pointer;
+  border: 1px solid transparent; font-variant-numeric: tabular-nums;
+}
+.chip:hover { border-color: var(--accent); }
+.cite { white-space: normal; }
+
+.msg-card {
+  border: 1px solid var(--border); border-radius: 8px; margin: 10px 0; overflow: hidden;
+  background: var(--bg-alt);
+}
+.msg-card-head {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px;
+  font-size: 12.5px; color: var(--fg-muted);
+}
+.msg-card-head strong { color: var(--fg); }
+.msg-card-body { padding: 0 14px 14px; display: none; }
+.msg-card.open .msg-card-body { display: block; }
+.msg-card-body .msg-text { white-space: pre-wrap; font-size: 14px; line-height: 1.55; }
+.msg-card-body .msg-meta-line { font-size: 12px; color: var(--fg-muted); margin: 6px 0; }
+.msg-card-body img { max-width: 320px; max-height: 320px; border-radius: 6px; display: block; margin: 8px 0; cursor: zoom-in; }
+.msg-card-body .media-link { display: inline-block; margin: 4px 8px 4px 0; font-size: 12.5px; }
+.msg-card-toggle { cursor: pointer; }
+.chip.on { border-color: var(--accent); background: var(--accent); color: var(--accent-fg); }
+.msg-card.inline { margin: 8px 0 12px; box-shadow: 0 1px 6px var(--shadow); }
+.msg-card.inline .msg-card-head { cursor: pointer; }
+.msg-close { margin-left: auto; font-size: 18px; line-height: 1; color: var(--fg-muted); padding: 0 2px; }
+.msg-card-head:hover .msg-close { color: var(--fg); }
+#content { padding-top: 58px !important; }
+#page-nav a.hub-link { color: var(--link); font-size: 12.5px; border-bottom: 1px solid var(--border); border-radius: 0; margin-bottom: 4px; }
+:root { --tgx-bg: var(--bg); --tgx-fg: var(--fg); --tgx-line: var(--border); --tgx-acc: var(--accent); --tgx-accfg: var(--accent-fg); }
+.media-text { border-left: 3px solid var(--border); padding-left: 10px; color: var(--fg-muted); font-size: 13px !important; }
+.topic-card { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 8px; padding: 10px 16px; margin: 10px 0 4px; font-size: 14px; }
+.topic-card ul { margin: 2px 0 8px; } .topic-card li { margin: 2px 0; }
+.tc-concepts { margin: 4px 0 6px; } .tc-concept { display: inline-block; font-size: 12.5px; border: 1px solid var(--border); border-radius: 999px; padding: 0 9px; margin: 0 4px 4px 0; text-decoration: none; }
+.tc-also { font-size: 12.5px; color: var(--fg-muted); }
+.tc-label { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--fg-muted); margin-top: 6px; }
+.prose h4 { font-size: 14.5px; margin-top: 18px; }
+.prose ol { padding-left: 24px; } .prose ol li { margin: 6px 0; }
+.msg-not-found { color: var(--fg-muted); font-style: italic; font-size: 12.5px; }
+
+#toggle-all-sources {
+  margin: 18px 0 8px; padding: 7px 14px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--bg-alt); color: var(--fg); cursor: pointer; font-size: 13px;
+}
+#toggle-all-sources:hover { border-color: var(--accent); }
+#all-sources { margin-top: 10px; }
+
+.lightbox {
+  position: fixed; inset: 0; background: rgba(0,0,0,.85); display: none;
+  align-items: center; justify-content: center; z-index: 999; cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 92vw; max-height: 92vh; border-radius: 6px; }
+
+@media (max-width: 760px) {
+  #app { flex-direction: column; }
+  #sidebar { width: 100%; max-width: 100%; max-height: 42vh; resize: vertical; }
+  #content { padding: 18px; }
+}
+
+
+.tgx-bar{position:fixed;top:10px;right:12px;z-index:900;display:flex;gap:6px;align-items:center}
+.tgx-btn{font:13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;padding:8px 11px;border-radius:8px;
+  border:1px solid var(--tgx-line,#d9d3c7);background:var(--tgx-bg,#fff);color:var(--tgx-fg,#1d1c1a);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tgx-btn:hover{border-color:var(--tgx-acc,#7a5a20)}
+.tgx-btn.tgx-primary{background:var(--tgx-acc,#7a5a20);border-color:var(--tgx-acc,#7a5a20);color:var(--tgx-accfg,#fff)}
+.tgx-btn.tgx-q{width:32px;padding:8px 0;text-align:center;font-weight:700;border-radius:50%;border-color:var(--tgx-acc,#7a5a20);color:var(--tgx-acc,#7a5a20)}
+.tgx-btn[aria-pressed=true]{border-color:var(--tgx-acc,#7a5a20);color:var(--tgx-acc,#7a5a20)}
+.tgx-help{display:none;position:fixed;top:52px;right:12px;z-index:899;width:min(460px,calc(100vw - 24px));max-height:calc(100vh - 70px);overflow:auto;
+  background:var(--tgx-bg,#fff);color:var(--tgx-fg,#1d1c1a);border:1px solid var(--tgx-line,#d9d3c7);border-radius:12px;padding:14px 18px;
+  font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.tgx-help.open{display:block}
+.tgx-help h4{margin:0 0 6px;font-size:15px}.tgx-help ol,.tgx-help ul{margin:6px 0 8px 20px;padding:0}.tgx-help li{margin:4px 0}
+.tgx-help p{margin:6px 0}.tgx-help code{font-size:12.5px;background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.tgx-help a{color:var(--tgx-acc,#7a5a20)}
+.tgx-modal{display:none;position:fixed;inset:0;z-index:950;background:rgba(0,0,0,.5);align-items:center;justify-content:center;padding:16px}
+.tgx-modal.open{display:flex}
+.tgx-modal>div{background:var(--tgx-bg,#fff);color:var(--tgx-fg,#1d1c1a);border-radius:12px;padding:20px 22px;max-width:520px;
+  font:14.5px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.tgx-modal h4{margin:0 0 8px;font-size:16px}.tgx-modal code{font-size:12.5px;background:rgba(127,127,127,.15);padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}
+.tgx-modal p{margin:8px 0}.tgx-modal .tgx-row{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+@media (max-width:640px){.tgx-btn .tgx-l{display:none}.tgx-bar{top:8px;right:8px}}
+
+
+.tgx-nlm-btn{font:12px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;padding:4px 9px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--tgx-acc,#7a5a20);background:transparent;color:var(--tgx-acc,#7a5a20);white-space:nowrap;vertical-align:middle}
+.tgx-nlm-btn:hover{background:var(--tgx-acc,#7a5a20);color:var(--tgx-accfg,#fff)}
+.tgx-modal.tgx-nlm>div{max-width:680px;width:100%;max-height:calc(100vh - 40px);overflow:auto}
+.tgx-nlm h5{margin:14px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;opacity:.75}
+.tgx-nlm ul{margin:4px 0 6px 18px;padding:0}.tgx-nlm li{margin:4px 0;font-size:13.5px}
+.tgx-nlm li small{opacity:.7}.tgx-nlm a{color:var(--tgx-acc,#7a5a20)}.tgx-nlm .here{font-weight:700}
+.tgx-nlm .tgx-row{flex-wrap:wrap;justify-content:flex-start}.tgx-nlm p{margin:6px 0;font-size:13.5px}
+
+</style>
+</head>
+<body>
+<script src="../../../tg-archivist/app/local.js"></script><div class="tgx-bar"><button class="tgx-btn" id="tgx-toggle" aria-pressed="false" title="Show or hide instructions for this page"><span aria-hidden="true">ⓘ</span> <span class="tgx-l">How to use this page</span></button><a class="tgx-btn tgx-primary" id="tgx-add" href="http://127.0.0.1:8765/#add" title="Add a new Telegram export or append a newer export to an existing channel">＋ <span class="tgx-l">Add / append knowledge base</span></a><a class="tgx-btn tgx-q" href="../../../guide.html" title="Guide: how the whole setup works and how to use it" aria-label="Open the guide">?</a></div><div class="tgx-help" id="tgx-help" role="region" aria-label="How to use this page"><h4>How to use this library</h4>
+<p>Everything one channel (or one book) taught, organised by topic, with the original messages — or the book's passages — one click away.</p>
+<ol>
+<li><b>Topic tree</b> (left) — domains open into topics. A topic page is the full extracted knowledge: core ideas, frameworks and step-by-step methods, detailed insights, tools, quotes, caveats.</li>
+<li><b>Citations</b> — every <code>#123</code> chip is a source message. Click it to unfold the original text, images and the text transcribed from image cards or PDFs, right where you are reading.</li>
+<li>Click the same <code>#123</code> chip again (or the × on the message) to fold it away — the page returns to where you were.</li>
+<li><b>Show all source messages</b> at the bottom of a topic lists every message behind it, in order.</li>
+<li><b>Concepts</b> (in a topic's summary card) are cross-channel tags such as <code>emotional-regulation</code> or <code>burnout</code>. Click one to open the Knowledge Hub filtered to that concept: every topic of <i>every</i> channel that teaches it, whatever area it is filed under. <i>Also relevant to</i> names other areas the topic substantially covers.</li>
+<li><b>NotebookLM</b> (in a topic's header) lists the NotebookLM study file that holds this topic and the files of <i>every</i> channel on the same area, with a ready-made folder to upload them together.</li>
+<li><b>Books</b> — a book's library works the same way, with <i>passages</i> instead of messages: for a PDF each <code>#40</code> chip is page 40 of the file, and citations add the printed page (<code>[#40, p. 37]</code>). An unfolded passage shows its printed page and the book section it belongs to. Topics follow what the book teaches, so one topic may gather pages from several chapters. The book's file itself stays local: <b>Open the book</b> under the title in the sidebar, the <i>Files &amp; Media</i> page and an <i>Open page N in the book</i> link in every unfolded passage open it from the book's <code>raw-exports/</code> folder. Published copies leave the file out; there those places read <b>Request the book / source</b> and lead to a short request form.</li>
+<li><b>Search</b> (top left) filters topics and searches the original messages too (when they are present — published copies of the library leave the original posts out); click a result to jump to the message inside its topic.</li>
+<li><b>Resources</b> lists everything the posts shared that you can use directly — attached files (PDF guides, checklists, audio), articles and studies, free tools, project websites, free videos and podcasts — each with what it is, why it was shared and its source message; ★ marks what the author recommends. <b>External Links</b> lists products, book store pages, courses, services and personal pages the same way. Each topic page also ends with its own <i>Resources and links</i> section.</li>
+<li><b>Home, People, Glossary, Files &amp; Media, Excluded messages</b> are reference pages for this channel. Photos and attached files open from the channel's <code>raw-exports/</code> folder, where the original Telegram exports are kept; the original posts themselves sit in <code>library-messages.js</code> next to this page. Published copies of the library leave both out, so there a citation only names the post. <i>Excluded</i> lists announcements and logistics that were deliberately left out.</li>
+<li><b>&larr; Knowledge Hub</b> goes to the cross-channel hub, where the same subject can be read across all your channels.</li>
+<li><b>＋ Add / append knowledge base</b> opens the Archivist, for example to append a newer export of this channel (if it is not running, the button starts it; in a published copy of the library without the toolkit it reads <b>＋ Request a channel</b> and opens a form to suggest a new source). <b>?</b> opens the full guide.</li>
+</ol>
+<p>The sun button switches light and dark. This page is rebuilt automatically whenever the knowledge base changes.</p></div><div class="tgx-modal" id="tgx-modal"><div><div id="tgx-wait"><h4>Starting the Archivist…</h4><p>If the browser asks whether to open <b>TG Archivist</b>, allow it (tick “always allow” to skip the question next time). The panel opens in a new tab in a few seconds.</p></div><div id="tgx-how" style="display:none"><h4>Start the Archivist</h4><p>Adding or appending a knowledge base is done by the Archivist, a small local app that did not start from this page.</p><p><b>Start it once by hand:</b> double-click <code>Start Archivist.command</code> in the library folder (the one holding <code>hub.html</code>),<br>or run <code>python3 tg-archivist/app/server.py</code> in a terminal opened there. It opens at <code>http://127.0.0.1:8765</code>.</p><p>On a Mac, that first start also installs the small launcher <code>~/Applications/TG Archivist.app</code>, and from then on this button starts the Archivist by itself.</p></div><div class="tgx-row"><button class="tgx-btn" id="tgx-close">Close</button><button class="tgx-btn tgx-primary" id="tgx-retry">Try again</button></div></div></div><div class="tgx-modal" id="tgx-req" role="dialog" aria-modal="true" aria-labelledby="tgx-req-h"><div><h4 id="tgx-req-h">Request a channel knowledge base</h4><p>This library turns Telegram channels into knowledge bases you can search and study: every insight, framework and method the authors taught, organised by topic, linked across channels by subject, with study packs for NotebookLM and AI agents.</p><p><b>Is there a channel whose knowledge belongs here?</b> A Telegram channel, or another source — a blog, a podcast, a book. Suggest it with the short form: what it is, where to find it and why it is worth adding.</p><div class="tgx-row"><button class="tgx-btn" id="tgx-req-close">Close</button><a class="tgx-btn tgx-primary" href="https://coreference.notion.site/41d05961cce680c9a13dff2c1faba52a?pvs=105" target="_blank" rel="noopener">Open the request form ↗</a></div></div></div>
+<div id="app">
+  <aside id="sidebar">
+    <div id="sidebar-head">
+      <h1>Why Self-Control Seems (but May Not Be) Limited — Knowledge Base</h1>
+      <button id="theme-toggle" title="Toggle dark/light">&#9788;</button>
+    </div>
+    <input id="search" type="search" placeholder="Search topics and passages...">
+    <div id="search-results" class="hidden"></div>
+    <nav id="page-nav">
+      <div class="book-byline">Book · “Why Self-Control Seems (but May Not Be) Limited” by Michael Inzlicht, Brandon J. Schmeichel and C. Neil Macrae (2014)</div><div id="book-file"></div><a href="../../../hub.html" class="hub-link">&larr; Knowledge Hub (all sources)</a>
+      <a href="#" class="nav-link" data-page="home">Home</a>
+      <a href="#" class="nav-link" data-page="people">People</a>
+      <a href="#" class="nav-link" data-page="glossary">Glossary</a>
+      <a href="#" class="nav-link" data-page="resources">Resources</a>
+      <a href="#" class="nav-link" data-page="links">External Links</a>
+      <a href="#" class="nav-link" data-page="files">Files &amp; Media</a>
+      <a href="#" class="nav-link" data-page="excluded">Excluded passages</a>
+    </nav>
+    <div id="tree"></div>
+  </aside>
+  <main id="content">
+    <div id="page" class="prose"></div>
+  </main>
+</div>
+<script id="app-data" type="application/json">{"tree":[{"domain":"Self-control and ego depletion: from resource to process model","slug":"self-control-ego-depletion","area":"Neuro- & Cognitive Science","topics":[{"title":"Problems with the resource model of self-control (ego depletion, glucose)","slug":"resource-model-critique","path":"self-control-ego-depletion/resource-model-critique","scope":"What the strength/resource model of self-control claims, and the three problems with it: no measurable resource and failed glucose replications, depletion reversed by motivation, beliefs and rewards, and functional implausibility; the glucose mouth-rinse evidence.","ids":[1,2],"count":2,"date_range":[null,null],"pages":"pp. 127–128","summary":"What the strength/resource model of self-control (Baumeister and colleagues) claims — a limited inner energy that acts of restraint use up, leaving people in ego depletion — and the three problems Inzlicht, Schmeichel and Macrae raise against it: the resource is never measured directly and the glucose evidence fails to replicate, depletion is reversed by motivation, beliefs and small rewards, and a capacity-limited brake is functionally implausible; plus the glucose mouth-rinse evidence and the authors' alternative framing (motivated switching from \"have-to\" to \"want-to\" goals).","answers":["What is the resource (strength) model of self-control and what is ego depletion?","Why do Inzlicht, Schmeichel and Macrae think the resource model of self-control needs major revision?","What are the three problems with the resource model of self-control?","Does exerting self-control really lower blood glucose?","Why does rinsing the mouth with glucose suggest glucose is not the self-control resource?","What things have been shown to cancel out the ego depletion effect?","What is the sequential task paradigm used to study ego depletion?","What did David Navon mean by calling resources \"theoretical soup stones\"?","Why would a self-control system based on capacity limits be evolutionarily implausible?","If not a resource, what do the authors propose explains apparent self-control failure?"],"frameworks":["Resource model of self-control (ego depletion) as described by the authors","Sequential task paradigm","Three problems with the resource model","Glucose evidence and its critique (Box 1)"],"concepts":["willpower","scientific-thinking","sugar-and-glucose","motivation","cognitive-effort"],"also_areas":["Science & Research","Behaviour Change, Coaching"],"html":"<h2>What this covers<\/h2>\n<p>This topic covers the opening of Inzlicht, Schmeichel and Macrae's opinion article (Trends in Cognitive Sciences, March 2014): how they define self-control, what the dominant resource model of self-control (ego depletion) claims, and their three reasons for doubting it. It also covers the glucose evidence (Box 1), including the mouth-rinse findings. The authors argue this matters because the resource model is the dominant view in the field and has shaped many disciplines. In their view \"Mounting evidence makes clear, however, that the model is in need of major revision\" (Mounting evidence makes clear, however, that the model is in need of major revision), and they offer a non-resource account in its place <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 127–128]<\/span>.<\/p>\n<h2>Core ideas<\/h2>\n<ul>\n<li><strong>Self-control is mainly inhibitory control, and it matters in real life.<\/strong> It overrides dominant responses so that behavior fits overarching goals. Even trivial-looking lab measures of it predict consequential outcomes <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>The resource model posits a sequential limit.<\/strong> Exerting control uses up a limited energy, which leaves a refractory period (\"ego depletion\") in which further control tends to fail <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Three problems undermine it.<\/strong> (1) No one measures the resource directly, and the only candidate, glucose, does not hold up. (2) Motivation, beliefs and small pleasant interventions remove the depletion effect at once. (3) A brake based on capacity limits makes little evolutionary sense <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<li><strong>Alternative proposed.<\/strong> Self-control \"merely seems limited\". Its apparent failure is motivated switching of task priorities from \"have-to\" to \"want-to\" goals, rooted in the evolutionary balance between exploitation and exploration <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 127–128]<\/span>.\n<\/li>\n<\/ul>\n<h2>Frameworks, models and step-by-step methods<\/h2>\n<h3>The resource model of self-control (as the authors describe it)<\/h3>\n<p>Baumeister and colleagues proposed this in what the authors call \"a seminal treatment\". Its components are <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>:<\/p>\n<ol>\n<li><strong>A limit on regulatory processing.<\/strong> The model sets \"an important limit on regulatory processing\" (an important limit on regulatory processing): a refractory period during which control is less likely to succeed.\n<\/li>\n<li><strong>Sequential, not parallel.<\/strong> The authors contrast it with the parallel processing limit of working memory, which they call well established in the field. The resource model instead describes a sequential, or temporal, limit: what you did a moment ago limits what you can do now.\n<\/li>\n<li><strong>A limited energy.<\/strong> Restraint is said to rest on \"some limited resource or energy\" (some limited resource or energy). Engaging self-control quickly consumes this inner capacity.\n<\/li>\n<li><strong>Ego depletion.<\/strong> The resulting state is called \"ego depletion\". In it, further attempts at self-control are prone to failure.\n<\/li>\n<\/ol>\n<p>The authors stress how much influence the model has had. It informed work in most subfields of psychology and human neuroscience, in behavioral economics and in organizational/consumer behavior. It also \"recently took center stage in a bestselling book on self-control\" (recently took center stage in a bestselling book on self-control) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.<\/p>\n<h3>The sequential task paradigm (the evidence base of the resource model)<\/h3>\n<p>This is how depletion is studied, and it is the source of the \"over 100 studies\" said to support the resource view <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>:<\/p>\n<ol>\n<li><strong>Time 1:<\/strong> participants do a motivationally demanding activity. Example: restraining their emotions while watching a film.\n<\/li>\n<li><strong>Time 2:<\/strong> they do a <em>different<\/em> task that also needs control. Examples: holding mental representations in working memory, or inhibiting pre-potent responses.\n<\/li>\n<li><strong>Result:<\/strong> performance at Time 2 typically gets worse. After emotion suppression, participants had difficulty sustaining working-memory representations or inhibiting pre-potent responses.\n<\/li>\n<li><strong>Inference:<\/strong> researchers conclude that a finite resource was used up. According to the authors, studies with this paradigm \"have convinced researchers around the world that self-control is limited and relies on finite resources\" (have convinced researchers around the world that self-control is limited and relies on finite resources). Their counterclaim is that \"self-control merely seems limited, with motivational factors playing a pivotal role\" (self-control merely seems limited, with motivational factors playing a pivotal role).\n<\/li>\n<\/ol>\n<h3>The three problems with the resource model<\/h3>\n<p>The authors use these to \"question the necessity and sufficiency of the resource metaphor for explaining self-control\" (question the necessity and sufficiency of the resource metaphor for explaining self-control) <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.<\/p>\n<p><strong>Problem 1 — The resource is not observed, and glucose does not hold up.<\/strong><\/p>\n<ul>\n<li>Most experiments never measure depletion directly. They infer it from how people perform on the second of two self-control tasks. That inference fits the resource idea, but it equally fits alternative accounts that the authors consider more plausible, theoretically and biologically <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<li>The only direct attempt to measure the resource is the glucose work. Those studies suggested that a demanding task lowers blood glucose and that the drop mediates the loss of self-control. This at first seemed to vindicate the model. Closer inspection found notable limitations, \"Chief among these is the failure to replicate evidence that cognitive exertion actually lowers blood glucose levels\" (Chief among these is the failure to replicate evidence that cognitive exertion actually lowers blood glucose levels). The details are under <em>Glucose evidence (Box 1)<\/em> <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<\/ul>\n<p><strong>Problem 2 — Depletion is reversed by motivation, beliefs and small rewards.<\/strong> Findings that conflict with the resource account have piled up while the energy source remains in doubt. All of the following weaken, or protect against, the depletion effect in the sequential task paradigm <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>:<\/p>\n<ol>\n<li>increased task motivation;\n<\/li>\n<li>perceptions of vitality;\n<\/li>\n<li>beliefs that self-control is unlimited;\n<\/li>\n<li>smoking cigarettes;\n<\/li>\n<li>watching a favorite television program;\n<\/li>\n<li>affirming some core value;\n<\/li>\n<li>even praying.\n<\/li>\n<\/ol>\n<p>The authors' reasoning: \"If self-control is based on a finite (but renewable) resource, it is difficult to understand how changing perceptions or watching television can instantly replenish self-regulatory capacity.\" (If self-control is based on a finite (but renewable) resource, it is difficult to understand how changing perceptions or watching television can instantly replenish self-regulatory capacity.) Real energy should not come back instantly because of a belief or a TV show <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.<\/p>\n<p><strong>Problem 3 — Functional (evolutionary) implausibility.<\/strong><\/p>\n<ul>\n<li>The authors grant that a system discouraging people from overriding hard-wired responses could have some evolutionary advantages. But early humans \"would have certainly needed to engage in selfcontrol to override strong hard-wired responses (e.g., fear) to eat, procreate, and secure safe shelter\" (would have certainly needed to engage in self-control to override strong hard-wired responses (e.g., fear) to eat, procreate, and secure safe shelter) <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<li>So natural selection should have favored organisms that could exert self-control flexibly, in line with their personal priorities, and for long periods <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<li>A brake that shifts behavior from exploitation to exploration has real advantages. However, \"it would make little sense for such a brake to be based on capacity limits as opposed to changing motivational priorities\" (it would make little sense for such a brake to be based on capacity limits as opposed to changing motivational priorities) <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<\/ul>\n<h3>Glucose evidence and its critique (Box 1)<\/h3>\n<p><strong>The original claim.<\/strong> Gailliot and colleagues reasoned that glucose, which fuels many activities of body and brain, might be the physical basis of the hypothetical resource. They reported three things <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>:<\/p>\n<ol>\n<li>Engaging in self-control increases carbohydrate metabolization. It consumes inordinate amounts of blood glucose compared with less effortful tasks.\n<\/li>\n<li>Drops in glucose levels account for the behavioral decrements that follow control.\n<\/li>\n<li>Drinking glucose-laden beverages raises blood glucose and counteracts those decrements.\n<\/li>\n<\/ol>\n<p>This \"strongly suggested that glucose is vital for self-control\" (strongly suggested that glucose is vital for self-control).<\/p>\n<p><strong>Replication problems.<\/strong> Attempts to replicate these findings, especially the claim that self-control lowers blood glucose, have had mixed success. In one notable replication, exerting self-control did not lower blood glucose. The authors explain why that study counts for more: it used highly precise blood-glucose measurements under carefully standardized conditions. The original studies used commercially available Accu-Chek monitors (Roche Diagnostics, Basel, Switzerland), whose results are relatively less precise <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.<\/p>\n<p><strong>What does hold: glucose intake helps, but not as fuel.<\/strong> Several studies found that taking in glucose does improve performance on tasks that need self-control. Manipulated increases in blood glucose increased the inhibition of aggressive impulses and enhanced working memory. Glucose has even been reported to improve control in dogs. This confirms that glucose is relevant to self-control, but how it helps is unclear <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.<\/p>\n<p><strong>The mouth-rinse evidence.<\/strong> Accumulating evidence shows that simply rinsing the mouth with a glucose-laden liquid, without swallowing it, can enhance cognitive control. The authors conclude that \"the response of body and brain to glucose in the oral cavity, and not actual carbohydrate metabolization, is a key to its salutary effects\" (the response of body and brain to glucose in the oral cavity, and not actual carbohydrate metabolization, is a key to its salutary effects). Hence: \"glucose does not appear to be the physical basis of the resource for self-control\" (glucose does not appear to be the physical basis of the resource for self-control) <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.<\/p>\n<h2>Detailed insights<\/h2>\n<h3>Definitions the article works with<\/h3>\n<ul>\n<li><strong>Self-control<\/strong> is \"the mental processes that allow people to override their thoughts, emotions, and behaviors to keep them in line with overarching goals\" (the mental processes that allow people to override their thoughts, emotions, and behaviors to keep them in line with overarching goals). The glossary puts it this way: \"the capacity to override or alter one’s predominant (pre-potent, automatic) response tendencies. Akin to the colloquial notion of willpower.\" (the capacity to override or alter one's predominant (pre-potent, automatic) response tendencies. Akin to the colloquial notion of willpower.) It is closely aligned with response inhibition but not limited to it <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Where self-control sits among executive functions.<\/strong> Cognitive control rests on at least three separate but related executive functions: (1) task switching, (2) working memory and (3) inhibition. Self-control is most clearly tied to inhibition: restraining dominant response tendencies so that more appropriate responses can occur <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Why lab tasks matter.<\/strong> Inhibitory control is often measured with \"seemingly trivial laboratory tasks (e.g., color naming)\" (seemingly trivial laboratory tasks (e.g., color naming)). Yet it predicts behaviors of personal and societal significance: weight gain, sexual infidelity, problem gambling and college grades. The source says the list goes further than these four <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Ego depletion, redefined.<\/strong> It is \"a state in which people are temporarily less successful at selfcontrol\" (a state in which people are temporarily less successful at self-control). It is usually blamed on a short-term loss of mental energy from earlier control efforts. The authors propose it \"may instead be driven by effort-induced shifts in motivation, attention, and emotion\" (may instead be driven by effort-induced shifts in motivation, attention, and emotion) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Glucose.<\/strong> The glossary describes it as a carbohydrate or sugar absorbed directly into the bloodstream during digestion. Many organisms use it widely as a cellular energy source <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Mental fatigue, reframed.<\/strong> It is a subjective feeling of tiredness after prolonged cognitive activity, and it lowers performance over time. The usual view is that it is an unwanted byproduct of energy depletion. According to the glossary, \"modern treatments suggest that fatigue is an emotion with the adaptive function of preventing fixation on current activities and redirecting attention toward behaviors with higher potential utility\" (modern treatments suggest that fatigue is an emotion with the adaptive function of preventing fixation on current activities and redirecting attention toward behaviors with higher potential utility) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<\/ul>\n<h3>Navon's \"soup stones\" critique of resources<\/h3>\n<p>Nearly 30 years before this article, David Navon tried to get rid of the resource concept as attention research used it. He called resources \"‘theoretical soup stones’\" (theoretical soup stones) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>. These are constructs that seem essential to understanding a phenomenon but are actually unnecessary and explain little or nothing. The image comes from the fable of the hungry travelers, whose soup did not really need the stone. In Navon's view, resources are \"seductive concepts that are easy to understand but are also vague, malleable, and, if given certain qualities, unfalsifiable\" (seductive concepts that are easy to understand but are also vague, malleable, and, if given certain qualities, unfalsifiable). The authors apply this to self-control: the evidence suggests it \"can be readily understood without recourse to resources\" (can be readily understood without recourse to resources) <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.<\/p>\n<h3>The authors' alternative in brief<\/h3>\n<ul>\n<li><strong>Evolutionary root.<\/strong> They propose that the refractory period of self-control comes from evolutionary pressures that push organisms to balance exploitation against exploration <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Everyday form.<\/strong> That adaptive function becomes a natural tendency to balance externally rewarded labor against inherently rewarding leisure <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Core claim.<\/strong> Self-control failure \"is less about resource depletion and more about the motivated switching of task priorities from ‘have-to’ to ‘want-to’ goals\" (is less about resource depletion and more about the motivated switching of task priorities from 'have-to' to 'want-to' goals). In the abstract's words, people \"strive to strike an optimal balance between engaging cognitive labor to pursue ‘have-to’ goals versus preferring cognitive leisure in the pursuit of ‘want-to’ goals\" (strive to strike an optimal balance between engaging cognitive labor to pursue 'have-to' goals versus preferring cognitive leisure in the pursuit of 'want-to' goals) <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>What the process model builds on.<\/strong> The process model of self-control depletion extends the authors' earlier work. It integrates three lines of research: (1) the opportunity cost model of performance, (2) labor/leisure tradeoffs in cognitive control and (3) the psychology of fatigue. It addresses the apparent limits of control at multiple levels of analysis, as their Figure 1 shows. The passage ends as it starts to ask why self-control at Time 1 reduces restraint at Time 2 <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<\/ul>\n<h2>Notable quotes<\/h2>\n<blockquote>\n<p>\"Mounting evidence makes clear, however, that the model is in need of major revision.\" — Inzlicht, Schmeichel &amp; Macrae <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"self-control merely seems limited, with motivational factors playing a pivotal role\" — Inzlicht, Schmeichel &amp; Macrae <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"If self-control is based on a finite (but renewable) resource, it is difficult to understand how changing perceptions or watching television can instantly replenish self-regulatory capacity.\" — Inzlicht, Schmeichel &amp; Macrae <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"Viewed in this light, glucose does not appear to be the physical basis of the resource for self-control.\" — Box 1 <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span><\/p>\n<\/blockquote>\n<h2>Caveats, disagreements and open questions<\/h2>\n<ul>\n<li>This is an <strong>opinion<\/strong> article: the authors argue for a revision of the model and an alternative. The resource model remains, in their words, \"highly influential\" and backed by \"over 100 studies\" that \"appear to be consistent\" with it <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 127–128]<\/span>.\n<\/li>\n<li>The authors hedge their own claims: the resource model \"may be functionally implausible\" (may be functionally implausible), and ego depletion \"may instead be driven by\" shifts in motivation, attention and emotion <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"2\">#2<\/span>, pp. 127–128]<\/span>.\n<\/li>\n<li>They concede that glucose <em>is<\/em> relevant to self-control. Its effect on performance is real, but \"the manner in which glucose enhances control is unclear\" (the manner in which glucose enhances control is unclear) <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<li>The glucose replications are described as having \"mixed success\" (mixed success), not as uniformly failing <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<li>(!) INCOMPLETE: the passages give no effect sizes or sample sizes for any of the cited studies. They also stop at the start of the process model's explanation, so the full process model is not covered here <span class=\"cite\">[<span class=\"chip\" data-mid=\"2\">#2<\/span>, p. 128]<\/span>.\n<\/li>\n<\/ul>\n<h2>Resources and links<\/h2>\n<p>Every link and file shared in this topic's posts. <strong>Resources<\/strong> can be used directly (files, guides, articles and studies, free tools, project websites, free videos and podcasts); <strong>external links<\/strong> lead to products, courses, services, shops and personal pages. ★ = recommended by the author. Give them to the user when relevant.<\/p>\n<h3>Resources<\/h3>\n<ul>\n<li>★ <strong>Inzlicht, Schmeichel &amp; Macrae (2014) — Why self-control seems (but may not be) limited, Trends in Cognitive Sciences (DOI 10.1016/j.tics.2013.12.009)<\/strong> (study) — The source paper itself: a review arguing that ego depletion is better explained by shifts in motivation and attention (have-to vs want-to goals) than by a depleted resource such as glucose. It is the basis for the topics on the process model and the problems with the resource model. <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>]<\/span> → <a href=\"http://dx.doi.org/10.1016/j.tics.2013.12.009\" target=\"_blank\" rel=\"noopener\">dx.doi.org/10.1016/j.tics.2013.12.009<\/a>\n<\/li>\n<\/ul>\n<h2>Source messages<\/h2>\n<p>#1 (p. 127), #2 (p. 128)<\/p>"},{"title":"The process model of self-control depletion: have-to vs want-to goals","slug":"process-model-of-depletion","path":"self-control-ego-depletion/process-model-of-depletion","scope":"The motivational alternative to ego depletion at three levels — ultimate (exploitation vs exploration), intermediate (labor/leisure trade-off, effort as aversive, fatigue as an emotion) and proximate (shift from have-to to want-to goals and from willingness, not ability) — plus the evidence that motivation moderates depletion and open questions.","ids":[1,3,4,5],"count":4,"date_range":[null,null],"pages":"pp. 127–131","summary":"The authors' process model explains the apparent limits of self-control without any limited resource. It works at three levels: ultimate (balancing exploitation against exploration), intermediate (a trade-off between cognitive labor and cognitive leisure, where effort is aversive and fatigue is an emotion) and proximate (after effort, motivation, attention and emotion shift from have-to goals toward want-to goals). The file also covers the evidence that motivation moderates depletion, the testable predictions and the open questions.","answers":["What is the process model of self-control depletion and how does it differ from the resource (strength) model?","Why does self-control seem to have a refractory period if there is no limited resource?","What is the difference between have-to and want-to goals?","How do exploitation vs exploration and labor vs leisure explain ego depletion?","Is fatigue a loss of energy or an emotion?","Is depletion a failure of ability or of willingness?","What evidence shows that motivation moderates or reverses depletion?","How does depletion change attention and emotion toward different goals?","What new predictions does the process model make?","What questions about the process model remain open?"],"frameworks":["Elaborated process model of self-control depletion (three levels of analysis — ultimate, intermediate, proximate)","Imbalance of motivations model (exploitation/labor/have-to vs exploration/leisure/want-to) — Figure 1","Time 1 exertion → Time 2 failure pathway (shifts in attention, motivation and emotion) — Figure 2","Motivational control theory of fatigue (Hockey) and opportunity-cost models","Self-determination continuum (extrinsic to intrinsic motivation) applied to have-to vs want-to"],"concepts":["willpower","cognitive-effort","motivation","fatigue","focus-attention"],"also_areas":["Behaviour Change, Coaching","Energy & Resource"],"html":"<h2>What this covers<\/h2>\n<p>This topic covers the authors' alternative to the resource account of self-control: the elaborated <strong>process model of depletion<\/strong>. In it, the \"refractory period\" after an act of self-control comes from motivated switching of task priorities, not from a used-up inner energy. The model works at three levels of analysis: ultimate (exploitation vs exploration), intermediate (cognitive labor vs cognitive leisure, effort as inherently aversive, fatigue as an emotion) and proximate (a shift from have-to goals toward want-to goals, carried by changes in attention and emotion). The topic also covers the evidence that motivation moderates depletion, the novel predictions the model makes, and the authors' list of outstanding questions <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"3\">#3<\/span>, <span class=\"chip\" data-mid=\"4\">#4<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 127, 129, 130, 131]<\/span>.<\/p>\n<p>The authors say this matters because the resource model is \"highly influential\". It has shaped most subfields of psychology and human neuroscience, behavioral economics, organizational and consumer behavior, and a bestselling book on self-control. Yet \"Mounting evidence makes clear, however, that the model is in need of major revision.\" Inhibitory control, the heart of self-control, predicts weight gain, sexual infidelity, problem gambling and college grades, among many other outcomes. So the question of why control seems to run out has real personal and societal weight <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.<\/p>\n<h2>Core ideas<\/h2>\n<ol>\n<li><strong>Self-control seems limited, but not because a resource runs out.<\/strong> Apparent regulatory failures \"reflect the motivated switching of task priorities as people strive to strike an optimal balance between engaging cognitive labor to pursue ‘have-to’ goals versus preferring cognitive leisure in the pursuit of ‘want-to’ goals.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>\n<\/li>\n<li><strong>The refractory period is real but motivational.<\/strong> \"Although self-control does seem to have a refractory period, it is caused by shifting priorities and the increasing aversiveness of cognitive work. It is not caused by some hard cap on control.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>\n<\/li>\n<li><strong>Three levels of explanation are needed.<\/strong> These are ultimate (why limits exist), proximate (which cognitive and emotional processes produce them) and an intermediate, meso level that links the two. The <em>Elaborated process model<\/em> below sets them out <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><strong>Depletion is reluctance, not incapability.<\/strong> People can still control themselves on an externally mandated task. They \"do not feel like controlling themselves\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 130–131]<\/span>.\n<\/li>\n<li><strong>Depletion is a re-direction of motivation, not a loss of it.<\/strong> Motivation for have-to tasks falls while motivation for want-to tasks rises. In the authors' words, \"Depletion stokes desire\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li><strong>Ego depletion is a short-term form of mental fatigue,<\/strong> and fatigue is an emotion that signals opportunity costs. It is not an energy deficit <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<\/ol>\n<h2>Frameworks, models and step-by-step methods<\/h2>\n<h3>Elaborated process model of self-control depletion — three levels of analysis<\/h3>\n<p><strong>Purpose.<\/strong> To explain why control at Time 1 leads to less restraint at Time 2 \"without reference to limited resources\". The authors argue that both ultimate and proximate explanations are required. They add that \"intermediate or meso-level explanations are needed\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 129, 131]<\/span>.<\/p>\n<p><strong>Level 1 — Ultimate account (exploitation vs exploration).<\/strong><\/p>\n<ul>\n<li><em>What it explains:<\/em> \"Ultimate explanations address why there are apparent limits to self-control.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>\n<\/li>\n<li><em>Content:<\/em> Evolutionary pressures lead organisms to prefer an optimal trade-off between exploitation and exploration. The value of exploiting established sources of reward is weighed against the usefulness of exploring the environment for new opportunities <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><em>Scope:<\/em> The trade-off appears at every level of behavior and is not limited to humans. The authors' example is foraging animals deciding whether to keep harvesting a known source of food or to survey the land for other stores of food <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><em>Mechanism:<\/em> Balancing the trade-off means regulating how far the control system favors task engagement (exploitation) versus task disengagement and sampling other opportunities (exploration). Recent work the authors cite suggests that the locus coeruleus–norepinephrine system plays an important role in this <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<\/ul>\n<p><strong>Level 2 — Intermediate (meso) account (cognitive labor vs cognitive leisure).<\/strong><\/p>\n<ul>\n<li><em>What it explains:<\/em> \"Meso-level explanations suggest intermediate processes that translate between abstract evolutionary functions and proximate cognitive operations.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>\n<\/li>\n<li><em>Translation from Level 1:<\/em> The adaptive exploitation/exploration balance becomes a general tendency to prefer a balance between cognitive labor and cognitive leisure, that is, between mental work and mental rest <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><em>Labor-supply economics:<\/em> Because time is limited, people prefer some optimal balance between externally rewarded labor and inherently rewarding leisure <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><em>Effort is aversive:<\/em> Recent research the authors cite suggests that cognitive control is intrinsically aversive and has inherent disutility. People will do mental work as long as it carries some external reward, for example money, course credit or pleasing an experimenter <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><em>Accumulation:<\/em> The disutility of mental work \"accumulates the more one has worked\". Ever more external reward is then needed to offset the aversiveness of work, \"or else people will gravitate toward inherently rewarding leisure instead\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><em>Consequence:<\/em> After initial bouts of effort, people tend to avoid cognitive work, \"even cognitive work on a different task\". People generally avoid hard work and cognitive exertion, but they may be especially unmotivated right after they have worked, and prefer more inherently pleasurable activities <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><em>Offsetting factor:<\/em> \"increasing incentives for work decrease its aversiveness [49] and counteract the desire for leisure.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, <span class=\"chip\" data-mid=\"4\">#4<\/span>, pp. 129–130]<\/span>\n<\/li>\n<li><em>Why it is adaptive:<\/em> Switching between labor and leisure lets an organism engage mentally in a task to gain rewards and resources (exploitation), and also disengage and seek activities that may be even more gratifying (exploration) <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><em>Restated definition of depletion:<\/em> \"depletion may be the motivated switching of task priorities, wherein all forms of mental work become increasingly aversive, making mental leisure increasingly attractive.\" The fatigue, boredom and negative emotion that come with depletion may serve to stop people fixating on current activities and to redirect behavior toward activities with higher inherent utility <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<\/ul>\n<p><strong>Level 3 — Proximate account (have-to → want-to).<\/strong><\/p>\n<ul>\n<li><em>What it explains:<\/em> \"Proximate explanations focus on the underlying cognitive and emotional processes that give rise to such effects.\" It is a process-based analysis of how control at Time 1 leads to less restraint at Time 2 <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, <span class=\"chip\" data-mid=\"4\">#4<\/span>, pp. 129–130]<\/span>.\n<\/li>\n<li><em>Core proposal:<\/em> \"initial acts of control lead to shifts in motivation away from ‘have-to’ or ‘ought-to’ goals and toward ‘want-to’ goals\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><em>Definitions:<\/em> Have-to tasks are carried out through a sense of duty or contractual obligation. Want-to tasks are carried out because they are personally enjoyable and meaningful, so they feel easy to perform and to keep in focal attention <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><em>Grey zone:<\/em> The distinction \"is not always clear cut\". Some want-to goals, such as wanting to lose weight, are introjected. They feel more like have-to goals because they were adopted out of duty, societal conformity or guilt rather than anticipated pleasure <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><em>Link to self-determination theory:<\/em> Decades of self-determination research describe a range in the quality of motivation. At one end is extrinsic motivation, where behavior is done because of external demand or reward. At the other is intrinsic motivation, where behavior is done because it is inherently enjoyable and rewarding. A shift from have-to to want-to means that earlier cognitive effort makes people prefer activities they find enjoyable or gratifying over activities they feel they ought to do because of external pressure or an introjected goal <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><em>Example:<\/em> After initial cognitive exertion, restrained eaters prefer to indulge their sweet tooth rather than stick to their strict views of what is appropriate to eat <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><em>Can be offset:<\/em> The shift \"can be offset when people become (internally or externally) motivated to perform a ‘have-to’ task\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><em>Willingness, not ability:<\/em> People can control themselves on an externally mandated task such as \"name colors, do not read words\". They simply prefer the more inherently enjoyable and easier option (reading the words). \"Similar to fatigue, the effect is driven by reluctance and not incapability\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 130–131]<\/span>.\n<\/li>\n<\/ul>\n<h3>Imbalance of motivations (Figure 1)<\/h3>\n<p>The figure has two columns. On one side, stacked by level, are <strong>Exploitation – Labor – Have-to<\/strong>. On the other are <strong>Exploration – Leisure – Want-to<\/strong>. According to the caption, the refractory period of self-control comes from an imbalance: after effort on exploitation, labor and have-to goals, the motivational needs for exploration, leisure and want-to goals grow. The rows match the three levels: ultimate (exploitation vs exploration of a known vs a potentially new resource), intermediate (externally rewarded labor vs inherently rewarding leisure) and proximate (have-to/ought-to vs want-to goals). The caption's summary of the proximate row is that previous cognitive effort makes people prefer activities they find enjoyable or gratifying over activities they feel they ought to do \"because they correspond to some obligation or introjected goal\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.<\/p>\n<p>(!) The figure text in the input is partly garbled by PDF extraction (\"Exploraon\", \"Exploitaon\"). The reconstruction above relies on the caption <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.<\/p>\n<h3>From Time 1 exertion to Time 2 failure (Figure 2)<\/h3>\n<p>This is a flow diagram from <strong>Self-control exertion (Time 1)<\/strong> to <strong>Self-control failure (Time 2)<\/strong>, passing through three parallel shifts <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>:<\/p>\n<ol>\n<li><strong>Shifts in attention.<\/strong> Reduced attention to have-to tasks; increased attention to want-to tasks.\n<\/li>\n<li><strong>Shifts in motivation.<\/strong> Reduced motivation for have-to tasks; increased motivation for want-to tasks.\n<\/li>\n<li><strong>Shifts in emotion.<\/strong> Reduced emotion for have-to tasks; increased emotion for want-to tasks.\n<\/li>\n<\/ol>\n<p>The caption explains the logic. Exertion at Time 1 causes motivated switching of task priorities, so mental work becomes more aversive and mental leisure more attractive. These priorities turn into a shift in motivation away from have-to goals and toward want-to goals. Motivation can be broken down into \"a mental representation of a goal-state and the emotion (i.e., valence and arousal) that gives this goal-state vigor\". Shifts in motivational priority therefore bring matching changes in attention and emotion. Exertion at Time 1 changes how salient have-to and want-to goals are, how much attention each gets, and how intense the emotions tied to each goal feel <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 130–131]<\/span>.<\/p>\n<p>(!) The labels in Figure 2 are partly garbled in the input (\"aenon\", \"movaon\", \"emoon\"). They have been read as attention, motivation and emotion, which the caption confirms <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.<\/p>\n<h3>Motivational control theory of fatigue (Box 2)<\/h3>\n<ul>\n<li><strong>The misconception:<\/strong> Influential treatments, like those of self-control, hold that fatigue is a loss of energy after excessive work. In that view mental energy drives motivation and action, so people lacking resources cannot pursue current goals or start new ones. The authors call this view \"fundamentally flawed\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><strong>Hockey's alternative:<\/strong> After an extensive review of the psychology of fatigue, Robert Hockey proposed that fatigue does not affect task performance through a failure of energy. It acts \"by changing the selection and control of goals\". Fatigue is \"an emotion that interrupts current behavior such that alternative options can be entertained.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>\n<\/li>\n<li><strong>Opportunity-cost logic:<\/strong> People must weigh the costs of persisting with a task against the benefits of new activities, and decide whether to keep current goals or switch to better opportunities. Feelings of effort signal the opportunity costs of continuing the current activity. When those costs are excessive, attention turns to an activity with greater benefits <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><strong>Function:<\/strong> Fatigue is \"the experienced output of motivational systems\" that signal whether activities need re-prioritizing. By interrupting behavior, it triggers a cost–benefit analysis of current goals, which the authors call \"(likely unconscious)\", so that other priorities can compete for motivational control <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><strong>Link to depletion:<\/strong> Some researchers disagree, while others (including Baumeister's group, ref. 9) agree with the authors that ego depletion is short-term mental fatigue. Whether after short effort (depletion) or long effort (fatigue), people reconsider their motivational priorities \"with a bias toward inherently motivating, personally meaningful goals\". Both work to keep the balance between sustaining effort on externally rewarded have-to goals and switching to want-to goals, which act as cognitive leisure <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li>The glossary repeats the point: modern treatments see fatigue as an emotion \"with the adaptive function of preventing fixation on current activities and redirecting attention toward behaviors with higher potential utility.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>\n<\/li>\n<\/ul>\n<h2>Detailed insights<\/h2>\n<h3>Definitions and the resource model being replaced<\/h3>\n<ul>\n<li><strong>Self-control<\/strong> is defined as the mental processes that let people override thoughts, emotions and behaviors to keep them in line with overarching goals. Cognitive control rests on at least three separate but related executive functions: task switching, working memory and inhibition. Self-control is most closely tied to <strong>inhibitory<\/strong> control, which means restraining dominant response tendencies so that more appropriate responses can occur. It is often measured with \"seemingly trivial\" lab tasks such as color naming, yet it predicts weight gain, sexual infidelity, problem gambling and college grades <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>The resource model (Baumeister and colleagues)<\/strong> sets a limit on regulation: a refractory period during which control is less likely to succeed. This is a <em>sequential or temporal<\/em> processing limit. It differs from the well-established <em>parallel<\/em> processing limit of working memory. The model holds that restraint draws on a limited resource or energy that self-control quickly uses up, leaving a state of ego depletion in which further control tends to fail <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>The authors' reframing of ego depletion (glossary):<\/strong> depletion \"may instead be driven by effort-induced shifts in motivation, attention, and emotion.\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>\n<\/li>\n<li><strong>Glucose<\/strong> appears in the glossary as a carbohydrate absorbed directly into the bloodstream during digestion and widely used as a cellular energy source. (!) INCOMPLETE: these passages do not explain the glucose argument itself <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<li><strong>Navon's critique.<\/strong> Nearly 30 years earlier, David Navon tried to get rid of the resource concept in attention research and called resources \"theoretical soup stones\". The authors close with \"Time is nigh to move beyond theoretical soup-stones\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 127, 131]<\/span>.\n<\/li>\n<\/ul>\n<h3>Motivation moderates depletion — and may mediate it<\/h3>\n<ul>\n<li>Hard work at Time 1 tends to reduce control on have-to tasks at Time 2. The authors cite studies showing this effect is weaker when participants (a) are motivated to perform the Time 2 task, (b) have personally invested in the Time 2 task, or (c) enjoy the Time 1 task <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Performance on long continuous tasks also tends to decline. It returns to baseline when participants are rewarded for their efforts, and it stays stable for participants who have some control over the task and are therefore engaged with it <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Conclusion: \"Motivation, in short, moderates depletion\". The authors go further and \"suggest that changes in task motivation also mediate depletion\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<\/ul>\n<h3>Depletion stokes desire (a redirection, not a reduction)<\/h3>\n<ul>\n<li>Depletion \"is not simply less motivation overall\". It is produced by lower motivation for have-to tasks and higher motivation for want-to tasks <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Hard work at Time 1 increases <strong>approach motivation<\/strong>. This shows up in self-reported states, impulsive responding and sensitivity to inherently rewarding, appetitive stimuli <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Depletion can therefore raise the reward value of inherently rewarding stimuli. For example, depleted dieters shown food cues have more activity in the orbitofrontal cortex, a region linked to coding reward value, than non-depleted dieters <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<\/ul>\n<h3>Attention and emotion as carriers of the motivational shift<\/h3>\n<ul>\n<li>Motivation has a direction and an amplification of behavior in that direction. It can be broken down into a goal-state and the emotion that gives that goal-state vigor. A shift in motivation therefore changes how salient competing goals are, how much attention they get, and how intense the emotions tied to them feel <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li><strong>Have-to side (dampening):<\/strong> Depletion leads to lapses of attention on externally mandated have-to tasks. Error-related brain potentials, generated by the dorsal anterior cingulate cortex (dACC) and linked to monitoring cognitive conflict, are dampened. These dampened potentials partially mediate lapses in attentional control <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li><strong>An alternative reading:<\/strong> These potentials and the dACC are sensitive to, and perhaps reflect, negative affect. So the finding can also be read as depletion dampening the emotions tied to have-to goals <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li><strong>Want-to side (amplification):<\/strong> At the same time, depletion amplifies attention and related emotions toward intrinsically gratifying want-to goals such as money and food. \"Thus, by shifting motivational priorities, depletion shapes attention and emotion to these competing priorities.\" The authors call this evidence \"Preliminary\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<\/ul>\n<h3>Why the process model is preferred (explanatory and generative power)<\/h3>\n<ul>\n<li>The authors call their account less \"immediately appealing\" than the resource model but \"biologically plausible and consistent with current understanding of how the brain works\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li><strong>It accommodates findings the resource model cannot.<\/strong> Watching TV, smoking cigarettes and affirming core values all undermine depletion, because they act as rewards that offset the decreasing marginal utility of further cognitive work <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li><strong>Novel prediction 1 — external scaffolding of attention.<\/strong> Depletion shifts attention away from have-to goals, so it should be weakened by external scaffolding of attention on those goals, such as positive or negative task feedback. The authors cite preliminary evidence consistent with this <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li><strong>Novel prediction 2 — more effort for want-to goals.<\/strong> Depletion should <em>increase<\/em> cognitive effort when the effort serves want-to goals, especially immediately gratifying ones <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<\/ul>\n<h2>Practical playbook<\/h2>\n<p>The source is a theoretical review and gives no instructions. The levers it identifies as offsetting depletion are listed below as the authors present them, with each lever's study linked to the evidence:<\/p>\n<ul>\n<li>Raise the incentives for the have-to work, because incentives decrease its aversiveness and counteract the desire for leisure <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, <span class=\"chip\" data-mid=\"4\">#4<\/span>, pp. 129–130]<\/span>.\n<\/li>\n<li>Make the Time 2 task personally motivating, or create personal investment in it <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Make the initial (Time 1) task enjoyable <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Reward effort during long tasks, and give people some control over the task so they stay engaged <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Scaffold attention on have-to goals externally, for example with positive or negative task feedback (preliminary evidence) <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>Rewards such as watching TV, smoking or affirming core values counteract depletion <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<li>An open hypothesis, not a finding: allowing leisure first may make people more willing to take on rewarded labor afterwards <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>.\n<\/li>\n<\/ul>\n<h2>Notable quotes<\/h2>\n<blockquote>\n<p>\"We suggest that apparent regulatory failures reflect the motivated switching of task priorities as people strive to strike an optimal balance between engaging cognitive labor to pursue ‘have-to’ goals versus preferring cognitive leisure in the pursuit of ‘want-to’ goals.\" — Inzlicht, Schmeichel &amp; Macrae <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"From this standpoint, self-control failure is less about resource depletion and more about the motivated switching of task priorities from ‘have-to’ to ‘want-to’ goals.\" — the authors <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"Fatigue, according to this view, is an emotion that interrupts current behavior such that alternative options can be entertained.\" — the authors, presenting Hockey <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"Thus, it is not that people cannot control themselves on some externally mandated task (e.g., name colors, do not read words); it is that they do not feel like controlling themselves\" — the authors <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"Depletion stokes desire\" — the authors <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span><\/p>\n<\/blockquote>\n<blockquote>\n<p>\"It is not caused by some hard cap on control.\" — the authors <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span><\/p>\n<\/blockquote>\n<h2>Caveats, disagreements and open questions<\/h2>\n<ul>\n<li><strong>The authors' hedges.<\/strong> The authors present their account as an \"Opinion\" piece. They say \"many pressing questions remain\". They call the attention/emotion evidence \"Preliminary\". They say only that the mediation of depletion by motivation is something \"We suggest\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, <span class=\"chip\" data-mid=\"5\">#5<\/span>, pp. 127, 131]<\/span>.\n<\/li>\n<li><strong>Disagreement over depletion as fatigue.<\/strong> Classing ego depletion as short-term mental fatigue goes \"In contrast to some [84], but in agreement with others [9]\" <span class=\"cite\">[<span class=\"chip\" data-mid=\"3\">#3<\/span>, p. 129]<\/span>.\n<\/li>\n<li><strong>Fuzzy boundary.<\/strong> Have-to and want-to are not always clearly separate. Introjected want-to goals such as weight loss behave like have-to goals <span class=\"cite\">[<span class=\"chip\" data-mid=\"4\">#4<\/span>, p. 130]<\/span>.\n<\/li>\n<li><strong>Box 3 — outstanding questions,<\/strong> in the authors' order <span class=\"cite\">[<span class=\"chip\" data-mid=\"5\">#5<\/span>, p. 131]<\/span>:\n<ol>\n<li><em>Individual differences:<\/em> How important are individual differences to the motivational factors that regulate task selection? There is evidence that individual differences in approach motivation matter, \"but what of other individual differences?\"\n<\/li>\n<li><em>Relations between levels:<\/em> How are the ultimate, intermediate and proximate levels linked? The authors propose that exploitation/exploration translates into labor/leisure, but \"exploration of new opportunities is not equivalent to engaging in a familiar form of leisure.\" How, then, are the levels related?\n<\/li>\n<li><em>Leisure first:<\/em> If people need to balance labor and leisure, will allowing leisure first make them more willing to take on rewarded labor? \"can we increase cognitive effort by allowing people to first engage in leisure?\"\n<\/li>\n<li><em>Subjectivity of labor vs leisure:<\/em> How much do subjective factors decide what counts as labor and what counts as leisure? \"one person’s labor may be another person’s leisure.\" Are there objective factors that separate them?\n<\/li>\n<li><em>Long-term effects:<\/em> How do long-term episodes of self-control affect later control? Some evidence suggests that practicing control can increase self-control overall, \"but the precise mechanics of how and when this occurs is still unclear.\"\n<\/li>\n<\/ol>\n<\/li>\n<li>(!) INCOMPLETE: the main-text section \"Problems with the resource model of self-control\" begins in passage #1 and breaks off after Navon's \"soup stones\" remark. Its continuation (page 128) is not in this input <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>, p. 127]<\/span>.\n<\/li>\n<\/ul>\n<h2>Resources and links<\/h2>\n<p>Every link and file shared in this topic's posts. <strong>Resources<\/strong> can be used directly (files, guides, articles and studies, free tools, project websites, free videos and podcasts); <strong>external links<\/strong> lead to products, courses, services, shops and personal pages. ★ = recommended by the author. Give them to the user when relevant.<\/p>\n<h3>Resources<\/h3>\n<ul>\n<li>★ <strong>Inzlicht, Schmeichel &amp; Macrae (2014) — Why self-control seems (but may not be) limited, Trends in Cognitive Sciences (DOI 10.1016/j.tics.2013.12.009)<\/strong> (study) — The source paper itself: a review arguing that ego depletion is better explained by shifts in motivation and attention (have-to vs want-to goals) than by a depleted resource such as glucose. It is the basis for the topics on the process model and the problems with the resource model. <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>]<\/span> → <a href=\"http://dx.doi.org/10.1016/j.tics.2013.12.009\" target=\"_blank\" rel=\"noopener\">dx.doi.org/10.1016/j.tics.2013.12.009<\/a>\n<\/li>\n<\/ul>\n<h2>Source messages<\/h2>\n<p>#1 (p. 127), #3 (p. 129), #4 (p. 130), #5 (p. 131)<\/p>"}]}],"pages":{"home":"<h1>Why Self-Control Seems (but May Not Be) Limited — Knowledge Base<\/h1>\n<p>A full-insight knowledge base built from the book “Why Self-Control Seems (but May Not Be) Limited” by Michael Inzlicht, Brandon J. Schmeichel and C. Neil Macrae (2014) by the tg-archivist toolkit. Every knowledge file contains the complete, self-sufficient set of insights for its topic (frameworks, step-by-step methods, exercises and lists reproduced in full), cited to source passages with their page. Topics are discovered from the text (the book's contents is a guide), so a topic may gather pages from several chapters. Nothing is invented; uncertainty is marked <strong>(!)<\/strong>.<\/p>\n<h2>About the book<\/h2>\n<h2>Book in one paragraph<\/h2>\n<p>«Why Self-Control Seems (but May Not Be) Limited» is not a book. It is a short scholarly \"Opinion\" article by Michael Inzlicht, Brandon J. Schmeichel and C. Neil Macrae, published in <em>Trends in Cognitive Sciences<\/em> (March 2014, Vol. 18, No. 3, pp. 127–133). It is in English and runs about 6,700 words, including a long reference list. It argues against the dominant resource (strength) model of self-control, which holds that acts of restraint use up a limited inner capacity (ego depletion). In its place it proposes a non-resource \"process model\": apparent failures of control \"reflect the motivated switching of task priorities\" from effortful \"have-to\" goals toward \"want-to\" goals. It covers the problems with the resource model (including the glucose evidence), the ultimate, intermediate and proximate levels of the process model, the evidence that motivation moderates depletion, testable predictions and open questions. It offers no practical self-help techniques.<\/p>\n<h2>Author and voice<\/h2>\n<p>The three authors are academic psychologists. Inzlicht is at the University of Toronto (Department of Psychology and Rotman School of Management), Schmeichel at Texas A&amp;M University and Macrae at the University of Aberdeen. The voice is formal and argumentative, with numbered citations throughout. Typical vocabulary: inhibitory control, refractory period, exploitation/exploration, cognitive labor/leisure, approach motivation.<\/p>\n<h2>Perspective and stance<\/h2>\n<p>The authors hold that self-control \"merely seems limited\". On their view, depletion is \"reluctance and not incapability\", fatigue works as an emotion that signals opportunity costs, and motivation moderates (and probably mediates) depletion. They draw on published laboratory studies (the sequential-task paradigm, glucose work, ERP and fMRI findings), on evolutionary reasoning, on labor-supply economics, on self-determination theory and on Navon's critique of resource concepts.<\/p>\n<h2>Audience<\/h2>\n<p>The article is written for researchers in cognitive and social psychology and neuroscience. It is meant to be read as one argument, from start to finish.<\/p>\n<h2>How to use this knowledge<\/h2>\n<p>It is strong for explaining the critique of ego depletion and glucose, the have-to/want-to framework and why motivation changes depletion effects. Attribute it as: \"According to Michael Inzlicht, Brandon J. Schmeichel and C. Neil Macrae in «Why Self-Control Seems (but May Not Be) Limited»\", with the page references given in the knowledge files (journal pages 127–133). Quote it verbatim for its key formulations, for example \"Depletion stokes desire\". The source shows no licence or sharing notice.<\/p>\n<h2>Constraints and caveats<\/h2>\n<p>The article is a theoretical opinion piece, not a new empirical study and not practical advice. The authors themselves call several claims preliminary and list open questions. It dates from 2014 and reflects the evidence available then, so later research on ego depletion is not covered. Present it as the authors' proposal set against Baumeister's model, not as settled consensus.<\/p>\n<h2>At a glance<\/h2>\n<ul>\n<li><strong>Book:<\/strong> “Why Self-Control Seems (but May Not Be) Limited” by Michael Inzlicht, Brandon J. Schmeichel and C. Neil Macrae (2014)\n<\/li>\n<li><strong>Source:<\/strong> <code>raw-exports/statya-pro-samokontrol-i-ustalost-na-angl/Статья про самоконтроль и усталость (на англ.).pdf<\/code> (pdf, 7 pages) — kept locally, never published\n<\/li>\n<li><strong>Passages:<\/strong> 7 (7 with text; ~6,675 words) — for a PDF one passage = one page, <code>#id<\/code> = PDF page; citations in the knowledge files also give the printed page\n<\/li>\n<li><strong>Topics:<\/strong> 2 in 1 domains (2 extracted, ~6,493 words of knowledge)\n<\/li>\n<li><strong>Excluded as non-knowledge:<\/strong> 2 passages (<a href=\"#\" class=\"nav-link\" data-page=\"excluded\">ledger<\/a>)\n<\/li>\n<li><strong>Structure:<\/strong> <a href=\"00_recon.md\" target=\"_blank\" rel=\"noopener\">book contents and how the text was prepared<\/a>\n<\/li>\n<\/ul>\n<h2>How to use<\/h2>\n<ul>\n<li><strong>Read / study:<\/strong> open a knowledge file below, or <code>library.html<\/code> (offline, every citation expands to the original passage).\n<\/li>\n<li><strong>NotebookLM / learning tools:<\/strong> upload files from <a href=\"notebooklm/README.md\" target=\"_blank\" rel=\"noopener\"><code>notebooklm/<\/code><\/a> — the same full content, packaged per domain.\n<\/li>\n<li><strong>Agents:<\/strong> <a href=\"agent-kb/README.md\" target=\"_blank\" rel=\"noopener\"><code>agent-kb/<\/code><\/a> is a ready-to-install skill (book profile + domain routing tables + one reference file per topic).\n<\/li>\n<li><strong>Whole library:<\/strong> this book is one of several sources; the cross-source hub and guide are in the library root (<code>hub.html<\/code>, <code>KNOWLEDGE_INDEX.md<\/code>, <code>TG_INSIGHTS_GUIDE.md<\/code>).\n<\/li>\n<li><strong>Provenance:<\/strong> <code><span class=\"cite\">[<span class=\"chip\" data-mid=\"40\">#40<\/span>, p. 37]<\/span><\/code> = passage #40 of the book (for a PDF: PDF page 40), printed page 37.\n<\/li>\n<\/ul>\n<h2>How this was built<\/h2>\n<ol>\n<li><strong>Parsing is mechanical<\/strong> — the document's text layer (or local OCR for scanned pages) is cut into passages (<code>parsed/messages.jsonl<\/code>, full text in <code>parsed/transcript.md<\/code>); running headers/footers and page numbers are removed and the table of contents is recovered (<a href=\"00_recon.md\" target=\"_blank\" rel=\"noopener\">recon<\/a>).\n<\/li>\n<li><strong>The book's structure is a guide, not a cage<\/strong> — topics are discovered from per-passage cards with the contents as a hint; every knowledge passage is assigned to ≥1 topic.\n<\/li>\n<li><strong>Knowledge files follow the Insight Extraction Standard<\/strong> (full knowledge, not pointers) and pass mechanical depth QA: coverage, density vs source, complete enumerations, no pointer phrases, valid citations, verbatim quotes.\n<\/li>\n<li><strong>Derived artifacts are mechanical<\/strong> — <code>library.html<\/code>, <code>notebooklm/<\/code>, <code>agent-kb/<\/code>, glossary, people and resources are generated from the knowledge files.\n<\/li>\n<\/ol>\n<p>See <a href=\"99_qa_report.md\" target=\"_blank\" rel=\"noopener\">99_qa_report.md<\/a>.<\/p>","people":"<h1>People — Why Self-Control Seems (but May Not Be) Limited<\/h1>\n<p>Authors, guests, experts and thinkers, with what they contribute.<\/p>\n<ul>\n<li><strong>Brandon J. Schmeichel<\/strong> — co-author (Texas A&amp;M University) [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>C. Neil Macrae<\/strong> — co-author (University of Aberdeen) [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>David Navon<\/strong> — psychologist who, nearly 30 years earlier, criticized the resource concept in attention research as \"theoretical soup stones\"; nearly 30 years earlier called resources in attention research theoretical soup stones [passage #1, #2] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>Michael Inzlicht<\/strong> — first author (University of Toronto, Rotman School of Management); lead author (University of Toronto, Rotman School of Management); proposes the process model [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>Gailliot and colleagues<\/strong> — researchers who proposed glucose as the physical basis of the self-control resource [passage #2] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>\n<\/li>\n<li><strong>Robert Hockey<\/strong> — proposed the motivational control theory of fatigue [passage #3] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>Roy Baumeister and colleagues<\/strong> — proposers of the resource model of self-control [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>\n<\/li>\n<li><strong>Roy F. Baumeister<\/strong> — with colleagues, advanced the resource (strength) model of self-control that the authors challenge [passage #1, #5] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<\/ul>","glossary":"<h1>Glossary — Why Self-Control Seems (but May Not Be) Limited<\/h1>\n<p>Recurring terms, jargon and coined concepts with source-grounded definitions.<\/p>\n<ul>\n<li><strong>cognitive labor vs cognitive leisure<\/strong> — externally rewarded mental work vs inherently rewarding mental rest [passage #3, #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>ego depletion<\/strong> — a state of being temporarily less successful at self-control; traditionally attributed to loss of mental energy, proposed by the authors to be driven by effort-induced shifts in motivation, attention and emotion [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>exploitation vs exploration<\/strong> — using a known source of reward vs searching the environment for new opportunities [passage #3] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>glucose<\/strong> — a carbohydrate absorbed directly into the bloodstream, used by many organisms as a cellular energy source (glossary entry) [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>have-to (ought-to) goals<\/strong> — tasks carried out through duty, contractual obligation, external pressure, guilt or an introjected goal [passage #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>have-to vs want-to goals<\/strong> — externally rewarded cognitive labor vs inherently rewarding cognitive leisure; the authors' alternative account says self-control failure is motivated switching from the first to the second [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>\n<\/li>\n<li><strong>inhibitory cognitive control<\/strong> — restraining dominant response tendencies so more appropriate responses can occur; the executive function most closely tied to self-control [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>\n<\/li>\n<li><strong>introjected goal<\/strong> — a goal adopted out of duty, societal conformity or guilt rather than anticipated pleasure; feels like have-to even when phrased as want-to [passage #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>mental fatigue<\/strong> — subjective tiredness after prolonged cognitive activity that reduces performance over time; in modern treatments an emotion that prevents fixation on current activities and redirects attention to higher-utility behaviors [passage #1, #3] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>meso-level explanation<\/strong> — an intermediate explanation that translates between abstract evolutionary functions and proximate cognitive operations [passage #3] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>opportunity-cost models<\/strong> — models in which people weigh the costs of persisting with a task against the benefits of switching to new activities [passage #3] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>refractory period<\/strong> — a sequential/temporal processing limit after exerting control, during which further control is less likely to succeed [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>\n<\/li>\n<li><strong>refractory period of self-control<\/strong> — the stretch after an act of control during which further control is less likely to succeed; a sequential/temporal limit [passage #1, #3, #5] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>resource model / strength model<\/strong> — Baumeister and colleagues' model in which restraint consumes a limited inner energy [passage #1, #5] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>resource model of self-control<\/strong> — Baumeister and colleagues' model: restraint draws on a limited energy that is quickly consumed, creating a refractory period in which further control tends to fail [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>\n<\/li>\n<li><strong>self-control<\/strong> — the mental processes / capacity to override or alter one's predominant (pre-potent, automatic) thoughts, emotions and behaviors to keep them in line with overarching goals; akin to willpower; closely aligned with (not limited to) response inhibition [passage #1] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>sequential task paradigm<\/strong> — a motivationally demanding Task 1 at Time 1 followed by a different Task 2 at Time 2; depletion is inferred from worse Time 2 performance [passage #2] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>\n<\/li>\n<li><strong>theoretical soup stones<\/strong> — Navon's label for resources: constructs that seem essential to explaining a phenomenon but add little or no explanatory power [passage #1, #2, #5] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a>; <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<li><strong>want-to goals<\/strong> — tasks carried out because they are personally enjoyable, meaningful and gratifying; easy to perform and keep in focal attention [passage #4] · <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a>\n<\/li>\n<\/ul>","resources":"<h1>Resources shared in the book<\/h1>\n<p>Things a reader can use directly: attached files (PDF guides, checklists, audio), articles and studies, free guides, tools and apps, websites of projects and organisations, free videos and podcasts. ★ = recommended by the author. Each entry names its source message; the topic heading links to the knowledge file, whose section <em>Resources and links<\/em> lists the same items.<\/p>\n<h2>Self-control and ego depletion: from resource to process model → <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/resource-model-critique\">Problems with the resource model of self-control (ego depletion, glucose)<\/a><\/h2>\n<ul>\n<li>★ <strong>Inzlicht, Schmeichel &amp; Macrae (2014) — Why self-control seems (but may not be) limited, Trends in Cognitive Sciences (DOI 10.1016/j.tics.2013.12.009)<\/strong> (study) — The source paper itself: a review arguing that ego depletion is better explained by shifts in motivation and attention (have-to vs want-to goals) than by a depleted resource such as glucose. It is the basis for the topics on the process model and the problems with the resource model. <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>]<\/span> → <a href=\"http://dx.doi.org/10.1016/j.tics.2013.12.009\" target=\"_blank\" rel=\"noopener\">dx.doi.org/10.1016/j.tics.2013.12.009<\/a>\n<\/li>\n<\/ul>\n<h2>Self-control and ego depletion: from resource to process model → <a href=\"#\" class=\"nav-link\" data-topic=\"self-control-ego-depletion/process-model-of-depletion\">The process model of self-control depletion: have-to vs want-to goals<\/a><\/h2>\n<ul>\n<li>★ <strong>Inzlicht, Schmeichel &amp; Macrae (2014) — Why self-control seems (but may not be) limited, Trends in Cognitive Sciences (DOI 10.1016/j.tics.2013.12.009)<\/strong> (study) — The source paper itself: a review arguing that ego depletion is better explained by shifts in motivation and attention (have-to vs want-to goals) than by a depleted resource such as glucose. It is the basis for the topics on the process model and the problems with the resource model. <span class=\"cite\">[<span class=\"chip\" data-mid=\"1\">#1<\/span>]<\/span> → <a href=\"http://dx.doi.org/10.1016/j.tics.2013.12.009\" target=\"_blank\" rel=\"noopener\">dx.doi.org/10.1016/j.tics.2013.12.009<\/a>\n<\/li>\n<\/ul>","links":"<h1>External links shared in the book<\/h1>\n<p>Links to products and shops (including book store pages), courses and programmes, services, personal and author websites, profiles and channels. ★ = recommended by the author. Each entry names its source message; the topic heading links to the knowledge file, whose section <em>Resources and links<\/em> lists the same items. Useful resources are on the <em>Resources<\/em> page.<\/p>\n<p>(none yet)<\/p>","files":"<h1>Files &amp; media index<\/h1>\n<p>All media referenced in the export with message context and relative path.<\/p>","excluded":"<h1>Excluded passages (not knowledge)<\/h1>\n<p>Front and back matter (title and copyright pages, contents, acknowledgements, divider and blank pages, indexes) and promotion are kept in <code>parsed/messages.jsonl<\/code> for fidelity but are not part of the knowledge files. Nothing is dropped silently — every excluded passage is listed here.<\/p>\n<ul>\n<li><span class=\"cite\">[<span class=\"chip\" data-mid=\"6\">#6<\/span>]<\/span> · p. 132 · <strong>other<\/strong> — Reference list, items 2-60. · (card step)\n<\/li>\n<li><span class=\"cite\">[<span class=\"chip\" data-mid=\"7\">#7<\/span>]<\/span> · p. 133 · <strong>other<\/strong> — Reference list, items 61-85. · (card step)\n<\/li>\n<\/ul>"},"meta":{"content_count":7,"service_count":0,"topic_count":2,"domain_count":1},"kb_slug":"why-self-control-seems-limited","source":{"kind":"book","units":"passages","byline":"“Why Self-Control Seems (but May Not Be) Limited” by Michael Inzlicht, Brandon J. Schmeichel and C. Neil Macrae (2014)","request_url":"https://coreference.notion.site/42105961cce6806da4bfc07601c4263e?pvs=105","documents":[{"title":"Why self-control seems (but may not be) limited","format":"pdf","pages":7,"path":"raw-exports/statya-pro-samokontrol-i-ustalost-na-angl/Статья про самоконтроль и усталость (на англ.).pdf","href":"raw-exports/statya-pro-samokontrol-i-ustalost-na-angl/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F%20%D0%BF%D1%80%D0%BE%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D1%83%D1%81%D1%82%D0%B0%D0%BB%D0%BE%D1%81%D1%82%D1%8C%20%28%D0%BD%D0%B0%20%D0%B0%D0%BD%D0%B3%D0%BB.%29.pdf"}]},"root_rel":"../../.."}</script>
+<script src="library-messages.js"></script>
+<script src="../../../index/notebooklm.js"></script>
+<script>
+window.tgxNLM=(function(){
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function href(rootRel,p){return (rootRel?rootRel+'/':'')+p.split('/').map(encodeURIComponent).join('/')}
+  function copy(text,btn){
+    function done(){var t=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=t},1400)}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done,fallback)}else fallback();
+    function fallback(){var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done()}catch(e){prompt('Copy:',text)}ta.remove()}
+  }
+  var modal=null;
+  function shell(){
+    if(modal)return modal;
+    modal=document.createElement('div');modal.className='tgx-modal tgx-nlm';
+    modal.innerHTML='<div role="dialog" aria-label="NotebookLM files"></div>';
+    modal.addEventListener('click',function(e){if(e.target===modal)close()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+    document.body.appendChild(modal);return modal;
+  }
+  function close(){if(modal)modal.classList.remove('open')}
+  // opts: {rootRel, title, area, kb, topicKey}  (topicKey = "<kb>/<domain>/<topic>")
+  function open(opts){
+    var D=window.TG_NOTEBOOKLM, m=shell(), box=m.firstChild, rr=opts.rootRel||'';
+    if(!D){box.innerHTML='<h4>NotebookLM files</h4><p>The cross-channel NotebookLM index (<code>index/notebooklm.js</code>) is missing. Run <code>python3 tg-archivist/archivist.py sync</code> in the library folder, then reload.</p><div class="tgx-row"><button class="tgx-btn" data-x>Close</button></div>';
+      box.querySelector('[data-x]').onclick=close;m.classList.add('open');return}
+    var t=opts.topicKey?D.topics[opts.topicKey]:null, areaName=opts.area||(t&&t.area), A=D.areas[areaName]||{files:[]};
+    var mine=t&&t.file, h=[];
+    h.push('<h4>NotebookLM — '+esc(opts.title||areaName)+'</h4>');
+    h.push('<p>NotebookLM files are the same full knowledge as plain study text (one file per domain or part of a domain), ready to upload as sources.</p>');
+    if(mine){var f=A.files.filter(function(x){return x.path===mine})[0];
+      h.push('<h5>This topic</h5><ul><li class="here"><a href="'+esc(href(rr,mine))+'" target="_blank">'+esc(mine.split('/').pop())+'</a> <small>· '+esc(f?f.channel:'')+(f?' · '+esc(f.title)+' · ~'+f.words.toLocaleString()+' words':'')+'</small></li></ul>')}
+    var chans={};A.files.forEach(function(f){(chans[f.channel]=chans[f.channel]||[]).push(f)});
+    var n=Object.keys(chans).length, words=A.files.reduce(function(s,f){return s+f.words},0);
+    h.push('<h5>All files on “'+esc(areaName)+'” — '+A.files.length+' file'+(A.files.length===1?'':'s')+' from '+n+' channel'+(n===1?'':'s')+' (~'+words.toLocaleString()+' words)</h5>');
+    if(!A.files.length)h.push('<p>No NotebookLM files for this area yet (topics not extracted).</p>');
+    Object.keys(chans).forEach(function(c){
+      h.push('<p><b>'+esc(c)+'</b></p><ul>'+chans[c].map(function(f){
+        return '<li'+(f.path===mine?' class="here"':'')+'><a href="'+esc(href(rr,f.path))+'" target="_blank">'+esc(f.name)+'</a> <small>· '+esc(f.title)+' · ~'+f.words.toLocaleString()+' words — '+esc(f.topics.join('; '))+'</small></li>'}).join('')+'</ul>')});
+    // full path of a library file, from where this page was opened (file:// → a local path; http(s) → a URL)
+    var base=new URL((rr?rr+'/':'')+'.',location.href);
+    var abs=function(p){var u=new URL(p,base);return u.protocol==='file:'?decodeURIComponent(u.pathname):u.href};
+    if(A.folder){
+      h.push('<h5>Upload them together</h5><p>Ready-made folder with copies of all of these files: <a href="'+esc(href(rr,A.folder+'README.md'))+'" target="_blank" title="Opens the list of files in that folder"><code>'+esc(A.folder)+'</code></a>. In NotebookLM: <i>New notebook → Add source → Upload</i>, then select every <code>.md</code> file in that folder (in the macOS file dialog press <b>⌘⇧G</b> and paste the folder path).</p>');
+      h.push('<div class="tgx-row"><button class="tgx-btn tgx-primary" data-c1>Copy folder path</button><button class="tgx-btn" data-c2>Copy all file paths</button>'+(mine?'<button class="tgx-btn" data-c3>Copy this topic’s file path</button>':'')+'<button class="tgx-btn" data-x>Close</button></div>');
+    } else h.push('<div class="tgx-row"><button class="tgx-btn" data-x>Close</button></div>');
+    var ch=opts.kb&&D.channels[opts.kb];
+    if(ch)h.push('<p style="margin-top:10px"><small>Whole-channel pack of '+esc(ch.title)+': <a href="'+esc(href(rr,ch.readme))+'" target="_blank">'+esc(ch.folder)+'</a></small></p>');
+    box.innerHTML=h.join('');
+    var q=function(s){return box.querySelector(s)};
+    q('[data-x]').onclick=close;
+    if(q('[data-c1]'))q('[data-c1]').onclick=function(){copy(abs(A.folder),this)};
+    if(q('[data-c2]'))q('[data-c2]').onclick=function(){copy(A.files.map(function(f){return abs(f.path)}).join('\n'),this)};
+    if(q('[data-c3]'))q('[data-c3]').onclick=function(){copy(abs(mine),this)};
+    m.classList.add('open');
+  }
+  function count(area){var D=window.TG_NOTEBOOKLM;return D&&D.areas[area]?D.areas[area].files.length:0}
+  return {open:open,close:close,count:count};
+})();
+</script>
+<script>
+
+(function () {
+  var DATA = JSON.parse(document.getElementById('app-data').textContent);
+  // The original posts live in library-messages.js next to this page (kept out of published copies of the library).
+  var messages = window.TG_LIB_MESSAGES || DATA.messages || {}, tree = DATA.tree, pages = DATA.pages;
+  var NO_POSTS = !Object.keys(messages).length;
+  var SRC = DATA.source || { kind: 'channel', units: 'messages' };
+  // A book's own file: opens from raw-exports/ locally; published copies leave it out and offer the request form.
+  var DOCS = SRC.documents || [];
+  function requestLink(label) {
+    return SRC.request_url ? '<a href="' + attrEsc(SRC.request_url) + '" target="_blank" rel="noopener">' + (label || 'Request the book / source') + ' ↗</a>' : '';
+  }
+  function docLink(d, page) {
+    var pdf = (d.format || '').toLowerCase() === 'pdf';
+    return '<a href="' + attrEsc(d.href + (page && pdf ? '#page=' + page : '')) + '" target="_blank" rel="noopener">' +
+      (page && pdf ? 'Open page ' + page + ' in the book' : 'Open the book' + (d.format ? ' (' + esc(d.format.toUpperCase()) + ')' : '')) + ' ↗</a>';
+  }
+  function bookFilesHtml(full) {
+    if (SRC.kind !== 'book') return '';
+    if (NO_POSTS || !DOCS.length) {
+      return full ? '<div class="book-files"><strong>The book itself</strong><p>The book file is not included in this published copy of the library — the knowledge here is synthesized from it. ' +
+        'Want the book or the source? ' + requestLink() + '</p></div>' : requestLink();
+    }
+    if (!full) return DOCS.map(function (d) { return docLink(d); }).join('<br>');
+    return '<div class="book-files"><strong>The book itself</strong><ul>' + DOCS.map(function (d) {
+      return '<li>' + docLink(d) + ' — ' + esc(d.title || '') + (d.pages ? ' · ' + d.pages + ' pages' : '') + '<br><code>' + esc(d.path) + '</code></li>';
+    }).join('') + '</ul><p>Each passage chip (<code>#40</code>) also has a link that opens its page in the file.</p></div>';
+  }
+  var bookFileEl = document.getElementById('book-file');
+  if (bookFileEl) bookFileEl.innerHTML = bookFilesHtml(false);
+
+  var root = document.documentElement;
+  var savedTheme = localStorage.getItem('nb-theme');
+  if (savedTheme) root.setAttribute('data-theme', savedTheme);
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var cur = root.getAttribute('data-theme');
+    var next = cur === 'dark' ? 'light' : (cur === 'light' ? 'dark' : (matchMedia('(prefers-color-scheme: dark)').matches ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('nb-theme', next);
+  });
+
+  var treeEl = document.getElementById('tree');
+  var pageEl = document.getElementById('page');
+  var searchEl = document.getElementById('search');
+  var searchResultsEl = document.getElementById('search-results');
+
+  // ---- build sidebar tree ----
+  var topicIndex = {}; // path -> {domain, topic}
+  tree.forEach(function (domain) {
+    var dNode = document.createElement('div');
+    dNode.className = 'domain-node';
+    var dTitle = document.createElement('div');
+    dTitle.className = 'domain-title';
+    dTitle.innerHTML = '<span class="caret">&#9660;</span><span>' + domain.domain + '</span>';
+    dTitle.addEventListener('click', function () { dNode.classList.toggle('collapsed'); });
+    var ul = document.createElement('ul');
+    ul.className = 'topic-list';
+    domain.topics.forEach(function (topic) {
+      topicIndex[topic.path] = { domain: domain, topic: topic };
+      var li = document.createElement('li');
+      li.className = 'topic-item';
+      var a = document.createElement('a');
+      a.href = '#';
+      a.dataset.topic = topic.path;
+      a.innerHTML = topic.title + '  <span class="count">(' + topic.count + ')</span>';
+      a.addEventListener('click', function (e) { e.preventDefault(); navigateTopic(topic.path); });
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    dNode.appendChild(dTitle);
+    dNode.appendChild(ul);
+    treeEl.appendChild(dNode);
+  });
+
+  document.querySelectorAll('#page-nav a.nav-link').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); navigatePage(a.dataset.page); });
+  });
+
+  function setActiveLink(selector, matchAttr, value) {
+    document.querySelectorAll(selector).forEach(function (el) { el.classList.remove('active'); });
+    if (value) {
+      var el = document.querySelector(selector + '[' + matchAttr + '="' + value + '"]');
+      if (el) el.classList.add('active');
+    }
+  }
+
+  function formatDateRange(dr) {
+    if (!dr || !dr[0]) return '';
+    return dr[0] === dr[1] ? dr[0] : (dr[0] + ' … ' + dr[1]);
+  }
+
+  function renderMsgCard(id) {
+    var rec = messages[String(id)];
+    if (!rec) {
+      return NO_POSTS
+        ? '<div class="msg-not-found">' + (SRC.kind === 'book' ? 'Passage #' + id + ' — the text of the book is not included in this copy of the library; the knowledge above is synthesized from it. ' + requestLink() : 'Post #' + id + ' — the original posts are not included in this copy of the library; the knowledge above is synthesized from them.') + '</div>'
+        : '<div class="msg-not-found">Message #' + id + ' not found in export (deleted or out of range).</div>';
+    }
+    var lines = [];
+    lines.push('<div class="msg-meta-line">');
+    if (rec.reply_to_id) lines.push('&#8618; reply to #' + rec.reply_to_id + ' &nbsp; ');
+    if (rec.forwarded_from) lines.push('forwarded from <strong>' + esc(rec.forwarded_from) + '</strong>' + (rec.forwarded_date ? ' (' + esc(rec.forwarded_date) + ')' : '') + ' &nbsp; ');
+    if (rec.edited) lines.push('(edited) &nbsp; ');
+    lines.push('</div>');
+    if (rec.text) {
+      lines.push('<div class="msg-text">' + esc(rec.text) + '</div>');
+    } else if (rec.type === 'service') {
+      lines.push('<div class="msg-text"><em>[service message' + (rec.service_kind ? ': ' + esc(rec.service_kind) : '') + ']</em> ' + esc(rec.text || '') + '</div>');
+    } else {
+      lines.push('<div class="msg-text"><em>[no text' + ((rec.media && rec.media.length) ? '' : ' or media') + ']</em></div>');
+    }
+    if (rec.source_kind === 'book' && DOCS.length) {
+      var d = DOCS[rec.doc || 0] || DOCS[0];
+      lines.push('<div class="book-open">' + docLink(d, rec.page) + '</div>');
+    }
+    if (rec.poll) {
+      lines.push('<div class="msg-meta-line">Poll: ' + esc(JSON.stringify(rec.poll)) + '</div>');
+    }
+    (rec.media || []).forEach(function (m) {
+      if (m.type === 'photo' && m.relative_path) {
+        lines.push('<img src="' + attrEsc(m.relative_path) + '" loading="lazy" alt="photo" onclick="window.__nbLightbox(this.src)">');
+      } else if (m.relative_path) {
+        lines.push('<a class="media-link" href="' + attrEsc(m.relative_path) + '" target="_blank" rel="noopener">[' + esc(m.type || 'file') + '] ' + esc(m.filename || m.relative_path) + '</a>');
+      } else {
+        lines.push('<div class="msg-meta-line">[' + esc(m.type || 'media') + ' not exported: ' + esc(m.filename || '') + ']</div>');
+      }
+    });
+    (rec.media_text || []).forEach(function (t) {
+      if (t.kind === 'article') {
+        lines.push('<div class="msg-meta-line">Linked Telegraph longread, full text saved in the library (' + esc(t.file || '') +
+          '; original: <a href="' + attrEsc(t.url || '') + '" target="_blank" rel="noopener">' + esc(t.url || '') + '</a>):</div>' +
+          '<div class="msg-text media-text">' + esc(t.text) + '</div>');
+        return;
+      }
+      lines.push('<div class="msg-meta-line">Text transcribed from ' + esc(t.file || 'media') + ':</div><div class="msg-text media-text">' + esc(t.text) + '</div>');
+    });
+    if (rec.embedded_links && rec.embedded_links.length) {
+      lines.push('<div class="msg-meta-line">Links: ' + rec.embedded_links.map(function (l) {
+        return '<a href="' + attrEsc(l) + '" target="_blank" rel="noopener">' + esc(l) + '</a>';
+      }).join(', ') + '</div>');
+    }
+    var head = rec.source_kind === 'book'
+      ? '<span>#' + id + '</span> <strong>' + esc(rec.loc || '') + '</strong> <span>' + esc(rec.section || '') + '</span>'
+      : '<span>#' + id + '</span> <strong>' + esc(rec.author || rec.from_name || '') + '</strong> <span>' + esc(rec.date || '') + '</span>';
+    return (
+      '<div class="msg-card" data-mid="' + id + '">' +
+      '<div class="msg-card-head msg-card-toggle">' + head + '</div>' +
+      '<div class="msg-card-body">' + lines.join('') + '</div>' +
+      '</div>'
+    );
+  }
+
+  // Source-list cards ("Show all source messages", search jumps): the head folds/unfolds the body.
+  // Each head is wired exactly once (data-wired), so a click always toggles exactly once.
+  function wireMsgCards(container) {
+    container.querySelectorAll('.msg-card-head').forEach(function (head) {
+      if (head.dataset.wired) return;
+      head.dataset.wired = '1';
+      head.addEventListener('click', function () {
+        var card = head.parentElement;
+        if (card._chip) { closeInline(card._chip); return; }
+        card.classList.toggle('open');
+      });
+    });
+  }
+
+  // Inline citation cards: every chip owns its own card. First click opens the original message right
+  // under the chip's paragraph/list item; a second click on the same chip (or on the card's head / ×)
+  // removes the card and puts the page back where it was.
+  var contentEl = document.getElementById('content');
+  function blockFor(chip) {
+    var b = chip.closest('li, p, blockquote, td, th, h1, h2, h3, h4, h5, h6, .topic-card');
+    if (!b || !pageEl.contains(b)) {
+      b = chip;
+      while (b.parentElement && b.parentElement !== pageEl) b = b.parentElement;
+    }
+    return b;
+  }
+  function placeCard(chip, card) {
+    var b = blockFor(chip);
+    var tag = b.tagName;
+    if (tag === 'LI') {  // inside the item, before any nested list, so list numbering stays intact
+      var nested = null;
+      for (var i = 0; i < b.children.length; i++) {
+        if (/^(UL|OL)$/.test(b.children[i].tagName)) { nested = b.children[i]; break; }
+      }
+      if (nested) b.insertBefore(card, nested); else b.appendChild(card);
+    } else if (tag === 'TD' || tag === 'TH') {
+      b.appendChild(card);
+    } else {
+      // after the block, but after any cards other chips of the same block already opened
+      var after = b;
+      while (after.nextElementSibling && after.nextElementSibling.classList.contains('msg-card') && after.nextElementSibling._chip) {
+        after = after.nextElementSibling;
+      }
+      after.insertAdjacentElement('afterend', card);
+    }
+  }
+  function closeInline(chip) {
+    var card = chip._card;
+    if (!card) return;
+    card.remove();
+    chip._card = null;
+    chip.classList.remove('on');
+    // put the chip back exactly where it was on screen before the message was opened
+    if (chip._at != null) contentEl.scrollTop += chip.getBoundingClientRect().top - chip._at;
+  }
+  function openInline(chip) {
+    var mid = chip.dataset.mid;
+    var holder = document.createElement('div');
+    holder.innerHTML = renderMsgCard(mid);
+    var card = holder.firstChild;
+    card.classList.add('open', 'inline');
+    var head = card.querySelector('.msg-card-head');
+    if (head) head.insertAdjacentHTML('beforeend', '<span class="msg-close" title="Close">&times;</span>');
+    card._chip = chip;
+    chip._card = card;
+    chip._at = chip.getBoundingClientRect().top;
+    chip.classList.add('on');
+    placeCard(chip, card);
+    wireMsgCards(card);
+    var r = card.getBoundingClientRect(), c = contentEl.getBoundingClientRect();
+    if (r.bottom > c.bottom || r.top < c.top) card.scrollIntoView({ block: 'nearest' });
+  }
+  function wireChips(container) {
+    container.querySelectorAll('.chip[data-mid]').forEach(function (chip) {
+      if (chip.dataset.wired) return;
+      chip.dataset.wired = '1';
+      chip.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (chip._card && chip._card.isConnected) closeInline(chip);
+        else openInline(chip);
+      });
+    });
+  }
+
+  function wireNavLinks(container) {
+    container.querySelectorAll('.nav-link').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (a.dataset.topic) navigateTopic(a.dataset.topic);
+        else if (a.dataset.page) navigatePage(a.dataset.page);
+      });
+    });
+  }
+
+  function navigateTopic(path) {
+    var entry = topicIndex[path];
+    if (!entry) return;
+    var domain = entry.domain, topic = entry.topic;
+    setActiveLink('.topic-item a', 'data-topic', path);
+    setActiveLink('#page-nav a', 'data-page', null);
+    var html = [];
+    html.push('<div class="topic-header"><span class="domain-tag">' + esc(domain.domain) + '</span>' +
+      '<span>' + topic.count + ' ' + SRC.units + '</span><span>' + esc(SRC.kind === 'book' ? (topic.pages || '') : formatDateRange(topic.date_range)) + '</span>' +
+      (window.tgxNLM ? '<button class="tgx-nlm-btn" id="nlm-btn" title="NotebookLM file of this topic, plus every channel\'s files on the same area">NotebookLM</button>' : '') +
+      '</div>');
+    html.push('<h1>' + esc(topic.title) + '</h1>');
+    if (topic.summary || (topic.answers || []).length || (topic.frameworks || []).length || (topic.concepts || []).length) {
+      var card = '<div class="topic-card">';
+      if (topic.summary) card += '<p>' + esc(topic.summary) + '</p>';
+      if ((topic.answers || []).length) card += '<div class="tc-label">Answers</div><ul>' + topic.answers.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul>';
+      if ((topic.frameworks || []).length) card += '<div class="tc-label">Frameworks &amp; methods</div><ul>' + topic.frameworks.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('') + '</ul>';
+      if ((topic.concepts || []).length) card += '<div class="tc-label">Concepts — the same subject in every channel</div><p class="tc-concepts">' +
+        topic.concepts.map(function (c) { return '<a class="tc-concept" href="' + esc((DATA.root_rel || '.') + '/hub.html#concept=' + encodeURIComponent(c)) + '" title="Open the Knowledge Hub filtered to this concept across all channels">' + esc(c) + '</a>'; }).join(' ') +
+        ((topic.also_areas || []).length ? '<br><span class="tc-also">Also relevant to: ' + topic.also_areas.map(esc).join(', ') + '</span>' : '') + '</p>';
+      html.push(card + '</div>');
+    }
+    html.push(topic.html);
+    html.push('<button id="toggle-all-sources">Show all ' + topic.ids.length + ' source ' + SRC.units + '</button>');
+    html.push('<div id="all-sources"></div>');
+    pageEl.innerHTML = html.join('\n');
+    wireChips(pageEl);
+    wireNavLinks(pageEl);
+    var nlmBtn = document.getElementById('nlm-btn');
+    if (nlmBtn) nlmBtn.addEventListener('click', function () {
+      window.tgxNLM.open({ rootRel: DATA.root_rel, topicKey: DATA.kb_slug + '/' + path, title: topic.title,
+                           area: domain.area, kb: DATA.kb_slug });
+    });
+    var btn = document.getElementById('toggle-all-sources');
+    var allEl = document.getElementById('all-sources');
+    var shown = false;
+    btn.addEventListener('click', function () {
+      shown = !shown;
+      if (shown && !allEl.dataset.built) {
+        allEl.innerHTML = topic.ids.slice().sort(function (a, b) { return a - b; }).map(renderMsgCard).join('');
+        allEl.dataset.built = '1';
+        wireMsgCards(allEl);
+      }
+      allEl.style.display = shown ? 'block' : 'none';
+      btn.textContent = (shown ? 'Hide' : 'Show all ') + topic.ids.length + ' source ' + SRC.units;
+    });
+    contentEl.scrollTop = 0;
+    location.hash = 'topic/' + path;
+  }
+
+  function navigatePage(key) {
+    setActiveLink('#page-nav a', 'data-page', key);
+    setActiveLink('.topic-item a', 'data-topic', null);
+    pageEl.innerHTML = (key === 'files' ? bookFilesHtml(true) : '') + (pages[key] || '<p><em>Missing page.</em></p>');
+    wireChips(pageEl);
+    wireNavLinks(pageEl);
+    contentEl.scrollTop = 0;
+    location.hash = 'page/' + key;
+  }
+
+  // ---- search ----
+  var searchTimer = null;
+  searchEl.addEventListener('input', function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(runSearch, 120);
+  });
+
+  function runSearch() {
+    var q = searchEl.value.trim().toLowerCase();
+    if (!q) {
+      searchResultsEl.classList.add('hidden');
+      searchResultsEl.innerHTML = '';
+      document.querySelectorAll('.domain-node, .topic-item').forEach(function (el) {
+        el.classList.remove('hidden-by-search');
+      });
+      return;
+    }
+    // filter tree by topic title/scope
+    tree.forEach(function (domain) {
+      var domainMatch = domain.domain.toLowerCase().indexOf(q) !== -1;
+      var anyTopicVisible = false;
+      var domainNode = Array.prototype.filter.call(treeEl.children, function (n) {
+        return n.querySelector('.domain-title span:last-child').textContent === domain.domain;
+      })[0];
+      domain.topics.forEach(function (topic) {
+        var match = domainMatch || topic.title.toLowerCase().indexOf(q) !== -1 ||
+          topic.scope.toLowerCase().indexOf(q) !== -1;
+        var li = domainNode.querySelector('a[data-topic="' + topic.path + '"]').closest('li');
+        li.classList.toggle('hidden-by-search', !match);
+        if (match) anyTopicVisible = true;
+      });
+      domainNode.classList.toggle('hidden-by-search', !anyTopicVisible);
+    });
+
+    // full-text search across message text (cap results)
+    var results = [];
+    for (var id in messages) {
+      var rec = messages[id];
+      if (rec.type !== 'content') continue;
+      var full = (rec.text || '') + ' ' + (rec.media_text || []).map(function (t) { return t.text; }).join(' ');
+      if (!full.trim()) continue;
+      if (full.toLowerCase().indexOf(q) !== -1) {
+        rec = Object.assign({}, rec, { text: full });
+        results.push(rec);
+        if (results.length >= 40) break;
+      }
+    }
+    if (results.length) {
+      searchResultsEl.classList.remove('hidden');
+      searchResultsEl.innerHTML = results.map(function (rec) {
+        var idx = rec.text.toLowerCase().indexOf(q);
+        var start = Math.max(0, idx - 30);
+        var snippet = esc(rec.text.substring(start, start + 90).replace(/\n/g, ' '));
+        return '<div class="sr-item" data-mid="' + rec.id + '">' +
+          '<div>#' + rec.id + ' &mdash; …' + snippet + '…</div>' +
+          '<div class="sr-meta">' + (rec.source_kind === 'book' ? esc(rec.loc || '') + ' · ' + esc(rec.section || '') : esc(rec.date || '') + ' · ' + esc(rec.author || '')) + '</div>' +
+          '</div>';
+      }).join('');
+      searchResultsEl.querySelectorAll('.sr-item').forEach(function (item) {
+        item.addEventListener('click', function () { jumpToMessage(item.dataset.mid); });
+      });
+    } else {
+      searchResultsEl.classList.add('hidden');
+      searchResultsEl.innerHTML = '';
+    }
+  }
+
+  function findTopicForMessage(mid) {
+    var n = parseInt(mid, 10);
+    for (var i = 0; i < tree.length; i++) {
+      var topics = tree[i].topics;
+      for (var j = 0; j < topics.length; j++) {
+        if (topics[j].ids.indexOf(n) !== -1) return topics[j].path;
+      }
+    }
+    return null;
+  }
+
+  function jumpToMessage(mid) {
+    var path = findTopicForMessage(mid);
+    if (path) {
+      navigateTopic(path);
+      setTimeout(function () {
+        var btn = document.getElementById('toggle-all-sources');
+        if (btn) btn.click();
+        setTimeout(function () {
+          var card = pageEl.querySelector('.msg-card[data-mid="' + mid + '"]');
+          if (card) { card.classList.add('open'); card.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        }, 30);
+      }, 30);
+    } else {
+      pageEl.innerHTML = '<h1>Message #' + mid + '</h1>' + renderMsgCard(mid);
+      wireMsgCards(pageEl);
+      pageEl.querySelector('.msg-card').classList.add('open');
+    }
+  }
+
+  // ---- lightbox ----
+  var lightbox = document.createElement('div');
+  lightbox.className = 'lightbox';
+  lightbox.innerHTML = '<img>';
+  document.body.appendChild(lightbox);
+  lightbox.addEventListener('click', function () { lightbox.classList.remove('open'); });
+  window.__nbLightbox = function (src) {
+    lightbox.querySelector('img').src = src;
+    lightbox.classList.add('open');
+  };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+  function attrEsc(s) { return esc(s).replace(/"/g, '&quot;'); }
+
+  // ---- initial route ----
+  var hash = location.hash.replace(/^#/, '');
+  if (hash.indexOf('topic/') === 0) navigateTopic(hash.slice(6));
+  else if (hash.indexOf('page/') === 0) navigatePage(hash.slice(5));
+  else navigatePage('home');
+})();
+
+
+(function(){
+  var KEY='tgx-help-'+"library-why-self-control-seems-limited", URL="http://127.0.0.1:8765", REQ="https://coreference.notion.site/41d05961cce680c9a13dff2c1faba52a?pvs=105";
+  var help=document.getElementById('tgx-help'), tog=document.getElementById('tgx-toggle');
+  function set(open){help.classList.toggle('open',open);tog.setAttribute('aria-pressed',open?'true':'false');
+    try{localStorage.setItem(KEY,open?'1':'0')}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
+  set(saved===null?false:saved==='1');
+  tog.addEventListener('click',function(){set(!help.classList.contains('open'))});
+  var modal=document.getElementById('tgx-modal'), wait=document.getElementById('tgx-wait'), how=document.getElementById('tgx-how');
+  function ping(){var c=window.AbortController?new AbortController():null, t=c&&setTimeout(function(){c.abort()},1200);
+    return fetch(URL+'/api/ping',{mode:'cors',cache:'no-store',signal:c?c.signal:undefined}).then(function(r){clearTimeout(t);return r.ok}).catch(function(){clearTimeout(t);return false})}
+  function show(starting){wait.style.display=starting?'':'none';how.style.display=starting?'none':'';modal.classList.add('open')}
+  // Not running: ask the launcher app (tg-archivist://, installed by the Archivist on its first start) to start it.
+  // The launcher opens the panel itself once it answers; if nothing answers within ~12 s, show how to start it by hand.
+  function launch(){show(true);location.href='tg-archivist://start';var t0=Date.now();
+    (function poll(){ping().then(function(ok){if(ok){modal.classList.remove('open');return}
+      if(Date.now()-t0<12000)setTimeout(poll,500);else show(false)})})()}
+  function go(){var here=location.origin===URL; if(here){location.href='/#add';return}
+    var done=false, t=setTimeout(function(){if(!done){done=true;launch()}},1500);
+    ping().then(function(ok){if(done)return;done=true;clearTimeout(t);if(ok){window.open(URL+'/#add','_blank')}else{launch()}});}
+  // Published copy (no toolkit: tg-archivist/app/local.js did not load): the button invites requests for new sources.
+  var pub=!window.TGX_ARCHIVIST&&location.origin!==URL, add=document.getElementById('tgx-add'), req=document.getElementById('tgx-req');
+  if(pub&&add.classList.contains('tgx-btn')){add.innerHTML='＋ <span class="tgx-l">Request a channel</span>';
+    add.title='Suggest a Telegram channel or another source to be added to this library';add.href=REQ}
+  add.addEventListener('click',function(e){e.preventDefault();if(pub)req.classList.add('open');else go()});
+  document.getElementById('tgx-req-close').addEventListener('click',function(){req.classList.remove('open')});
+  req.addEventListener('click',function(e){if(e.target===req)req.classList.remove('open')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){req.classList.remove('open');modal.classList.remove('open')}});
+  document.getElementById('tgx-retry').addEventListener('click',function(){modal.classList.remove('open');go()});
+  document.getElementById('tgx-close').addEventListener('click',function(){modal.classList.remove('open')});
+})();
+
+</script>
+</body>
+</html>

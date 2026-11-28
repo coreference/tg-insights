@@ -1,0 +1,115 @@
+{
+ "channel": "The Asperger Love Guide",
+ "slug": "the-asperger-love-guide",
+ "kind": "book",
+ "files": [
+  {
+   "file": "as-and-relationships-reality.md",
+   "domain": "Asperger's syndrome and relationships: the reality",
+   "domain_slug": "as-and-relationships-reality",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Asperger's syndrome and relationships: the reality",
+   "topics": [
+    {
+     "slug": "love-possible-with-asperger",
+     "title": "Love is possible with Asperger's: myths, attraction science and the right to be different"
+    },
+    {
+     "slug": "as-traits-and-partner-management",
+     "title": "The AS characteristics table: how autistic traits affect a partner and how to manage each"
+    }
+   ],
+   "words": 7097
+  },
+  {
+   "file": "you-first-readiness.md",
+   "domain": "You first: readiness for a relationship",
+   "domain_slug": "you-first-readiness",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "You first: readiness for a relationship",
+   "topics": [
+    {
+     "slug": "accepting-as-and-self-esteem",
+     "title": "Accepting your AS, self-knowledge and building self-esteem"
+    },
+    {
+     "slug": "special-interests-baggage-appearance",
+     "title": "Special interests without monologues, emotional baggage and dating appearance"
+    }
+   ],
+   "words": 5372
+  },
+  {
+   "file": "seeking-and-dating.md",
+   "domain": "Seeking, finding and dating someone",
+   "domain_slug": "seeking-and-dating",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Seeking, finding and dating someone",
+   "topics": [
+    {
+     "slug": "disclosure-choosing-meeting",
+     "title": "Disclosing AS, choosing a partner and where to meet someone"
+    },
+    {
+     "slug": "first-dates-conversation-flirting",
+     "title": "The first dates: planning, conversation, flirting and safety"
+    },
+    {
+     "slug": "making-it-official-etiquette-sex",
+     "title": "Making it official, dating etiquette, sex and consent"
+    }
+   ],
+   "words": 7317
+  },
+  {
+   "file": "maintaining-and-long-term.md",
+   "domain": "Maintaining a relationship and the long term",
+   "domain_slug": "maintaining-and-long-term",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Maintaining a relationship and the long term",
+   "topics": [
+    {
+     "slug": "caring-quality-time-romance-touch",
+     "title": "Everyday caring: fun, quality time, romance and touch sensitivity"
+    },
+    {
+     "slug": "disagreements-communication-love-vs-lust",
+     "title": "Disagreements, communication, partnership and love vs lust"
+    },
+    {
+     "slug": "long-term-cohabiting-marriage",
+     "title": "The long term: shared goals, splitting up, co-habiting and marriage"
+    }
+   ],
+   "words": 5895
+  },
+  {
+   "file": "case-studies.md",
+   "domain": "Case studies: AS adults on love",
+   "domain_slug": "case-studies",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Case studies: AS adults on love",
+   "topics": [
+    {
+     "slug": "case-study-andrew",
+     "title": "Case study: Andrew, a young AS man seeking a first relationship"
+    },
+    {
+     "slug": "case-study-mand",
+     "title": "Case study: Mand, a married AS woman on reassurance, empathy and touch"
+    }
+   ],
+   "words": 4884
+  }
+ ]
+}

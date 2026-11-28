@@ -1,0 +1,759 @@
+{
+ "domains": [
+  {
+   "domain": "Autism, learning style and sexuality",
+   "slug": "autism-learning-style-and-sexuality",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Monotropism vs polytropism: the autistic single-attention learning style and relationships",
+     "slug": "monotropism-vs-polytropism",
+     "scope": "Murray's monotropic (single attention tunnel, literal, closed concepts, non-generalized learning) versus polytropic style, narrow vs wide beam attention, and why this shapes timing, romance and relating for autistic adults.",
+     "themes": [
+      "monotropism",
+      "learning styles"
+     ],
+     "also_areas": [
+      "Neuro- & Cognitive Science",
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "monotropism",
+      "neurodivergent-communication",
+      "neurodiverse-relationships",
+      "ableism",
+      "sex-education",
+      "neurodiversity"
+     ],
+     "ids": [
+      13,
+      14,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "count": 7
+    },
+    {
+     "title": "Autistic sexuality: puberty, developmental delay, sexual rights and monotropic love",
+     "slug": "autistic-sexuality-foundations",
+     "scope": "Sexuality as all of who we are; puberty on schedule but emotional maturity delayed; friendship as the base of socio-sexual skills; Croft's sexual rights; intellectual disability myths; Dinah Murray on autistic arousal, love and obsessive infatuation.",
+     "themes": [
+      "sexuality",
+      "development"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "sexuality-and-intimacy",
+      "sex-education",
+      "puberty-and-adolescence",
+      "romantic-love",
+      "monotropism",
+      "ableism"
+     ],
+     "ids": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "count": 11
+    }
+   ]
+  },
+  {
+   "domain": "Sex education for autistic people",
+   "slug": "sex-education-for-autistic-people",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Approaches to sex education: structured, concrete and matched to developmental age",
+     "slug": "approaches-to-autism-sex-education",
+     "scope": "Why sex education is needed despite negative literature (Gillberg, sterilization talk, Pukki), Havighurst's developmental tasks, addressing needs as they arise, and systematic, visual, individualized teaching in small steps.",
+     "themes": [
+      "sex education"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "sex-education",
+      "puberty-and-adolescence",
+      "rites-of-passage",
+      "ableism",
+      "sexuality-and-intimacy"
+     ],
+     "ids": [
+      7,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ],
+     "count": 7
+    },
+    {
+     "title": "TEACCH sex-education levels: discrimination training, hygiene, body parts and role-play",
+     "slug": "teacch-sex-education-levels",
+     "scope": "TEACCH's four levels (discriminative learning of when/where, personal hygiene, body parts and functions, full programme), who should teach, consent, same-sex affection and attachment, and role-play/observation for learning flirting.",
+     "themes": [
+      "sex education",
+      "teaching methods"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "sex-education",
+      "sexuality-and-intimacy",
+      "dating-and-courtship",
+      "sexual-orientation-gender-identity",
+      "attachment-theory"
+     ],
+     "ids": [
+      37,
+      38,
+      39,
+      40,
+      41
+     ],
+     "count": 5
+    }
+   ]
+  },
+  {
+   "domain": "Discovering relationships",
+   "slug": "discovering-relationships",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "What relationships are for: mutuality, responsibility and readiness",
+     "slug": "purpose-of-relationships-and-readiness",
+     "scope": "Questions about attraction, consent, risk and the right not to have a relationship; mutual support (the five Cs); sharing feelings; all-or-nothing attachment; self-questions to spot exploitation; family advice and friendship rules.",
+     "themes": [
+      "relationships"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "relationships-family",
+      "neurodiverse-relationships",
+      "boundaries",
+      "domestic-abuse",
+      "community-belonging",
+      "monotropism"
+     ],
+     "ids": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      49
+     ],
+     "count": 6
+    },
+    {
+     "title": "Dating, attraction, flirting and coping with rejection ('freeze framing')",
+     "slug": "dating-attraction-and-rejection",
+     "scope": "Dating tips and delaying gratification, attraction panic and checking mutuality, reading a smile, asking out, flirting practice, noisy venues vs personal ads, accepting a no, and letting go of frozen anger or fear after rejection.",
+     "themes": [
+      "dating",
+      "attraction"
+     ],
+     "also_areas": [
+      "Neurodiversity",
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "dating-and-courtship",
+      "romantic-love",
+      "rejection-sensitivity",
+      "emotional-regulation",
+      "diagnosis-disclosure",
+      "monotropism"
+     ],
+     "ids": [
+      48,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      61
+     ],
+     "count": 10
+    },
+    {
+     "title": "Consent, sexual desire, masturbation and the age of consent",
+     "slug": "consent-desire-and-age-of-consent",
+     "scope": "The right to say no, nervousness and alcohol impairing consent, desire as normal and private masturbation, readiness vs age, checking a partner's age discreetly and never sex with minors.",
+     "themes": [
+      "consent",
+      "sexuality"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "sexuality-and-intimacy",
+      "sex-education",
+      "boundaries",
+      "stress-and-anxiety"
+     ],
+     "ids": [
+      58,
+      59,
+      60
+     ],
+     "count": 3
+    }
+   ]
+  },
+  {
+   "domain": "Being in a partnership",
+   "slug": "being-in-a-partnership",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Love, expectations and reassurance in autistic partnerships",
+     "slug": "love-expectations-and-reassurance",
+     "scope": "Partnership norms and parents' worries, interdependence, monotropic couples' conflicts, love as an act of will, healthy vs overbearing expectations, differing reassurance needs, separation anxiety and time alone.",
+     "themes": [
+      "partnership"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "neurodiverse-relationships",
+      "romantic-love",
+      "monotropism",
+      "attachment-theory",
+      "couple-conflict-resolution",
+      "self-care"
+     ],
+     "ids": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      72,
+      73,
+      74
+     ],
+     "count": 8
+    },
+    {
+     "title": "Sensory issues, touch and sexual intimacy, including the legacy of sexual abuse",
+     "slug": "sensory-issues-and-sexual-intimacy",
+     "scope": "Touch-loving vs touch-overloaded partners and compromises, a case of childhood sexual abuse, slowing the pace, brush desensitization and firm touch, explaining sensory needs, unusual turn-ons, and the Sensory Profile discussion sheet.",
+     "themes": [
+      "intimacy",
+      "sensory"
+     ],
+     "also_areas": [
+      "Neurodiversity",
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "sensory-processing",
+      "sexuality-and-intimacy",
+      "sexual-abuse",
+      "neurodiverse-relationships",
+      "neurodivergent-communication"
+     ],
+     "ids": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      158,
+      165,
+      166
+     ],
+     "count": 8
+    },
+    {
+     "title": "When relationships end: divorce, separation and single parenting",
+     "slug": "divorce-and-single-parenting",
+     "scope": "Recognizing a dead relationship, the 'respectable divorce/funeral' metaphor, recovering autonomy after separation, and why single-parent families can thrive with support.",
+     "themes": [
+      "divorce"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "divorce-separation",
+      "relationships-family",
+      "grief-and-loss",
+      "self-esteem"
+     ],
+     "ids": [
+      75,
+      76,
+      77
+     ],
+     "count": 3
+    }
+   ]
+  },
+  {
+   "domain": "Sexual orientation and gender identity",
+   "slug": "sexual-orientation-and-gender-identity",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Being autistic and gay, bisexual or transgender",
+     "slug": "autistic-and-lgbt",
+     "scope": "Gender identity vs attraction, double standards and double-minority status, bisexual confusion and self-acceptance, the author's gender dysphoria, transgender suicide risk, monotropic cross-gender focus, and finding partners in accepting communities.",
+     "themes": [
+      "orientation",
+      "gender"
+     ],
+     "also_areas": [
+      "Neurodiversity",
+      "Society & Politics"
+     ],
+     "concepts": [
+      "sexual-orientation-gender-identity",
+      "stigma-and-acceptance",
+      "gender-expectations",
+      "suicide-and-self-harm",
+      "stress-and-anxiety",
+      "puberty-and-adolescence"
+     ],
+     "ids": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92
+     ],
+     "count": 12
+    },
+    {
+     "title": "Exploring orientation with the Kinsey Scale and Klein Sexual Orientation Grid",
+     "slug": "klein-sexual-orientation-grid",
+     "scope": "Ben Roe's worksheet: the Kinsey 0-6 scale and Klein Grid's seven variables rated for past, present and ideal, how to fill and interpret it, and orientation as fluid and multi-dimensional.",
+     "themes": [
+      "orientation",
+      "worksheet"
+     ],
+     "also_areas": [
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "sexual-orientation-gender-identity",
+      "self-reflection-tools",
+      "self-identity",
+      "sex-education"
+     ],
+     "ids": [
+      159,
+      160,
+      161,
+      162,
+      163
+     ],
+     "count": 5
+    }
+   ]
+  },
+  {
+   "domain": "Making it work and maintaining a safe place",
+   "slug": "making-it-work-and-safe-place",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Family baggage, relationship 'spring cleaning' and couple identity",
+     "slug": "family-baggage-and-couple-identity",
+     "scope": "How family-of-origin attitudes cause couple conflict, putting partner before in-laws, regular relational stock-taking and repair, respecting a partner's routines and tastes, and building an equal couple identity with roles by skill not gender.",
+     "themes": [
+      "family",
+      "couple identity"
+     ],
+     "also_areas": [],
+     "concepts": [
+      "relationships-family",
+      "couple-conflict-resolution",
+      "gender-expectations",
+      "boundaries",
+      "insistence-on-sameness"
+     ],
+     "ids": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+     ],
+     "count": 8
+    },
+    {
+     "title": "Building a safe place: self-worth, autonomy, accepting company and staying sane",
+     "slug": "building-a-safe-place",
+     "scope": "Self-worth that refuses abuse, checking gossip with the partner, autonomy for 'you, me and us', tolerating discomfort and getting outdoors, true friends vs people-pleasing, keeping your own identity and community, and balancing relationships, work and rest.",
+     "themes": [
+      "safe place",
+      "self-worth"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Balance & Life Philosophy"
+     ],
+     "concepts": [
+      "self-esteem",
+      "boundaries",
+      "self-identity",
+      "community-belonging",
+      "domestic-abuse",
+      "work-life-balance"
+     ],
+     "ids": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      111,
+      112,
+      113,
+      125,
+      126,
+      127
+     ],
+     "count": 13
+    },
+    {
+     "title": "Empathy, honesty and what to share with a partner",
+     "slug": "empathy-honesty-and-sharing",
+     "scope": "The empathy myth in ASD, empathy tied to attachment and intensified by monotropism, telling partners what is happening since nobody reads minds, tactful honesty, and when withholding is OK (the motive test).",
+     "themes": [
+      "empathy",
+      "honesty"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "empathy",
+      "double-empathy",
+      "attachment-theory",
+      "neurodiverse-relationships",
+      "monotropism",
+      "nonviolent-communication"
+     ],
+     "ids": [
+      9,
+      108,
+      109,
+      110,
+      111
+     ],
+     "count": 5
+    },
+    {
+     "title": "Communication and good arguments: processing time, 'I' statements and checking concepts",
+     "slug": "communication-and-good-arguments",
+     "scope": "Healthy disagreement, asking partners for processing time, the storm-navigation metaphor, avoiding hasty promises, 'I' statements instead of accusations, checking mismatched concepts and different stress responses, and forgiveness.",
+     "themes": [
+      "communication",
+      "conflict"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "couple-conflict-resolution",
+      "neurodivergent-communication",
+      "nonviolent-communication",
+      "neurodiverse-relationships",
+      "self-advocacy-accommodations"
+     ],
+     "ids": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+     ],
+     "count": 8
+    },
+    {
+     "title": "Letting go of the past: bad memories, the burning ritual and rebuilding",
+     "slug": "letting-go-of-the-past",
+     "scope": "Clearing emotional clutter one corner at a time, not feeding bad memories, reframing them, writing and burning past injustices, scars vs festering sores, turning loss into gain, and needing others to overcome depression.",
+     "themes": [
+      "past",
+      "healing"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "rumination",
+      "rituals",
+      "journaling",
+      "post-traumatic-growth",
+      "depression",
+      "emotional-regulation"
+     ],
+     "ids": [
+      121,
+      122,
+      123,
+      124
+     ],
+     "count": 4
+    },
+    {
+     "title": "Couple activities and autism worksheets for partners",
+     "slug": "couple-activities-and-worksheets",
+     "scope": "Fun shared activities and games (chess, alphabet lists, crossword, wordsearch) and the worksheets for partners on the autism continuum and monotropism's effects on cognition, language, socialization, trust and sexuality.",
+     "themes": [
+      "activities",
+      "worksheets"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "neurodiverse-relationships",
+      "hobbies-and-play",
+      "monotropism",
+      "self-reflection-tools",
+      "sexuality-and-intimacy"
+     ],
+     "ids": [
+      147,
+      148,
+      149,
+      150,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158
+     ],
+     "count": 10
+    }
+   ]
+  },
+  {
+   "domain": "Accepting and celebrating who I am",
+   "slug": "accepting-and-celebrating-who-i-am",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "The author's journey: misdiagnosis, coming out, medication and university accommodations",
+     "slug": "authors-journey-diagnosis-and-coming-out",
+     "scope": "Wendy Lawson's misdiagnosis before an adult Asperger's diagnosis, puberty and marriage, realizing she was gay, family and church reactions, psychiatric medication side effects, and university disability accommodations.",
+     "themes": [
+      "life story",
+      "diagnosis"
+     ],
+     "also_areas": [
+      "Psychiatry & Mental Health",
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "psychiatric-diagnosis",
+      "sexual-orientation-gender-identity",
+      "diagnosis-disclosure",
+      "psychiatric-medication",
+      "self-advocacy-accommodations",
+      "puberty-and-adolescence"
+     ],
+     "ids": [
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+     ],
+     "count": 11
+    },
+    {
+     "title": "Disclosure and self-acceptance: telling others about autism and sexuality",
+     "slug": "disclosure-and-self-acceptance",
+     "scope": "When and how to disclose an ASD diagnosis to a date or partner, coming out, oversharing vs discretion, writing to organise understanding, unmasking among autistic peers, self-acceptance as the base of confidence, and authenticity over conforming.",
+     "themes": [
+      "disclosure",
+      "self-acceptance"
+     ],
+     "also_areas": [
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "diagnosis-disclosure",
+      "masking-camouflaging",
+      "self-esteem",
+      "sexual-orientation-gender-identity",
+      "dating-and-courtship",
+      "self-identity"
+     ],
+     "ids": [
+      8,
+      51,
+      52,
+      131,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+     ],
+     "count": 10
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Cover page: title, author Wendy Lawson, foreword by Glenys Jones"
+  },
+  {
+   "id": 2,
+   "kind": "other",
+   "gist": "Half-title page with book title only"
+  },
+  {
+   "id": 3,
+   "kind": "other",
+   "gist": "List of the author's other books and related titles from the publisher"
+  },
+  {
+   "id": 4,
+   "kind": "other",
+   "gist": "Title page: Sex, Sexuality and the Autism Spectrum, Jessica Kingsley Publishers"
+  },
+  {
+   "id": 5,
+   "kind": "other",
+   "gist": "Copyright and cataloguing page (2005, ISBN, rights)"
+  },
+  {
+   "id": 6,
+   "kind": "other",
+   "gist": "Table of contents: nine chapters plus appendices on couple activities, worksheets, sexual orientation, sensory profile"
+  },
+  {
+   "id": 11,
+   "kind": "other",
+   "gist": "Acknowledgements: thanks to partner Beatrice, friends and colleagues, publisher"
+  },
+  {
+   "id": 78,
+   "kind": "other",
+   "gist": "Photo page: author as a child and mature student, with Beatrice in 1996 (captions only)"
+  },
+  {
+   "id": 79,
+   "kind": "other",
+   "gist": "Photo page: author's family pictures, 1984 and daughter's 2004 wedding (captions only)"
+  },
+  {
+   "id": 80,
+   "kind": "other",
+   "gist": "Photo page: family at wedding 2004, son Matthew before death in 1999, 2003 family (captions only)"
+  },
+  {
+   "id": 151,
+   "kind": "other",
+   "gist": "Crossword solution key (garbled letter layout)"
+  },
+  {
+   "id": 152,
+   "kind": "other",
+   "gist": "Wordsearch solution key (garbled letter layout)"
+  },
+  {
+   "id": 167,
+   "kind": "other",
+   "gist": "References list (AIHW to Newport and Newport)"
+  },
+  {
+   "id": 168,
+   "kind": "other",
+   "gist": "References list continued (Pukki to Schopler and Mesibov)"
+  },
+  {
+   "id": 169,
+   "kind": "other",
+   "gist": "Further reading and resources list (AASECT to Grandin)"
+  },
+  {
+   "id": 170,
+   "kind": "other",
+   "gist": "Further reading and resources list continued (Howlin to Wolfensberger)"
+  },
+  {
+   "id": 171,
+   "kind": "other",
+   "gist": "Subject index, abuse to information about body parts"
+  },
+  {
+   "id": 172,
+   "kind": "other",
+   "gist": "Subject index continued, cross-dressing to information"
+  },
+  {
+   "id": 173,
+   "kind": "other",
+   "gist": "Subject index entries, information processing to rebuilding relationships (page 173)"
+  },
+  {
+   "id": 174,
+   "kind": "other",
+   "gist": "Subject index entries, recreation to sexuality (page 174)"
+  },
+  {
+   "id": 175,
+   "kind": "other",
+   "gist": "Subject index (sharing to word searches) and author index (page 175)"
+  }
+ ]
+}

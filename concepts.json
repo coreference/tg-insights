@@ -144,6 +144,44 @@
    "aliases": []
   },
   {
+   "slug": "altruism-volunteering",
+   "label": "Altruism and volunteering",
+   "definition": "Helping others and volunteering, and their effects on the helper's happiness, health and social connection.",
+   "en": [
+    "volunteering",
+    "altruism",
+    "helping others",
+    "prosocial behavior",
+    "kindness"
+   ],
+   "ru": [
+    "волонтёрство",
+    "альтруизм",
+    "помощь другим",
+    "просоциальное поведение",
+    "доброта"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "animal-senses",
+   "label": "Animal senses and perception",
+   "definition": "How animals perceive light, color and other stimuli and use them to survive.",
+   "en": [
+    "animal vision",
+    "animal senses",
+    "bioluminescence",
+    "camouflage"
+   ],
+   "ru": [
+    "зрение животных",
+    "органы чувств животных",
+    "биолюминесценция",
+    "камуфляж"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "antisocial-personality-disorder",
    "label": "Antisocial personality disorder (ASPD)",
    "definition": "A personality disorder marked by persistent disregard for and violation of others' rights, impulsivity and lack of remorse, often confused with psychopathy and sociopathy.",
@@ -177,6 +215,25 @@
     "отсутствие воображения",
     "мысленные образы",
     "визуальное воображение"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "art-therapy",
+   "label": "Art and creative expression as therapy",
+   "definition": "Using drawing, painting and other creative work to express the inner self, regulate emotions and cope with distress.",
+   "en": [
+    "art therapy",
+    "creative expression",
+    "art as therapy",
+    "drawing for wellbeing",
+    "autistic art"
+   ],
+   "ru": [
+    "арт-терапия",
+    "творческое самовыражение",
+    "искусство как терапия",
+    "рисование"
    ],
    "aliases": []
   },
@@ -551,6 +608,45 @@
    "aliases": []
   },
   {
+   "slug": "cassandra-syndrome",
+   "label": "Cassandra syndrome (CADD)",
+   "definition": "Emotional deprivation and distress experienced by partners of autistic people when emotional reciprocity is missing and they are not believed.",
+   "en": [
+    "cassandra syndrome",
+    "cassandra affective deprivation disorder",
+    "cadd",
+    "cassandra phenomenon",
+    "affective deprivation"
+   ],
+   "ru": [
+    "синдром Кассандры",
+    "аффективная депривация",
+    "CADD",
+    "феномен Кассандры"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "character-strengths",
+   "label": "Character strengths (VIA)",
+   "definition": "Positive-psychology classification of 24 character strengths, measured by the VIA survey, and using one's top strengths in work and life.",
+   "en": [
+    "character strengths",
+    "via survey",
+    "via-is",
+    "signature strengths",
+    "strengths test"
+   ],
+   "ru": [
+    "сильные стороны характера",
+    "тест VIA",
+    "VIA-IS",
+    "личные сильные стороны",
+    "добродетели"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "chronic-illness",
    "label": "Chronic illness and invisible disability",
    "definition": "Living with long-term, often invisible physical conditions and the comorbidities that accompany them.",
@@ -605,6 +701,24 @@
    "aliases": []
   },
   {
+   "slug": "clinical-signs",
+   "label": "Clinical signs and physical diagnosis",
+   "definition": "Recognizing disease from visible bodily signs such as skin, tongue, eye and blood color.",
+   "en": [
+    "clinical signs",
+    "physical diagnosis",
+    "skin color diagnosis",
+    "eye signs"
+   ],
+   "ru": [
+    "клинические признаки",
+    "физикальная диагностика",
+    "цвет кожи",
+    "диагностика по глазам"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "cognitive-behavioral-therapy",
    "label": "Cognitive behavioral therapy (CBT)",
    "definition": "A structured therapy and skills-training approach that changes thoughts and behaviors, including CBT skills groups for adult ADHD.",
@@ -641,6 +755,26 @@
    "aliases": []
   },
   {
+   "slug": "cognitive-effort",
+   "label": "Cognitive effort and mental fatigue",
+   "definition": "The felt cost of sustained mental work, and the mental fatigue that signals its opportunity cost and pushes toward rest or more rewarding activities.",
+   "en": [
+    "cognitive effort",
+    "mental effort",
+    "mental fatigue",
+    "cost of effort",
+    "labor-leisure tradeoff"
+   ],
+   "ru": [
+    "когнитивное усилие",
+    "умственное усилие",
+    "умственная усталость",
+    "ментальная усталость",
+    "цена усилия"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "collective-trauma",
    "label": "Collective trauma",
    "definition": "How societies carry and reproduce trauma, and how to process it.",
@@ -655,6 +789,98 @@
     "избранная травма",
     "диссоциация",
     "пропаганда"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "color-harmony",
+   "label": "Color preference and harmony",
+   "definition": "What colors and color combinations people prefer and find harmonious, and the research behind it.",
+   "en": [
+    "color preference",
+    "color harmony",
+    "favorite color",
+    "color combinations"
+   ],
+   "ru": [
+    "цветовые предпочтения",
+    "цветовая гармония",
+    "любимый цвет",
+    "сочетания цветов"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "color-psychology",
+   "label": "Color psychology",
+   "definition": "The study of how colors affect mood, arousal, behavior, preferences and associations.",
+   "en": [
+    "color psychology",
+    "psychology of color",
+    "color and emotions",
+    "color effects"
+   ],
+   "ru": [
+    "психология цвета",
+    "цвет и эмоции",
+    "влияние цвета",
+    "цветовое восприятие"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "color-symbolism",
+   "label": "Color symbolism",
+   "definition": "The cultural, religious and traditional meanings attached to colors across history and societies.",
+   "en": [
+    "color symbolism",
+    "meaning of colors",
+    "sacred colors",
+    "color meanings"
+   ],
+   "ru": [
+    "символика цвета",
+    "значение цветов",
+    "сакральные цвета",
+    "символизм цвета"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "color-therapy",
+   "label": "Color therapy (chromotherapy)",
+   "definition": "The use of colored light or colored surroundings with the aim of healing or improving physical and mental states, and the evidence for and against it.",
+   "en": [
+    "color therapy",
+    "chromotherapy",
+    "chromopathy",
+    "colored light therapy"
+   ],
+   "ru": [
+    "цветотерапия",
+    "хромотерапия",
+    "лечение цветом",
+    "терапия цветным светом"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "color-vision",
+   "label": "Color vision and the eye",
+   "definition": "How the eye and brain see color, including rods and cones, color vision theories, color blindness and night vision.",
+   "en": [
+    "color vision",
+    "color blindness",
+    "rods and cones",
+    "night vision",
+    "dark adaptation"
+   ],
+   "ru": [
+    "цветовое зрение",
+    "дальтонизм",
+    "палочки и колбочки",
+    "ночное зрение",
+    "темновая адаптация"
    ],
    "aliases": []
   },
@@ -769,6 +995,47 @@
    "aliases": []
   },
   {
+   "slug": "couple-conflict-resolution",
+   "label": "Couple conflict resolution",
+   "definition": "Ways partners argue constructively and resolve disagreements without escalation, abuse or accumulated grievances.",
+   "en": [
+    "conflict resolution",
+    "couple arguments",
+    "fair fighting",
+    "rules for arguing",
+    "resolving conflict"
+   ],
+   "ru": [
+    "разрешение конфликтов",
+    "ссоры в паре",
+    "правила спора",
+    "конструктивная ссора"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "dating-and-courtship",
+   "label": "Dating and courtship",
+   "definition": "Finding, approaching and dating a potential romantic partner, from meeting places and first dates to flirting and making a relationship official.",
+   "en": [
+    "dating",
+    "first date",
+    "courtship",
+    "flirting",
+    "online dating",
+    "finding a partner"
+   ],
+   "ru": [
+    "знакомства",
+    "свидания",
+    "первое свидание",
+    "флирт",
+    "онлайн-знакомства",
+    "поиск партнёра"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "demand-avoidance-pda",
    "label": "Pathological demand avoidance (PDA)",
    "definition": "A proposed autism profile marked by anxiety-driven avoidance of everyday demands and a strong need for control.",
@@ -799,6 +1066,24 @@
     "депрессия",
     "сниженное настроение",
     "поддержка при депрессии"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "diagnosis-disclosure",
+   "label": "Disclosing a diagnosis",
+   "definition": "Deciding whether, when and how to tell partners, friends or employers about a diagnosis such as autism or ADHD.",
+   "en": [
+    "disclosure",
+    "disclosing autism",
+    "coming out as autistic",
+    "telling about diagnosis"
+   ],
+   "ru": [
+    "раскрытие диагноза",
+    "рассказать о диагнозе",
+    "каминг-аут аутизм",
+    "признаться в диагнозе"
    ],
    "aliases": []
   },
@@ -877,6 +1162,44 @@
     "кризисные навыки",
     "навык СТОП",
     "переживание кризиса"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "divorce-separation",
+   "label": "Divorce and separation",
+   "definition": "Ending a marriage or partnership, deciding when a relationship is over and recovering afterwards, including single parenting.",
+   "en": [
+    "divorce",
+    "separation",
+    "breakup",
+    "single parenting"
+   ],
+   "ru": [
+    "развод",
+    "расставание",
+    "разрыв отношений",
+    "родитель-одиночка"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "domestic-abuse",
+   "label": "Domestic and intimate partner abuse",
+   "definition": "Physical, verbal, emotional or controlling abuse within a couple or family, how to recognise it and set boundaries against it.",
+   "en": [
+    "domestic abuse",
+    "domestic violence",
+    "intimate partner violence",
+    "verbal abuse",
+    "emotional abuse"
+   ],
+   "ru": [
+    "домашнее насилие",
+    "абьюз в отношениях",
+    "вербальное насилие",
+    "эмоциональное насилие",
+    "партнёрское насилие"
    ],
    "aliases": []
   },
@@ -985,6 +1308,24 @@
     "дисплазия соединительной ткани",
     "ДСТ",
     "шкала Бейтона"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "eidetic-imagery",
+   "label": "Eidetic imagery and afterimages",
+   "definition": "Vivid, literally seen mental images and afterimages, their prevalence in childhood and links to personality.",
+   "en": [
+    "eidetic imagery",
+    "photographic memory",
+    "afterimage",
+    "eidetic memory"
+   ],
+   "ru": [
+    "эйдетические образы",
+    "эйдетическая память",
+    "фотографическая память",
+    "послеобраз"
    ],
    "aliases": []
   },
@@ -1156,6 +1497,26 @@
    "aliases": []
   },
   {
+   "slug": "environmental-health",
+   "label": "Environmental health: air and noise",
+   "definition": "How air pollution, noise and the home environment affect health, and practical ways to reduce exposure.",
+   "en": [
+    "air quality",
+    "air pollution",
+    "noise pollution",
+    "air purifier",
+    "environmental health"
+   ],
+   "ru": [
+    "качество воздуха",
+    "загрязнение воздуха",
+    "шумовое загрязнение",
+    "очиститель воздуха",
+    "экология"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "epigenetics",
    "label": "Epigenetics",
    "definition": "Heritable changes in gene activity without changes in DNA sequence, such as methylation.",
@@ -1168,6 +1529,26 @@
     "эпигенетика",
     "метилирование ДНК",
     "эпигенетическое наследование"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "esoteric-healing",
+   "label": "Esoteric and folk healing",
+   "definition": "Mystical, magical and folk healing beliefs such as auras, amulets, gem therapy and energy healing, and their critical evaluation.",
+   "en": [
+    "aura",
+    "amulets",
+    "gem therapy",
+    "energy healing",
+    "folk medicine"
+   ],
+   "ru": [
+    "аура",
+    "амулеты",
+    "лечение камнями",
+    "энергетическое целительство",
+    "народная медицина"
    ],
    "aliases": []
   },
@@ -1355,6 +1736,26 @@
    ]
   },
   {
+   "slug": "goal-setting",
+   "label": "Goal setting and prioritization",
+   "definition": "Defining achievable goals and choosing what to do first, using tools like vision boards and impact-effort matrices.",
+   "en": [
+    "goal setting",
+    "prioritization",
+    "vision board",
+    "priority matrix",
+    "goals"
+   ],
+   "ru": [
+    "постановка целей",
+    "приоритизация",
+    "доска визуализации",
+    "матрица приоритетов",
+    "цели"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "grief-and-loss",
    "label": "Grief and loss",
    "definition": "Emotional reactions to loss, the course of grief and prolonged grief disorder.",
@@ -1387,6 +1788,25 @@
     "эхо-камера",
     "информационный пузырь",
     "социальная идентичность"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "guided-visualization",
+   "label": "Guided visualization and imagery",
+   "definition": "Deliberately imagining scenes, light, colors or bodily sensations, usually following a script, to calm, heal or prepare for action.",
+   "en": [
+    "guided visualization",
+    "guided imagery",
+    "visualization exercise",
+    "mental imagery practice",
+    "mental rehearsal"
+   ],
+   "ru": [
+    "визуализация",
+    "управляемая визуализация",
+    "направленное воображение",
+    "мысленная репетиция"
    ],
    "aliases": []
   },
@@ -1443,6 +1863,26 @@
    "aliases": []
   },
   {
+   "slug": "healing-environments",
+   "label": "Healing and supportive environments",
+   "definition": "Designing the color, light and atmosphere of hospitals, schools, workplaces and homes to support well-being and performance.",
+   "en": [
+    "healing environment",
+    "interior color",
+    "environmental design",
+    "hospital design",
+    "color in interiors"
+   ],
+   "ru": [
+    "целительная среда",
+    "цвет в интерьере",
+    "дизайн среды",
+    "дизайн больниц",
+    "цвет помещений"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "health-coaching",
    "label": "Health coaching",
    "definition": "Coaching approach to health goals, client cases and experiments.",
@@ -1473,6 +1913,24 @@
     "система здравоохранения",
     "страховая медицина",
     "расходы на здравоохранение"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "history-of-medicine",
+   "label": "History of medicine",
+   "definition": "How medical theories and healing practices developed, from ancient and medieval physicians to modern science.",
+   "en": [
+    "history of medicine",
+    "ancient medicine",
+    "medieval medicine",
+    "alchemy"
+   ],
+   "ru": [
+    "история медицины",
+    "древняя медицина",
+    "средневековая медицина",
+    "алхимия"
    ],
    "aliases": []
   },
@@ -1545,6 +2003,24 @@
    "aliases": []
   },
   {
+   "slug": "income-and-wellbeing",
+   "label": "Income and well-being",
+   "definition": "The relationship between money, income level and life satisfaction, health and life expectancy.",
+   "en": [
+    "money and happiness",
+    "income and happiness",
+    "income and life expectancy",
+    "life satisfaction"
+   ],
+   "ru": [
+    "деньги и счастье",
+    "доход и счастье",
+    "доход и продолжительность жизни",
+    "удовлетворённость жизнью"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "inner-parts-ifs",
    "label": "Parts work (IFS)",
    "definition": "Working with inner parts and self-leadership, as in Internal Family Systems.",
@@ -1557,6 +2033,66 @@
     "внутренние части",
     "IFS",
     "самолидерство"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "insistence-on-sameness",
+   "label": "Routines and insistence on sameness",
+   "definition": "The strong need of many autistic people for predictable routines and unchanged arrangements, and the distress caused by change or surprise.",
+   "en": [
+    "insistence on sameness",
+    "rigid routines",
+    "need for routine",
+    "resistance to change",
+    "cognitive rigidity"
+   ],
+   "ru": [
+    "приверженность рутине",
+    "ригидные распорядки",
+    "потребность в предсказуемости",
+    "сопротивление изменениям",
+    "негибкость"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "interpersonal-conflict",
+   "label": "Handling everyday interpersonal conflict",
+   "definition": "Ways to meet everyday conflicts with peers, teachers, colleagues or family without escalation, by stepping aside, de-escalating and seeking a harmonious resolution.",
+   "en": [
+    "conflict resolution",
+    "handling conflict",
+    "de-escalation",
+    "conflict management",
+    "interpersonal conflict"
+   ],
+   "ru": [
+    "разрешение конфликтов",
+    "конфликты",
+    "деэскалация",
+    "управление конфликтами",
+    "межличностный конфликт"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "introversion-extraversion",
+   "label": "Introversion and extraversion",
+   "definition": "The personality dimension of outward versus inward orientation and how it shapes preferences and responses to stimulation.",
+   "en": [
+    "introversion",
+    "extraversion",
+    "introvert",
+    "extrovert",
+    "personality types"
+   ],
+   "ru": [
+    "интроверсия",
+    "экстраверсия",
+    "интроверт",
+    "экстраверт",
+    "типы личности"
    ],
    "aliases": []
   },
@@ -1577,6 +2113,26 @@
    "aliases": []
   },
   {
+   "slug": "journaling",
+   "label": "Journaling and expressive writing",
+   "definition": "Regular free or prompted writing (or art journaling) to process emotions, clear mental clutter and notice patterns.",
+   "en": [
+    "journaling",
+    "expressive writing",
+    "brain dump",
+    "journal prompts",
+    "morning pages"
+   ],
+   "ru": [
+    "ведение дневника",
+    "журналинг",
+    "экспрессивное письмо",
+    "выгрузка мыслей",
+    "дневник"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "large-language-models",
    "label": "Large language models",
    "definition": "Capabilities, limits and risks of ChatGPT-like AI systems, including hallucinations and bias.",
@@ -1593,6 +2149,26 @@
     "языковые модели",
     "галлюцинации ИИ",
     "генеративный ИИ"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "lighting-ergonomics",
+   "label": "Lighting and visual ergonomics",
+   "definition": "Designing illumination, brightness and surface color so people see comfortably and work efficiently without eyestrain or glare.",
+   "en": [
+    "lighting design",
+    "eyestrain",
+    "glare",
+    "visual ergonomics",
+    "workplace lighting"
+   ],
+   "ru": [
+    "освещение",
+    "зрительное утомление",
+    "блики",
+    "эргономика освещения",
+    "освещение рабочего места"
    ],
    "aliases": []
   },
@@ -1628,6 +2204,25 @@
     "любящая доброта",
     "практика сострадания",
     "четыре безмерных"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "martial-arts",
+   "label": "Martial arts as mind-body practice",
+   "definition": "Martial arts such as aikido used to train calm, grounding, discipline and handling conflict, not only fighting.",
+   "en": [
+    "martial arts",
+    "aikido",
+    "karate",
+    "warrior training",
+    "dojo"
+   ],
+   "ru": [
+    "боевые искусства",
+    "айкидо",
+    "карате",
+    "додзё"
    ],
    "aliases": []
   },
@@ -1820,6 +2415,25 @@
    "aliases": []
   },
   {
+   "slug": "mentoring",
+   "label": "Mentoring",
+   "definition": "Guiding a younger or less experienced person through a trusting, modeling relationship that builds skills, confidence and responsibility.",
+   "en": [
+    "mentoring",
+    "mentor",
+    "mentorship",
+    "youth mentoring",
+    "role model"
+   ],
+   "ru": [
+    "наставничество",
+    "наставник",
+    "менторство",
+    "ролевая модель"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "metabolic-health",
    "label": "Metabolic health",
    "definition": "Healthy glucose, insulin and mitochondrial function underlying steady energy.",
@@ -1866,6 +2480,25 @@
     "бюджет",
     "импульсивные траты",
     "накопления"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "monotropism",
+   "label": "Monotropism",
+   "definition": "The theory (Murray, Lesser, Lawson) that autistic attention tends to focus intensely on few interests at a time, unlike the broadly distributed polytropic attention of most people.",
+   "en": [
+    "monotropism",
+    "monotropic",
+    "attention tunnel",
+    "single attention",
+    "polytropism"
+   ],
+   "ru": [
+    "монотропизм",
+    "монотропное внимание",
+    "туннель внимания",
+    "политропизм"
    ],
    "aliases": []
   },
@@ -1940,6 +2573,25 @@
     "small talk",
     "эхолалия",
     "общение при СДВГ"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "neurodiverse-relationships",
+   "label": "Neurodiverse couples and relationships",
+   "definition": "Romantic partnerships where one or both partners are autistic or otherwise neurodivergent, and the specific challenges and strategies of mixed-neurotype couples.",
+   "en": [
+    "neurodiverse couple",
+    "neurodiverse relationship",
+    "asperger partner",
+    "autistic partner",
+    "mixed-neurotype couple"
+   ],
+   "ru": [
+    "нейроразнообразная пара",
+    "партнёр с аспергером",
+    "отношения с аутичным партнёром",
+    "смешанная пара по нейротипу"
    ],
    "aliases": []
   },
@@ -2108,6 +2760,44 @@
    "aliases": []
   },
   {
+   "slug": "photoperiodism",
+   "label": "Photoperiodism and light cycles",
+   "definition": "How day length and light exposure regulate growth, flowering, breeding, fur change and migration in plants and animals.",
+   "en": [
+    "photoperiodism",
+    "day length",
+    "light cycle",
+    "photoperiod"
+   ],
+   "ru": [
+    "фотопериодизм",
+    "длина светового дня",
+    "световой цикл",
+    "фотопериод"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "phototherapy",
+   "label": "Light and radiant-energy therapy",
+   "definition": "Medical and biological uses and hazards of sunlight, ultraviolet, infrared, visible light and other radiation, from heliotherapy to radiotherapy.",
+   "en": [
+    "phototherapy",
+    "light therapy",
+    "heliotherapy",
+    "ultraviolet therapy",
+    "radiotherapy"
+   ],
+   "ru": [
+    "фототерапия",
+    "светолечение",
+    "гелиотерапия",
+    "ультрафиолет",
+    "лучевая терапия"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "physical-activity",
    "label": "Everyday physical activity",
    "definition": "How much and what kind of movement supports health and is sustainable.",
@@ -2158,6 +2848,24 @@
     "ПТР",
     "рост после травмы",
     "адаптивное совладание"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "preventive-health-screening",
+   "label": "Preventive check-ups and screening",
+   "definition": "Regular medical screening of people without complaints to detect cardiovascular, cancer, metabolic and other risks early.",
+   "en": [
+    "check-up",
+    "preventive screening",
+    "health screening",
+    "preventive medicine"
+   ],
+   "ru": [
+    "чекап",
+    "диспансеризация",
+    "профилактический осмотр",
+    "скрининг"
    ],
    "aliases": []
   },
@@ -2240,6 +2948,22 @@
    "aliases": []
   },
   {
+   "slug": "psychosomatic-medicine",
+   "label": "Psychosomatic medicine",
+   "definition": "The study of how mental and emotional states influence bodily health and illness.",
+   "en": [
+    "psychosomatic medicine",
+    "mind-body medicine",
+    "psychosomatics"
+   ],
+   "ru": [
+    "психосоматическая медицина",
+    "психосоматика",
+    "связь тела и психики"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "psychotherapy",
    "label": "Psychotherapy methods and results",
    "definition": "How therapy works, choosing a method and getting results.",
@@ -2254,6 +2978,42 @@
     "методы терапии",
     "IFS",
     "терапевтический альянс"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "puberty-and-adolescence",
+   "label": "Puberty and adolescence",
+   "definition": "The bodily, emotional and social changes of puberty and the teenage years, and how young people cope with them.",
+   "en": [
+    "puberty",
+    "adolescence",
+    "teenagers",
+    "sexual maturation"
+   ],
+   "ru": [
+    "пубертат",
+    "половое созревание",
+    "подростковый возраст",
+    "подростки"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "quality-of-life",
+   "label": "Quality of life",
+   "definition": "A person's overall well-being across physical, psychological, social, environmental and spiritual domains, measured by objective indicators and subjective ratings such as the WHOQOL.",
+   "en": [
+    "quality of life",
+    "whoqol",
+    "life quality",
+    "quality of life assessment"
+   ],
+   "ru": [
+    "качество жизни",
+    "оценка качества жизни",
+    "опросник ВОЗ качества жизни",
+    "уровень жизни"
    ],
    "aliases": []
   },
@@ -2341,6 +3101,62 @@
     "отдых",
     "восстановление",
     "как отдыхать"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "rites-of-passage",
+   "label": "Rites of passage and coming of age",
+   "definition": "Ceremonies and initiations that mark the transition from childhood to adulthood and bring new responsibility.",
+   "en": [
+    "rites of passage",
+    "coming of age",
+    "initiation",
+    "coming-of-age ceremony"
+   ],
+   "ru": [
+    "обряд перехода",
+    "инициация",
+    "взросление",
+    "обряд совершеннолетия"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "rituals",
+   "label": "Rituals",
+   "definition": "Repeated, meaningful actions that help regulate emotions, structure work and strengthen social bonds.",
+   "en": [
+    "rituals",
+    "personal rituals",
+    "family rituals",
+    "routines"
+   ],
+   "ru": [
+    "ритуалы",
+    "личные ритуалы",
+    "семейные ритуалы",
+    "традиции"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "romantic-love",
+   "label": "Romantic love and attraction",
+   "definition": "What romantic attraction and love are, how they differ from lust and infatuation, and the stages love goes through.",
+   "en": [
+    "romantic love",
+    "attraction",
+    "love vs lust",
+    "infatuation",
+    "falling in love"
+   ],
+   "ru": [
+    "романтическая любовь",
+    "влечение",
+    "любовь и страсть",
+    "влюблённость",
+    "влюбиться"
    ],
    "aliases": []
   },
@@ -2590,6 +3406,84 @@
    "aliases": []
   },
   {
+   "slug": "sex-education",
+   "label": "Sex education",
+   "definition": "Teaching about bodies, puberty, hygiene, consent, relationships and sexual behaviour, adapted to a learner's developmental level.",
+   "en": [
+    "sex education",
+    "sexuality education",
+    "relationships education",
+    "puberty education"
+   ],
+   "ru": [
+    "сексуальное просвещение",
+    "половое воспитание",
+    "сексуальное образование",
+    "половое просвещение"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "sexual-abuse",
+   "label": "Sexual abuse and its aftermath",
+   "definition": "Sexual abuse, including childhood sexual abuse, and its long-term effects on sexuality, intimacy and self-worth.",
+   "en": [
+    "sexual abuse",
+    "childhood sexual abuse",
+    "sexual trauma",
+    "abuse survivor"
+   ],
+   "ru": [
+    "сексуальное насилие",
+    "сексуальное насилие в детстве",
+    "сексуальная травма",
+    "пережившие насилие"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "sexual-orientation-gender-identity",
+   "label": "Sexual orientation and gender identity",
+   "definition": "Who a person is attracted to and the gender they experience themselves to be, including gay, bisexual and transgender identities and coming out.",
+   "en": [
+    "sexual orientation",
+    "gender identity",
+    "lgbt",
+    "coming out",
+    "bisexuality",
+    "transgender"
+   ],
+   "ru": [
+    "сексуальная ориентация",
+    "гендерная идентичность",
+    "ЛГБТ",
+    "каминг-аут",
+    "бисексуальность",
+    "трансгендерность"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "sexuality-and-intimacy",
+   "label": "Sexuality and intimacy",
+   "definition": "Sexual and physical intimacy in relationships, including consent, contraception, touch preferences and non-sexual closeness.",
+   "en": [
+    "sex",
+    "intimacy",
+    "consent",
+    "physical affection",
+    "sexuality"
+   ],
+   "ru": [
+    "секс",
+    "близость",
+    "согласие",
+    "физическая близость",
+    "сексуальность"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "shame",
    "label": "Shame",
    "definition": "How shame works and blocks self-care and change.",
@@ -2636,6 +3530,24 @@
     "sleep-deprivation",
     "sleep-debt-insomnia"
    ]
+  },
+  {
+   "slug": "smoking-cessation",
+   "label": "Quitting smoking",
+   "definition": "Stopping tobacco and nicotine use and the health and lifespan gains it brings.",
+   "en": [
+    "quit smoking",
+    "smoking cessation",
+    "tobacco",
+    "nicotine"
+   ],
+   "ru": [
+    "отказ от курения",
+    "бросить курить",
+    "курение",
+    "никотин"
+   ],
+   "aliases": []
   },
   {
    "slug": "social-change-activism",
@@ -2744,6 +3656,26 @@
    "aliases": []
   },
   {
+   "slug": "strength-and-balance-training",
+   "label": "Strength and balance training",
+   "definition": "Resistance exercise and balance practice that preserve muscle strength, grip and stability and reduce the risk of falls with age.",
+   "en": [
+    "strength training",
+    "resistance training",
+    "balance training",
+    "grip strength",
+    "fall prevention"
+   ],
+   "ru": [
+    "силовые тренировки",
+    "тренировка баланса",
+    "сила хвата",
+    "профилактика падений",
+    "равновесие"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "stress-and-anxiety",
    "label": "Stress and anxiety",
    "definition": "Causes of stress and anxiety and ways of coping.",
@@ -2756,6 +3688,24 @@
     "стресс",
     "тревога",
     "тревожность"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "stress-cycle-completion",
+   "label": "Completing the stress cycle",
+   "definition": "Discharging the body's stress response after a stressor through movement, breathing, crying, laughter, touch or creativity so the nervous system returns to safety.",
+   "en": [
+    "stress cycle",
+    "completing the stress cycle",
+    "stress response cycle",
+    "discharge stress"
+   ],
+   "ru": [
+    "цикл стресса",
+    "завершение цикла стресса",
+    "закрыть цикл стресса",
+    "разрядка стресса"
    ],
    "aliases": []
   },
@@ -2811,6 +3761,25 @@
     "БАДы",
     "витамины",
     "добавки"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "systemizing",
+   "label": "Systemizing and empathizing-systemizing theory",
+   "definition": "The drive to analyse and build rule-based systems (input-operation-output), proposed by Baron-Cohen's empathizing-systemizing theory as superior in autism.",
+   "en": [
+    "systemizing",
+    "empathizing-systemizing theory",
+    "e-s theory",
+    "hyper-systemizing",
+    "systemising"
+   ],
+   "ru": [
+    "систематизация",
+    "теория эмпатии-систематизации",
+    "систематизирование",
+    "гиперсистематизация"
    ],
    "aliases": []
   },
@@ -2934,6 +3903,24 @@
    "aliases": []
   },
   {
+   "slug": "weak-central-coherence",
+   "label": "Weak central coherence",
+   "definition": "The cognitive theory that autistic people process local detail at the expense of global meaning or gestalt.",
+   "en": [
+    "weak central coherence",
+    "central coherence",
+    "local processing",
+    "detail-focused processing"
+   ],
+   "ru": [
+    "слабая центральная когерентность",
+    "центральная когерентность",
+    "локальная обработка",
+    "фокус на деталях"
+   ],
+   "aliases": []
+  },
+  {
    "slug": "weight-and-genetics",
    "label": "Weight and genetics",
    "definition": "Why weight is not a simple health marker and how genetics and dieting affect it.",
@@ -3052,6 +4039,24 @@
     "теория самодетерминации",
     "найм",
     "рынок талантов"
+   ],
+   "aliases": []
+  },
+  {
+   "slug": "workplace-safety",
+   "label": "Workplace safety",
+   "definition": "Preventing accidents and injuries at work through hazard marking, environment design and safety codes.",
+   "en": [
+    "workplace safety",
+    "safety color code",
+    "accident prevention",
+    "hazard marking"
+   ],
+   "ru": [
+    "безопасность труда",
+    "цветовая маркировка безопасности",
+    "профилактика несчастных случаев",
+    "маркировка опасностей"
    ],
    "aliases": []
   }

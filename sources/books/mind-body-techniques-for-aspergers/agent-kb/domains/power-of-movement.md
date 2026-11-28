@@ -1,0 +1,20 @@
+# The power of movement: walking and aikido — routing table (Mind/Body Techniques for Asperger's Syndrome)
+
+Pick every topic whose *Answers* or *Frameworks* match the request, then read its reference file in full.
+
+## Moving as one piece: vision–intention–planning strategy and the proper walking exercise
+- File: `../references/power-of-movement--moving-as-one-piece-walking.md` · 15 passages · pp. 112–126
+- Light version (NotebookLM study text, whole domain part): `notebooklm/power-of-movement.md` in the book folder
+- Ron Rubio's three-step mentoring strategy for teaching movement (vision, intention, planning), his mantra "Movement disrupts stagnation", the martial-arts idea of "moving as one piece", his catalogue of walking types (general, social/strutting and ASD-specific), and the complete 26-step scripted Pathfinder proper-walking exercise ending in grounded heel–ball–toe walking.
+- Answers: How should a mentor or parent plan the teaching of a new movement to someone with Asperger's? · What are the three steps of Ron Rubio's mentoring strategy for movement? · What does "Movement disrupts stagnation" mean and why does the author repeat it? · What does "moving as one piece" mean and where does the idea come from? · What typical walking patterns does the author observe in people in general and in people with ASD? · Why can stylized "strut" walking be a problem? · How do I run the Pathfinder proper walking exercise step by step with a group? · What are the points of alignment used before walking? · What is heel–ball–toe walking and why does it protect the ankles and back? · What changes do parents notice when their AS sons gain proficiency in movement?
+- Frameworks: Three-step mentoring strategy for movement (vision, intention, planning) · Pathfinder affirmation "Movement disrupts stagnation" · Moving as one piece · Basic walking behaviors (four types) · ASD walking types (three types) · Points of alignment (review checklist) · Proper walking exercise (26 scripted steps) · Aikido opening strategy: off the line of fire, blend, harmonious resolution
+- Concepts (cross-channel tags): dyspraxia, embodiment, physical-activity, executive-function, martial-arts · also relevant to areas: Neurodiversity
+
+## Aikido's irimi, tenkan and kaiten: getting off the line of fire in daily conflicts
+- File: `../references/power-of-movement--aikido-line-of-fire-conflict.md` · 17 passages · pp. 126–142
+- Light version (NotebookLM study text, whole domain part): `notebooklm/power-of-movement.md` in the book folder
+- How Ron Rubio uses the three basic aikido movements — irimi (enter), tenkan (turn) and kaiten (pivot) — and the sword-based idea of the "line of fire" to teach mentees with Asperger's syndrome to step out of, blend with and harmoniously resolve daily conflicts, with the full instructor's script for each movement and the closing role-play discussion.
+- Answers: What is the "line of fire" in aikido and how does it relate to everyday conflicts? · What are the three basic aikido movements and how do they differ? · How do I teach irimi step by step to a group of students? · How is tenkan performed and how does it differ from kaiten? · What is the difference between sliding and stepping in aikido footwork? · Why use a shinai or wooden sword when teaching moving off the line of fire? · How can aikido movement be turned into a conflict-resolution lesson with role play? · What daily challenges does the author treat as "attacks" to be blended with? · How should one walk heel–ball–toes and why?
+- Frameworks: Three-part aikido strategy against an attack (move off the line, blend, resolve harmoniously) · Irimi ("to enter") exercise — 13 steps · Tenkan ("to turn") exercise — 10 steps · Kaiten ("to pivot") exercise — 13 steps · Shinai / bokken line-of-fire drill · Closing conflict-resolution discussion and role play (blending vs clashing) · Heel–ball–toes walking (closing steps of the walking exercise)
+- Concepts (cross-channel tags): martial-arts, interpersonal-conflict, embodiment, emotional-regulation · also relevant to areas: Mind & Emotions, Relationships & Family
+

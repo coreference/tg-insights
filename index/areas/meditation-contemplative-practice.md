@@ -183,3 +183,23 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - How boredom feels and works in ADHD and autism (more frequent, longer, painful; agitated vs apathetic boredom), how to make boring tasks bearable through acceptance and gamification, and what research and practice say about mindfulness for ADHD, including six concrete adaptations of mindfulness practice for ADHD.
 - Concepts: `boredom`, `focus-attention`, `meditation-mindfulness`, `procrastination`, `motivation`
 
+### Misogi breathing: clearing the slate for transitions and after meltdowns  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/misogi-clearing-breath.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's misogi ("purification") breathing, which he calls "clearing the slate" or "emptying the cup": what it is for (pausing before transitions, coming down from meltdowns, letting go of anchors left by past failures), why the emptied space has to be filled with positive mentoring, the white-light visualization, the kinesthetic version for clients who cannot visualize, and the full 12-step misogi-with-movement script with its figure cues.
+- Concepts: `somatic-regulation`, `meltdowns-shutdowns`, `guided-visualization`, `insistence-on-sameness`, `aphantasia`
+
+### Taming the 'chattering mind': mindfulness and clearing the mind space  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/chattering-mind-mindfulness.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's account of the "chattering mind" (unchecked inner dialogue drawn from memories and fantasies), why it pulls ASD/AS students out of the present and into fixation on past failure, how memories are triggered by sensory cues, and the full seven-step "Clearing the mind space" white-light visualization with the teaching mantra "You control your mind".
+- Concepts: `meditation-mindfulness`, `rumination`, `guided-visualization`, `neurodiversity`
+
+### 'Clear vase' visualization for a fragmented self-image and trauma  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/clear-vase-visualization.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's three-step foundation (focus on the breath → clear the mind → accomplish what you want), his holistic view of the client as a whole person, and the complete 25-step "Clear vase" body misogi script, a guided visualization in which a transparent body-shaped vase is filled with a healing colored liquid to counter the fragmented self-image left by injury, surgery, abuse, bullying-related trauma and ASD.
+- Concepts: `guided-visualization`, `self-identity`, `trauma-and-nervous-system`, `embodiment`, `self-esteem`
+
+### Relaxation techniques: deep breathing, PMR, visualization and guided meditation  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/relaxation-breathing-pmr-visualization.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Four calming practices the toolkit offers for autistic burnout. They are 4-count-in / 6-count-out diaphragmatic breathing, progressive muscle relaxation from the feet up, a five-senses visualization of a calm place that ends with grounding, and guided meditations against rumination. The file gives what each one does, the full steps, and the meditations and sources the book names.
+- Concepts: `somatic-regulation`, `meditation-mindfulness`, `rumination`, `stress-and-anxiety`, `autistic-burnout`
+

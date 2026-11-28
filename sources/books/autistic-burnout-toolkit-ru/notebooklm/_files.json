@@ -1,0 +1,139 @@
+{
+ "channel": "Аутичное выгорание: инструменты",
+ "slug": "autistic-burnout-toolkit-ru",
+ "kind": "book",
+ "files": [
+  {
+   "file": "self-care-and-calming.md",
+   "domain": "Self-care and calming the nervous system in autistic burnout",
+   "domain_slug": "self-care-and-calming",
+   "area": "Rest & Burnout",
+   "part": 1,
+   "parts": 1,
+   "title": "Self-care and calming the nervous system in autistic burnout",
+   "topics": [
+    {
+     "slug": "autistic-burnout-recap-and-toolkit-use",
+     "title": "Autistic burnout recap and how to use the toolkit"
+    },
+    {
+     "slug": "burnout-affirmation-cards",
+     "title": "Affirmation cards for burnout recovery"
+    },
+    {
+     "slug": "relaxation-breathing-pmr-visualization",
+     "title": "Relaxation techniques: deep breathing, PMR, visualization and guided meditation"
+    },
+    {
+     "slug": "completing-the-stress-cycle",
+     "title": "Completing the stress cycle and nervous system resets"
+    },
+    {
+     "slug": "sensory-sleep-and-cognitive-shuffling",
+     "title": "Sensory-friendly sleep and cognitive shuffling"
+    }
+   ],
+   "words": 7481
+  },
+  {
+   "file": "sensory-needs-and-energy.md",
+   "domain": "Sensory needs and energy",
+   "domain_slug": "sensory-needs-and-energy",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Sensory needs and energy",
+   "topics": [
+    {
+     "slug": "sensory-triggers-and-soothing-stimuli",
+     "title": "Discovering sensory triggers and soothing stimuli"
+    },
+    {
+     "slug": "sensory-kit-safe-foods-playlists",
+     "title": "Sensory comfort tools: self-soothing kit, safe foods and comfort playlists"
+    },
+    {
+     "slug": "energy-sparks-and-drains",
+     "title": "Energy sparks and energy drains"
+    }
+   ],
+   "words": 5763
+  },
+  {
+   "file": "emotional-awareness-tools.md",
+   "domain": "Emotional awareness tools",
+   "domain_slug": "emotional-awareness-tools",
+   "area": "Mind & Emotions",
+   "part": 1,
+   "parts": 1,
+   "title": "Emotional awareness tools",
+   "topics": [
+    {
+     "slug": "emotion-wheel-and-matrix",
+     "title": "Naming emotions: emotion wheel and emotion matrix"
+    },
+    {
+     "slug": "journaling-and-burnout-metaphors",
+     "title": "Journaling prompts and burnout metaphors"
+    },
+    {
+     "slug": "mood-mandala-and-habit-trackers",
+     "title": "Mood mandala and habit trackers"
+    }
+   ],
+   "words": 3432
+  },
+  {
+   "file": "recovery-planning.md",
+   "domain": "Recovery planning",
+   "domain_slug": "recovery-planning",
+   "area": "Rest & Burnout",
+   "part": 1,
+   "parts": 1,
+   "title": "Recovery planning",
+   "topics": [
+    {
+     "slug": "recovery-declaration-vision-goals",
+     "title": "Energy Recovery Declaration, vision board and recovery goals"
+    },
+    {
+     "slug": "boundaries-in-burnout",
+     "title": "Knowing and holding boundaries in burnout"
+    },
+    {
+     "slug": "gradual-return-to-activity-pacing",
+     "title": "Gradual return to activity: pace yourself plan"
+    },
+    {
+     "slug": "thought-dump-technique",
+     "title": "Thought dump technique"
+    }
+   ],
+   "words": 5576
+  },
+  {
+   "file": "self-advocacy.md",
+   "domain": "Self-advocacy",
+   "domain_slug": "self-advocacy",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Self-advocacy",
+   "topics": [
+    {
+     "slug": "self-advocacy-equation-disclosure",
+     "title": "Self-advocacy equation and the self-disclosure thermometer"
+    },
+    {
+     "slug": "self-advocacy-script-library",
+     "title": "Self-advocacy script library for everyday situations"
+    },
+    {
+     "slug": "accommodation-requests-and-resources",
+     "title": "Requesting accommodations at work and school, and autistic support networks"
+    }
+   ],
+   "words": 5180
+  }
+ ]
+}

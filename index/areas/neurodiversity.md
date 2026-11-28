@@ -45,6 +45,22 @@ Cross-channel domain index: every knowledge base's topics on this subject. Open 
 - `sources/tg-channels/autizm-i-sdvg-v-opyte-i-knizhkah/notebooklm/understanding-diagnosing-neurodivergence-3.md` — Аутизм и СДВГ в опыте и книжках · Understanding and diagnosing neurodivergence (part 3 of 3) (~3,947 words): Research on autism and ADHD: brain, genetics, diagnosis trends and reading
 - `sources/books/nd-friendly-dbt-workbook/notebooklm/nd-dbt-everyday-wellbeing.md` — The Neurodivergent Friendly Workbook of DBT Skills · Neurodivergent-friendly DBT and everyday well-being (~3,522 words): DBT adapted for neurodivergent people: how the workbook works and choosing a skill by emotional intensity; Self-care, a guide to my needs and the support and accommodations wheel; Affirmations for neurodivergent people and for rejection sensitive dysphoria (RSD)
 - `sources/books/nd-friendly-dbt-workbook/notebooklm/nd-sensory-needs.md` — The Neurodivergent Friendly Workbook of DBT Skills · Managing sensory needs (~3,631 words): The eight senses: recognising and managing hypersensitivity and hyposensitivity; Sensory overload and mapping your sensory profile; Building a sensory toolkit and a sensory-friendly safe space
+- `sources/books/mind-body-techniques-for-aspergers/notebooklm/pathfinder-mentoring-1.md` — Mind/Body Techniques for Asperger's Syndrome · Pathfinder mentoring: holism, warriorship and the mentor's stance (part 1 of 2) (~11,117 words): The Pathfinder holistic mind/body model for Asperger's and autism; Warrior and hero archetypes as a teaching vehicle (berserker vs healer warrior); 'Eye of the hurricane': the mentor staying calm through meltdowns and strategic retreat
+- `sources/books/mind-body-techniques-for-aspergers/notebooklm/pathfinder-mentoring-2.md` — Mind/Body Techniques for Asperger's Syndrome · Pathfinder mentoring: holism, warriorship and the mentor's stance (part 2 of 2) (~3,453 words): Sempai–kohai: peer mentoring and leadership by age in groups; Grounded listening for parents, teachers and mentors
+- `sources/books/mind-body-techniques-for-aspergers/notebooklm/rites-of-passage-domain.md` — Mind/Body Techniques for Asperger's Syndrome · Rites of passage for autistic adolescents (~2,037 words): Rites of passage: initiation, responsibility and 'core awakening' for AS teens
+- `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/autism-learning-style-and-sexuality.md` — Sex, Sexuality and the Autism Spectrum · Autism, learning style and sexuality (~5,746 words): Monotropism vs polytropism: the autistic single-attention learning style and relationships; Autistic sexuality: puberty, developmental delay, sexual rights and monotropic love
+- `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/sex-education-for-autistic-people.md` — Sex, Sexuality and the Autism Spectrum · Sex education for autistic people (~5,764 words): Approaches to sex education: structured, concrete and matched to developmental age; TEACCH sex-education levels: discrimination training, hygiene, body parts and role-play
+- `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/accepting-and-celebrating-who-i-am.md` — Sex, Sexuality and the Autism Spectrum · Accepting and celebrating who I am (~8,980 words): The author's journey: misdiagnosis, coming out, medication and university accommodations; Disclosure and self-acceptance: telling others about autism and sexuality
+- `sources/books/the-asperger-love-guide/notebooklm/as-and-relationships-reality.md` — The Asperger Love Guide · Asperger's syndrome and relationships: the reality (~7,097 words): Love is possible with Asperger's: myths, attraction science and the right to be different; The AS characteristics table: how autistic traits affect a partner and how to manage each
+- `sources/books/the-asperger-love-guide/notebooklm/you-first-readiness.md` — The Asperger Love Guide · You first: readiness for a relationship (~5,372 words): Accepting your AS, self-knowledge and building self-esteem; Special interests without monologues, emotional baggage and dating appearance
+- `sources/books/the-asperger-love-guide/notebooklm/case-studies.md` — The Asperger Love Guide · Case studies: AS adults on love (~4,884 words): Case study: Andrew, a young AS man seeking a first relationship; Case study: Mand, a married AS woman on reassurance, empathy and touch
+- `sources/books/an-exact-mind/notebooklm/peter-myers-life-story.md` — An Exact Mind: An Artist with Asperger Syndrome · Peter Myers' life with undiagnosed Asperger syndrome (~6,476 words): Growing up undiagnosed: childhood, school stress and bullying; Misdiagnosis, adult relationships and a late Asperger diagnosis
+- `sources/books/an-exact-mind/notebooklm/art-of-an-exact-mind.md` — An Exact Mind: An Artist with Asperger Syndrome · Art as an autistic artist's self-expression and system (~5,513 words): Art as self-therapy: the hidden self, protective layers and being 'in the zone'; Patterns, series and variations: how Peter's artworks are made
+- `sources/books/the-other-half-of-asperger-syndrome/notebooklm/asperger-basics.md` — The Other Half of Asperger Syndrome (Autism Spectrum Disorder) · Asperger syndrome in adults: the basics (~7,994 words): What Asperger syndrome is: history, Wing's triad, genetics and prevalence; Is Asperger syndrome a male condition? Gender ratio, women's camouflaging and same-sex couples; Recognising undiagnosed Asperger syndrome in a partner: the capable/disabled paradox, routines, social and non-verbal signs
+- `sources/books/the-other-half-of-asperger-syndrome/notebooklm/diagnosis-and-help.md` — The Other Half of Asperger Syndrome (Autism Spectrum Disorder) · Diagnosis and professional help (~4,502 words): Seeking an adult Asperger diagnosis and specialist couples counselling; After the diagnosis: acceptance, loss, anger and hope for the couple
+- `sources/books/autistic-burnout-toolkit-ru/notebooklm/sensory-needs-and-energy.md` — Аутичное выгорание: инструменты · Sensory needs and energy (~5,763 words): Discovering sensory triggers and soothing stimuli; Sensory comfort tools: self-soothing kit, safe foods and comfort playlists; Energy sparks and energy drains
+- `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-advocacy.md` — Аутичное выгорание: инструменты · Self-advocacy (~5,180 words): Self-advocacy equation and the self-disclosure thermometer; Self-advocacy script library for everyday situations; Requesting accommodations at work and school, and autistic support networks
+- `sources/books/strategii-maskinga/notebooklm/camouflaging-self-assessment.md` — Стратегии маскинга (камуфляжа) · Camouflaging and neurodivergent social differences: self-assessment workbook (~3,180 words): Camouflaging strategies checklist: compensation, masking and assimilation (Part A); Neurodivergent social differences checklist and respectful self-talk (Part B)
 
 ## Human Gazing Upon Machine  (`human-gazing-upon-machine`) — domain “Autism and Neurodiversity”
 
@@ -759,6 +775,349 @@ Channel skill (adopt its persona and constraints): `sources/books/nd-friendly-db
 - Frameworks: Creating a Sensory Safe Space (find your space, choose your lighting, where to sit, what to put in it) · Build a Sensory Toolkit — four tips · Sensory toolkit item lists (visual, sounds, touch, smell) · Build Your Own Sensory Toolkit worksheet
 - Concepts: `sensory-processing`, `self-care`, `distress-tolerance` · also relevant to: Mind & Emotions
 
+## Mind/Body Techniques for Asperger's Syndrome  (`mind-body-techniques-for-aspergers`) — domain “Pathfinder mentoring: holism, warriorship and the mentor's stance”
+
+Channel skill (adopt its persona and constraints): `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+
+### The Pathfinder holistic mind/body model for Asperger's and autism
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/pathfinder-holistic-model.md` · 14 passages · pp. 9–24
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/pathfinder-mentoring-1.md`
+- What the Pathfinder holistic mind/body model is, who it is for, and why Ron Rubio (backed by the forewords of psychologists Irene Brody and Anthony Castrogiovanni) holds that autistic/AS clients need a direct, nonverbal, relationship-based, whole-person approach: the sacred "point of contact" and trust, the mentor as a path of service, the question "What is sacred and holy to you?", and a holistic intake that looks far beyond the diagnosis.
+- Answers: What is the Pathfinder holistic mind/body model and who is it for? · Why does therapy for people with autism or Asperger's need a different approach from talk therapy or play therapy? · What is the "point of contact" and how should a mentor handle the first moments with a client? · What does Ron Rubio mean by "sacred" and why does he ask clients what is sacred to them? · What is a Pathfinder mentor and what is mentoring as a path of service? · Why does the warrior archetype motivate young people with Asperger's? · Why is "But you're so smart" not a good way to build self-esteem in autistic clients? · What information does a holistic intake gather beyond the diagnosis? · What is BodyKi and how did it originate? · What is the "Clear vase" visualization for?
+- Frameworks: The Pathfinder holistic mind/body model (three core concepts of Pathfinder practice) · Point of contact strategy — blend, stay sticky with, find harmonious resolution · Irene Brody's requirements for effective ASD therapy · The "What is sacred and holy to you?" question · Holistic intake — seeing the whole person beyond the diagnosis · Holistic warriorship paradigm (components of its study)
+- Concepts: `neurodiversity`, `mentoring`, `embodiment`, `neurodivergent-communication`, `self-esteem`, `martial-arts` · also relevant to: Movement & Body, Psychotherapy & Inner Work
+
+### Warrior and hero archetypes as a teaching vehicle (berserker vs healer warrior)
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/warrior-hero-archetypes.md` · 8 passages · pp. 25–33
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/pathfinder-mentoring-1.md`
+- How Ron Rubio uses the warrior and hero archetypes, which his mostly male AS mentees already know from fantasy games, to build courage, discipline and integrity. Covers the berserker-to-healer warrior scale and the need to switch berserker energy on and off, the hero energy, the opening "pep talk" that sets up a trusting mentor relationship, and a case where interview clothes were reframed as a warrior's costume.
+- Answers: Why does Pathfinder mentoring use warrior and hero archetypes with young people with Asperger's? · What is the difference between the berserker warrior and the healer warrior? · How is berserker energy supposed to be controlled in martial arts training? · What virtues does the warrior archetype teach, according to Rubio? · What does Rubio say to new mentees at the start of mentoring? · How can a mentor help an AS young person accept wearing formal clothes to a job interview? · Is the warrior a masculine archetype only? · What happens to warriors who receive no community decompression after battle?
+- Frameworks: Berserker warrior – healer warrior polarity scale · Turn on / control / turn off berserker energy (martial arts training) · Welding the warrior and hero archetypes into one entity · The mentor's opening pep talk · Warrior reframe of interview clothing ("a costume you must wear to do a job")
+- Concepts: `mentoring`, `martial-arts`, `motivation`, `emotional-regulation`, `self-esteem` · also relevant to: Behaviour Change, Coaching, Mind & Emotions
+
+### 'Eye of the hurricane': the mentor staying calm through meltdowns and strategic retreat
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/eye-of-the-hurricane-calm-mentor.md` · 5 passages · pp. 31–36
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/pathfinder-mentoring-1.md`
+- How Ron Rubio's Pathfinder mentor models calm under fire for students with Asperger's Syndrome (AS): honest self-disclosure through teaching stories, knowing when to push and when to show compassion, "strategic retreat" to defuse a brewing meltdown, the "Eye of the hurricane" image and affirmation drawn from aikido, and three focused (misogi) breaths to center before class or a crisis.
+- Answers: How should a mentor stay calm when a student with Asperger's is having a meltdown? · What is the "Eye of the hurricane" concept in Pathfinder mentoring? · What is "strategic retreat" and why would a mentor use it in a classroom crisis? · Why does Rubio share his own past failings with his mentees? · How do three deep breaths help a teacher before taking over a hot situation? · Where did the "Eye of the hurricane" affirmation come from and how was it used? · How did AS students react when told about the "Eye of the hurricane"? · How does the mentor's calm affect the students? · What is the sempai–kohai relationship and why does Rubio use it with groups?
+- Frameworks: The "Eye of the hurricane" (staying calm and centered under fire) · "Eye of the hurricane" affirmation and visualization · Three-breath centering before a class or a hot situation (misogi breathing) · Strategic retreat · Push versus compassion judgment · Sempai–kohai relationship of trust
+- Concepts: `meltdowns-shutdowns`, `emotional-regulation`, `mentoring`, `somatic-regulation`, `martial-arts` · also relevant to: Mind & Emotions
+
+### Sempai–kohai: peer mentoring and leadership by age in groups
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/sempai-kohai-peer-mentoring.md` · 3 passages · pp. 36–38
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/pathfinder-mentoring-2.md`
+- How Ron Rubio carries the aikido senior/junior (sempai–kohai) relationship into groups of students with Asperger's Syndrome — an age-based hierarchy (10–12 "boys" as kohais, 13+ "young men" as sempais, each split again), the five virtues it develops, how the mentor models them and gives sempais responsibility, and the cycle in which kohais become sempais. It also covers the mentor's "Eye of the hurricane" calm that the model rests on.
+- Answers: What is the sempai–kohai relationship and where does it come from? · How do I set up sempai and kohai groups in a class of students with Asperger's? · Which ages are sempais and which are kohais in Rubio's classes? · What virtues does the sempai–kohai model develop? · How should a mentor give older students leadership and responsibility? · How do younger students (kohais) learn in this model? · Why tell older students that some of their behavior is inappropriate for their age? · What does "Eye of the hurricane" mean for a mentor in a crisis? · Does every senior deserve to be considered a true sempai?
+- Frameworks: Sempai–kohai model for AS classes (age-based hierarchy) · The five sempai–kohai virtues (trust, respect, responsibility, leadership, reliability) · Eye of the hurricane (calmness under fire)
+- Concepts: `mentoring`, `martial-arts`, `community-belonging`, `emotional-regulation` · also relevant to: Relationships & Family
+
+### Grounded listening for parents, teachers and mentors
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/pathfinder-mentoring/grounded-listening-for-mentors.md` · 3 passages · pp. 84–86
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/pathfinder-mentoring-2.md`
+- Ron Rubio's training note for adults: before an adult can listen to, validate and win the trust of an Asperger's (AS) teen, they have to be grounded in their own body and emotions. It covers the chain from grounding to listening, validation, trust and finally mentoring; being the "witness" instead of rushing to fix; speaking with breath, space and timing; and "sit on your throne or stand your ground". The note comes right after the end of a palm-pressing exercise and a grounding cue for the "Standing your ground" exercise, which are recorded here too.
+- Answers: Why does a parent, teacher or mentor need to be grounded themselves before helping an AS teen? · What sequence leads from listening to being able to mentor someone? · What does it mean to provide the "witness" for a mentee? · How should a mentor speak when emotions are high? · What does "speak with breath, space, and a sense of timing" mean? · What does "sit on your throne or stand your ground" mean for a mentor? · How do you cue the tripod points of the feet in the "Standing your ground" exercise? · How do you finish the palm-pressing "gold coins" exercise correctly?
+- Frameworks: Grounding-to-mentorship sequence (grounded → listen → validate → join → trust → help) · The witness stance (listen without rushing to fix) · Speaking with breath, space and timing · Sit on your throne or stand your ground · Palm-pressing "gold coins" exercise (final steps 7–10) · Standing your ground with tripod points (plug-into-earth cue)
+- Concepts: `emotional-validation`, `mentoring`, `embodiment`, `somatic-regulation`, `emotional-regulation` · also relevant to: Relationships & Family, Mind & Emotions
+
+## Mind/Body Techniques for Asperger's Syndrome  (`mind-body-techniques-for-aspergers`) — domain “Rites of passage for autistic adolescents”
+
+Channel skill (adopt its persona and constraints): `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+
+### Rites of passage: initiation, responsibility and 'core awakening' for AS teens
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/rites-of-passage-domain/rites-of-passage-initiation.md` · 4 passages · pp. 143–146
+- Light version: `sources/books/mind-body-techniques-for-aspergers/notebooklm/rites-of-passage-domain.md`
+- Ron Rubio's argument that fast, screen-driven modern culture and the disconnection between generations leave a void in adolescents' growth, how traditional coming-of-age initiations bridged boyhood and manhood, and how he uses indigenous rites-of-passage stories, personal ceremonies and classroom expectations to awaken a self-referred sense of responsibility in ASD/AS teens.
+- Answers: Why does Ron Rubio think modern culture is harmful for teens with Asperger's or autism? · What is a rite of passage and at what age did traditional cultures hold it? · How can I use the idea of a rite of passage to motivate an autistic teenager to act more maturely? · What does an indigenous initiation of a boy into manhood involve according to the book? · How did the author help 11- and 12-year-old boys create personal rites-of-passage ceremonies? · What is the "core awakening" the author sees in older ASD students? · Does an autistic teen have to give up video games or action figures to mature? · What does a mature, responsible decision look like for an ASD adolescent?
+- Frameworks: Rites of Passage as a teaching story (indigenous example → comparison with Western life → planting a seed) · Personal Rites of Passage ceremonies for boys of single-parent mothers · Rites of Passage as a classroom expectation reminder · Core awakening (self-referred responsibility and the mindful pause)
+- Concepts: `rites-of-passage`, `mentoring`, `digital-hygiene`, `rituals` · also relevant to: Relationships & Family
+
+## Sex, Sexuality and the Autism Spectrum  (`sex-sexuality-and-the-autism-spectrum`) — domain “Autism, learning style and sexuality”
+
+Channel skill (adopt its persona and constraints): `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+
+### Monotropism vs polytropism: the autistic single-attention learning style and relationships
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/autism-learning-style-and-sexuality/monotropism-vs-polytropism.md` · 7 passages · pp. 13–25
+- Light version: `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/autism-learning-style-and-sexuality.md`
+- Wendy Lawson's account, built on Murray (1992), of the polytropic (neuro-typical, multi-channelled) and monotropic (autistic, single attention tunnel) learning styles, the seven areas each style affects, and why this difference in processing shapes timing, romance, social appropriateness and relating for autistic adults — plus her view of autism as a "diffability" rather than abnormality.
+- Answers: What is monotropism and how does it differ from polytropism? · Why does Wendy Lawson say understanding monotropism is primary to autistic sexuality? · Why is timing in relationships and sex hard for autistic people? · Why might an autistic person seem rude or uninterested in conversation? · What does non-generalized learning mean for teaching about masturbation? · What are the advantages of being autistic in relationships, according to Lawson? · What is the narrow beam versus wide beam of light metaphor? · Does having learning difficulties or a low IQ mean an autistic person cannot have relationships or work? · Why might an autistic partner find romance and special occasions unnecessary?
+- Frameworks: Polytropic learning style (seven areas of impact) · Monotropic learning style (six areas of impact) · Narrow beam vs wide beam of light
+- Concepts: `monotropism`, `neurodivergent-communication`, `neurodiverse-relationships`, `ableism`, `sex-education`, `neurodiversity` · also relevant to: Neuro- & Cognitive Science, Relationships & Family
+
+### Autistic sexuality: puberty, developmental delay, sexual rights and monotropic love
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/autism-learning-style-and-sexuality/autistic-sexuality-foundations.md` · 11 passages · pp. 15–30
+- Light version: `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/autism-learning-style-and-sexuality.md`
+- How Wendy Lawson frames sexuality for people on the autism spectrum — sexuality as all of who we are, puberty arriving on schedule while emotional and cognitive maturity lags, friendship as the foundation of socio-sexual skills (Lynne Moxon), Ann Croft's seven sexual rights, the separation of intellectual disability from ASD and its loaded terminology, and Dinah Murray's account of autistic arousal, love and monotropic infatuation.
+- Answers: Do autistic people experience sexual arousal, love and falling in love? · Why might a teenager with autism be physically mature but emotionally much younger? · Where should sex education for autistic people start? · What are Ann Croft's sexual rights for adults with a learning disability? · What does "sexuality" mean beyond sex? · Why does Wendy Lawson object to the term "intellectual disability"? · Why is lack of spoken language not a lack of thought? · What is monotropic love and why can autistic infatuation become a problem? · What unspoken relationship rules do autistic people often miss?
+- Frameworks: Ann Croft's seven sexual rights for adults with a learning disability · SEX U AL ITY word breakdown · Lynne Moxon's friendship-first approach to sex education · Dinah Murray's issues list on autism and sexuality (arousal, love, falling in love)
+- Concepts: `sexuality-and-intimacy`, `sex-education`, `puberty-and-adolescence`, `romantic-love`, `monotropism`, `ableism` · also relevant to: Relationships & Family
+
+## Sex, Sexuality and the Autism Spectrum  (`sex-sexuality-and-the-autism-spectrum`) — domain “Sex education for autistic people”
+
+Channel skill (adopt its persona and constraints): `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+
+### Approaches to sex education: structured, concrete and matched to developmental age
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/sex-education-for-autistic-people/approaches-to-autism-sex-education.md` · 7 passages · pp. 7–36
+- Light version: `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/sex-education-for-autistic-people.md`
+- Why Wendy Lawson argues that autistic people need and deserve sex education despite a negative, problem-focused literature, and how she says it should be taught — systematically, concretely, visually, in small developmental steps, matched to the individual's developmental age and to the needs they have here and now, laying foundations before a crisis arises.
+- Answers: Why should autistic people get sex education at all, when some say it is unnecessary? · What is wrong with the existing literature on autism and sexuality, according to Wendy Lawson and Heta Pukki? · What are Havighurst's developmental tasks for the rite of passage to sexual maturity? · When is the right time to teach an autistic person about sex and relationships? · What is "crisis sex education" and why does Lawson reject it? · How should sex education be taught to autistic children and adults? · Why must sexual concepts be taught completely, when other behaviours can be tolerated half-learned? · How does developmental age change the sex education programme for an autistic person? · Should a staff member take an autistic client's sexual behaviour personally? · Does an autistic person who talks about marriage plans actually understand those goals?
+- Frameworks: Havighurst's developmental tasks (10 tasks of the rite of passage) · A systematic process (structured, individualized, concrete, low-language, visual teaching) · A developmental approach (small steps, in sequence, as much information as appropriate) · Deal with issues as they arise, but lay the foundations first
+- Concepts: `sex-education`, `puberty-and-adolescence`, `rites-of-passage`, `ableism`, `sexuality-and-intimacy` · also relevant to: Relationships & Family
+
+### TEACCH sex-education levels: discrimination training, hygiene, body parts and role-play
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/sex-education-for-autistic-people/teacch-sex-education-levels.md` · 5 passages · pp. 37–41
+- Light version: `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/sex-education-for-autistic-people.md`
+- How Wendy Lawson presents the TEACCH programme's four levels of sex education for people with ASD (discriminative learning, personal hygiene, body parts and functions, a complete sex-education programme), why programmes must be individualised, who can provide sex education, consent, same-sex affection, over-attachment, and role-play and observation as ways to learn relating and flirting.
+- Answers: What are the four TEACCH levels of sex education for autistic people? · What is discrimination training in sex education and how is it taught? · How can stop and go signs or clothing choices help an autistic person learn where masturbation is appropriate? · Why should two autistic teenagers with the same IQ get different sex education programmes? · What personal hygiene skills belong in sex education for people with ASD? · Is knowing the names of body parts enough for an autistic learner? · Who can provide sex education to autistic people and where can good information be found? · How does Wendy Lawson view same-sex attraction and over-attachment in autism? · Why is role-play useful for autistic people learning about relationships? · How did Wendy Lawson learn what flirting looks like?
+- Frameworks: TEACCH four levels of sex education · Individualising sex education to social development · Discrimination training with reinforcement, signs and environmental manipulation · Role-play as the final layer of relationship learning
+- Concepts: `sex-education`, `sexuality-and-intimacy`, `dating-and-courtship`, `sexual-orientation-gender-identity`, `attachment-theory` · also relevant to: Relationships & Family
+- Resources and links: 1 resources, 0 external links (section *Resources and links* of the file) · ★ TEACCH Autism Program (teacch.com)
+
+## Sex, Sexuality and the Autism Spectrum  (`sex-sexuality-and-the-autism-spectrum`) — domain “Accepting and celebrating who I am”
+
+Channel skill (adopt its persona and constraints): `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+
+### The author's journey: misdiagnosis, coming out, medication and university accommodations
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/accepting-and-celebrating-who-i-am/authors-journey-diagnosis-and-coming-out.md` · 11 passages · pp. 129–139
+- Light version: `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/accepting-and-celebrating-who-i-am.md`
+- Wendy Lawson's own life story as a lesson: years of misdiagnosis (learning difficulties, schizophrenia) before an adult Asperger's diagnosis, an unaware puberty and a 20-year marriage, realizing at 30 that she was gay, the reactions of children, mother, ex-husband, friends and church, harm from abrupt neuroleptic withdrawal and side-effects of medication, and the university accommodations and acceptance that let her flourish and build a career.
+- Answers: How did Wendy Lawson come to be diagnosed with Asperger's syndrome, and what was she misdiagnosed with before? · Why might an autistic teenager not notice puberty or crushes, according to Lawson? · What did coming out as gay and autistic cost Lawson with family, friends and church? · What are the benefits and pitfalls of disclosing an autism diagnosis or a gay identity? · What went wrong when Lawson's neuroleptic medication was stopped, and what does she advise about medication side-effects? · What university accommodations did Lawson receive for ASD, dyslexia and other difficulties? · How can a Disability Liaison Officer help an autistic student, and why is an open question like "what difficulties do you experience?" hard to answer? · Where does self-worth come from if others do not accept our autism or sexuality? · What strengths do autistic people bring, according to Lawson?
+- Frameworks: Benefits and pitfalls of initial disclosure (diagnostic label) · Lawson's university accommodations (note taker, peer support, exam arrangements) · Medication cautions for people with ASD
+- Concepts: `psychiatric-diagnosis`, `sexual-orientation-gender-identity`, `diagnosis-disclosure`, `psychiatric-medication`, `self-advocacy-accommodations`, `puberty-and-adolescence` · also relevant to: Psychiatry & Mental Health, Relationships & Family
+
+### Disclosure and self-acceptance: telling others about autism and sexuality
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/accepting-and-celebrating-who-i-am/disclosure-and-self-acceptance.md` · 10 passages · pp. 8–145
+- Light version: `sources/books/sex-sexuality-and-the-autism-spectrum/notebooklm/accepting-and-celebrating-who-i-am.md`
+- How Wendy Lawson thinks about telling others that you are autistic (and gay). It covers when to tell a date or partner about an ASD diagnosis, what coming out was like for her, how to avoid oversharing without feeling dishonest, writing as a way to make sense of things, the ease of being yourself among autistic peers, and her view that self-acceptance comes before self-confidence and that living authentically beats conforming.
+- Answers: When is the right time to tell someone I'm dating that I'm autistic? · What questions should I ask myself before disclosing my ASD diagnosis to a partner? · Is there a right way to disclose that guarantees a good reaction? · What was coming out as gay and autistic like for Wendy Lawson, and what did it cost her? · How do I avoid oversharing or talking too much about my interests? · Am I lying to my partner if I don't tell them every thought I have? · Why does Lawson find it easier to be herself among other autistic people? · Does self-confidence come from others believing in us or from self-acceptance? · Should I conform to others' expectations to keep relationships safe? · Why should autistic people disclose at all?
+- Frameworks: Readiness questions for disclosing an ASD diagnosis to a partner · Checking in before sharing (managing when, what and to whom to disclose) · Self-acceptance before self-acceptance by others (order of acknowledging self) · Relationships as a prepared journey with a back-up plan
+- Concepts: `diagnosis-disclosure`, `masking-camouflaging`, `self-esteem`, `sexual-orientation-gender-identity`, `dating-and-courtship`, `self-identity` · also relevant to: Relationships & Family
+
+## The Asperger Love Guide  (`the-asperger-love-guide`) — domain “Asperger's syndrome and relationships: the reality”
+
+Channel skill (adopt its persona and constraints): `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+
+### Love is possible with Asperger's: myths, attraction science and the right to be different
+- File: `sources/books/the-asperger-love-guide/topics/as-and-relationships-reality/love-possible-with-asperger.md` · 9 passages · p. ix – p. 21
+- Light version: `sources/books/the-asperger-love-guide/notebooklm/as-and-relationships-reality.md`
+- Why the book holds that adults with Asperger's syndrome can have happy, successful relationships. Covers Luke Beardon's foreword on difference and society's duty, the book's aims and terminology, the merits of staying single, the biochemistry of attraction, the right not to follow majority norms, perceived versus real barriers, learning social rules intellectually, and the advantages of Aspie–Aspie couples.
+- Answers: Can adults with Asperger's syndrome have successful romantic relationships? · What is The Asperger Love Guide for, and who is it written for? · Is it okay to stay single or celibate if I have AS, and what are the wrong reasons to be in a relationship? · What does science say about how attraction and love work? · Are my odd mannerisms, monotone voice or nerdy interests really barriers to dating? · Why do many Aspies start relationships later than others? · Can social rules be learned intellectually instead of innately? · What are the advantages of a relationship between two people with AS? · What do the terms Aspie, NT, ASD and stims mean in this book?
+- Frameworks: Terminology used in this guide (six terms) · Three stages of attraction (lust, attraction/love, attachment) · Two types of person (majority vs individual preferences) · Perceived problems that are not necessarily barriers (six items)
+- Concepts: `neurodiversity`, `romantic-love`, `relationships-family`, `stigma-and-acceptance`, `dating-and-courtship`, `conformity` · also relevant to: Relationships & Family
+
+### The AS characteristics table: how autistic traits affect a partner and how to manage each
+- File: `sources/books/the-asperger-love-guide/topics/as-and-relationships-reality/as-traits-and-partner-management.md` · 13 passages · pp. 8–20
+- Light version: `sources/books/the-asperger-love-guide/notebooklm/as-and-relationships-reality.md`
+- The book's 33-row table of Asperger's syndrome (AS) characteristics, each paired with the way a partner may misread or be affected by it ("Possible Outcome") and the practical compromise the authors recommend ("Managing Outcome"), preceded by the key premise that autistic behaviour is not driven by emotion and must not be read as a statement about the partner.
+- Answers: Why does my partner think I don't love them when I avoid hugs or go off on my own? · Is autism caused by emotions, and why does that matter for a relationship? · How can a person with Asperger's handle eye contact with a partner? · What should I do if my AS partner seems self-absorbed or shuts me out? · How do couples handle stims, rituals and obsessive routines in a relationship with AS? · How can an Aspie keep up self-care and appearance without the partner nagging? · What do the authors advise about lying, over-dependency or over-independence in an AS relationship? · How should food sensitivities, touch frequency and personal space be negotiated? · What help do the authors recommend for depression, anxiety, hyperactivity or trouble going out? · How should an AS person approach employment and telling employers about AS?
+- Frameworks: The AS Characteristics table (AS Characteristics → Possible Outcome → Managing Outcome), 33 rows · Autism-and-emotion premise (two examples of behaviour misread as emotion)
+- Concepts: `sensory-processing`, `relationships-family`, `neurodivergent-communication`, `self-advocacy-accommodations`, `rituals`, `stress-and-anxiety` · also relevant to: Relationships & Family, Psychiatry & Mental Health
+
+## The Asperger Love Guide  (`the-asperger-love-guide`) — domain “You first: readiness for a relationship”
+
+Channel skill (adopt its persona and constraints): `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+
+### Accepting your AS, self-knowledge and building self-esteem
+- File: `sources/books/the-asperger-love-guide/topics/you-first-readiness/accepting-as-and-self-esteem.md` · 7 passages · pp. 23–29
+- Light version: `sources/books/the-asperger-love-guide/notebooklm/you-first-readiness.md`
+- Why and how an adult with Asperger's syndrome (AS) should get secure in themselves before dating, according to Edmonds and Worton. Covers accepting the diagnosis as a grieving process, getting to know yourself without over-analysing, the causes and signs of low self-esteem, Aspie strengths and self-esteem strategies, positive thinking, change with support, individuality and interest groups, authenticity, and taking responsibility, including for safety.
+- Answers: Why should I accept my Asperger's diagnosis before starting a relationship? · Why can accepting an AS diagnosis feel like grief or bereavement? · How can I get to know myself as an Aspie, and how much self-analysis is too much? · What causes low self-esteem in adults with AS? · What are the signs of low self-esteem? · What strengths do Aspies often have that can boost self-esteem? · Does positive thinking really help if I don't believe it? · Can autistic traits be changed or improved, and is it OK to want to change? · Should I mask or pretend to be someone else to get a partner? · Is my AS diagnosis an excuse in a relationship? What does taking responsibility mean?
+- Frameworks: Acceptance of AS as a grieving process (three components of acceptance) · Ways to get to know yourself as an Aspie (four routes) · Causes of low self-esteem (checklist) · Signs of low self-esteem (checklist) · Self-esteem boosting tips for Aspies (strengths list) · Strategies to build self-esteem (five strategies) · Taking responsibility, including safety situations
+- Concepts: `self-esteem`, `neurodiversity`, `psychiatric-diagnosis`, `grief-and-loss`, `stigma-and-acceptance`, `community-belonging` · also relevant to: Mind & Emotions
+
+### Special interests without monologues, emotional baggage and dating appearance
+- File: `sources/books/the-asperger-love-guide/topics/you-first-readiness/special-interests-baggage-appearance.md` · 4 passages · pp. 30–33
+- Light version: `sources/books/the-asperger-love-guide/notebooklm/you-first-readiness.md`
+- How an Aspie can share special interests without lecturing, why past trauma such as bullying should not be revealed too early in dating, the unwritten appearance rules for women (Gen's tips) and men (Dean's do's and don'ts), and how a "happy in myself" attitude prevents looking desperate.
+- Answers: How can I talk about my special interest on a date without boring the other person? · Why do people with Asperger's tend to talk in monologues? · Should I tell a new partner about being bullied or other past trauma? · What should a woman with Asperger's wear on a first date? · What appearance rules should a man with Asperger's follow for a date? · Does my appearance really matter when dating? · How do I avoid looking desperate when I want a relationship? · Is it a good idea to look for a partner through my special interest?
+- Frameworks: Short bursts rule for talking about a special interest · Unwritten appearance rules in the dating world — tips for females (by Gen) · Unwritten appearance rules in the dating world — tips for males (by Dean), Don't / Do lists · The "happy in myself" attitude against desperation
+- Concepts: `special-interests-hyperfocus`, `neurodivergent-communication`, `dating-and-courtship`, `self-esteem` · also relevant to: Relationships & Family
+
+## The Asperger Love Guide  (`the-asperger-love-guide`) — domain “Case studies: AS adults on love”
+
+Channel skill (adopt its persona and constraints): `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+
+### Case study: Andrew, a young AS man seeking a first relationship
+- File: `sources/books/the-asperger-love-guide/topics/case-studies/case-study-andrew.md` · 4 passages · pp. 68–71
+- Light version: `sources/books/the-asperger-love-guide/notebooklm/case-studies.md`
+- Andrew, a 21-year-old man diagnosed with Asperger's syndrome at 17, answers the book's 15-question case-study questionnaire. He has never had a relationship. He describes online contacts that stayed friendships, loneliness and low confidence, his views on gender, touch and emotion, his hope for marriage and children, and how social pressure and repeated rejection fed his depression.
+- Answers: What is it like for a young man with Asperger's syndrome who has never had a relationship? · Why do some AS men find it harder than AS women to find a partner? · Does everyone with AS dislike physical contact or touch? · How can depression affect social confidence and dating for someone with AS? · Would an AS person be better off with an AS partner or with a neurotypical partner? · How can pressure from society to be in a relationship affect a young AS adult? · What questions does The Asperger Love Guide ask in its case studies? · What does an AS man mean by "You're a nice guy but can we just be friends?" and how did it affect him?
+- Frameworks: The book's 15-question case-study questionnaire (as answered by Andrew)
+- Concepts: `dating-and-courtship`, `community-belonging`, `depression`, `rejection-sensitivity`, `gender-expectations` · also relevant to: Relationships & Family, Psychiatry & Mental Health
+
+### Case study: Mand, a married AS woman on reassurance, empathy and touch
+- File: `sources/books/the-asperger-love-guide/topics/case-studies/case-study-mand.md` · 5 passages · pp. 72–76
+- Light version: `sources/books/the-asperger-love-guide/notebooklm/case-studies.md`
+- Case-study 2 of the book — Mand Harrison, a 25-year-old woman diagnosed with AS at 24 and married to an NT man — answers 15 questions on relationships, describing her need for reassurance and alone time, her inability to "feel" a partner's emotions, volatile relationship cycles, preference for firm touch, an EQ score of 8 out of 80, and the support she thinks Aspies and their partners need.
+- Answers: How does Asperger syndrome affect a woman's romantic relationships, in one AS woman's own words? · Why might an AS partner seem to blow hot and cold, demanding attention and then wanting to escape? · How did getting an AS diagnosis change Mand's marriage? · What positives does an AS partner bring to a relationship according to Mand? · What kind of touch do some AS people prefer, and why might light touch or holding hands be uncomfortable? · Why can an AS person empathize with some emotions but not others? · Do female Aspies have an easier time forming relationships than male Aspies, according to Mand? · What help do partners of Aspies need, according to an AS woman? · What is the Empathy Quotient and what did Mand score? · Is an AS–AS relationship preferable to an AS–NT one, in Mand's view?
+- Frameworks: Case-study questionnaire (15 questions) answered by Mand Harrison
+- Concepts: `relationships-family`, `empathy`, `double-empathy`, `sensory-processing`, `psychiatric-diagnosis`, `sexuality-and-intimacy` · also relevant to: Relationships & Family
+
+## An Exact Mind: An Artist with Asperger Syndrome  (`an-exact-mind`) — domain “Peter Myers' life with undiagnosed Asperger syndrome”
+
+Channel skill (adopt its persona and constraints): `sources/books/an-exact-mind/agent-kb/SKILL.md`
+
+### Growing up undiagnosed: childhood, school stress and bullying
+- File: `sources/books/an-exact-mind/topics/peter-myers-life-story/growing-up-undiagnosed-asperger.md` · 4 passages · pp. 13–20
+- Light version: `sources/books/an-exact-mind/notebooklm/peter-myers-life-story.md`
+- How Peter Myers' Asperger syndrome went unrecognized through childhood and school. He took questions literally, had no friends of his own, found noise, rough play and sport distressing, preferred objects and adults, came across as rude, was bullied at senior school, and then struggled in an unsuitable apprenticeship that led to depression and his first psychiatric referral.
+- Answers: How did Asperger syndrome show itself in Peter Myers' childhood? · Why did nobody notice that Peter Myers had Asperger syndrome when he was a child? · Why is having no friends of your own a warning sign, according to the psychologists? · Why did Peter prefer adults and objects to other children? · What made the playground, break time and sports lessons so hard for Peter? · How could an Asperger child come across as rude without meaning to? · How could a diagnosis have helped protect Peter from bullying? · What happened in Peter's education and apprenticeship after school, and how did a psychiatrist read his difficulties? · What does the "Where do you live?" exchange show about literal thinking?
+- Frameworks: Early signs of Asperger syndrome in Peter's childhood (checklist drawn from his story)
+- Concepts: `neurodiversity`, `psychiatric-diagnosis`, `sensory-processing`, `neurodivergent-communication`, `community-belonging` · also relevant to: Relationships & Family
+
+### Misdiagnosis, adult relationships and a late Asperger diagnosis
+- File: `sources/books/an-exact-mind/topics/peter-myers-life-story/misdiagnosis-and-late-asperger-diagnosis.md` · 6 passages · pp. 20–33
+- Light version: `sources/books/an-exact-mind/notebooklm/peter-myers-life-story.md`
+- How Peter Myers' Asperger syndrome went unrecognised through school bullying, a failed apprenticeship, depression and psychiatric referrals (labelled depressed, obsessive and anxious, possibly early schizophrenic withdrawal), how drink, drugs and drawing figured in that period, how his housemate conflicts and relationships followed a pattern of good starts and abrupt endings, and how a TV programme and Donna Williams' Nobody Nowhere led him to Professor Pat Howlin and a 1996 diagnosis, and what that diagnosis did and did not change.
+- Answers: Why was Peter Myers' Asperger syndrome not diagnosed when he was young? · What did the psychiatrist and clinical psychologist conclude about Peter in the late 1970s? · How did Peter cope with depression before his diagnosis? · What pattern does Peter see in his relationships with housemates, friends and girlfriends? · How did Peter find out about the autism spectrum and get diagnosed? · What role did Donna Williams' book Nobody Nowhere play in Peter's diagnosis? · What changed for Peter after the Asperger diagnosis, and what did not? · How did Peter's art career start after the diagnosis? · What does Peter mean by "if I could not be myself, I did not wish to be"?
+- Frameworks: Peter's recurring relationship pattern (good start, falling out, abrupt end) · Path to a late diagnosis (TV programme → Nobody Nowhere → letter to Donna Williams → Pat Howlin → DEA) · What the diagnosis did and did not change
+- Concepts: `psychiatric-diagnosis`, `depression`, `neurodiversity`, `relationships-family`, `art-therapy` · also relevant to: Psychiatry & Mental Health, Relationships & Family
+
+## An Exact Mind: An Artist with Asperger Syndrome  (`an-exact-mind`) — domain “Art as an autistic artist's self-expression and system”
+
+Channel skill (adopt its persona and constraints): `sources/books/an-exact-mind/agent-kb/SKILL.md`
+
+### Art as self-therapy: the hidden self, protective layers and being 'in the zone'
+- File: `sources/books/an-exact-mind/topics/art-of-an-exact-mind/art-as-self-therapy-and-inner-self.md` · 12 passages · pp. 7–71
+- Light version: `sources/books/an-exact-mind/notebooklm/art-of-an-exact-mind.md`
+- Peter Myers' own captions on what drawing means to him — a self-initiated therapy that helped him through clinical depression, a "self with self" connection that brings wholeness and peace, a way of being "in the zone" through dots and lines — and the recurring visual vocabulary he uses for a hidden core self (central core, multi-layered walls, portal, dormant tree, maze with a steel sentinel façade, protective "Waall").
+- Answers: How did Peter Myers use drawing as self-therapy during depression? · What does Peter mean when he says art is "self with self"? · What is being "in the zone" for Peter and what kind of pictures express it? · What do the walls, layers and mazes in Peter's pictures represent? · How does Peter depict the core self or essence of self in his drawings? · What do the sentinel and the two children in "Mazewandering" stand for? · What does the "Waall" picture mean and why does Peter feel safe there? · What did Peter mean by "if I could not be myself, I did not wish to be"? · Why does Peter use red, black and white in his self pictures?
+- Frameworks: Peter's visual vocabulary of the self (core, layers, portal, dormant tree, maze, sentinel, wall) · Drawing as self-initiated self-therapy (Untitled, 1979, Darlington)
+- Concepts: `art-therapy`, `self-identity`, `masking-camouflaging`, `depression`, `special-interests-hyperfocus` · also relevant to: Mind & Emotions, Psychotherapy & Inner Work
+
+### Patterns, series and variations: how Peter's artworks are made
+- File: `sources/books/an-exact-mind/topics/art-of-an-exact-mind/patterns-series-and-techniques.md` · 21 passages · pp. 8–74
+- Light version: `sources/books/an-exact-mind/notebooklm/art-of-an-exact-mind.md`
+- How Peter Myers makes his pictures, in his own captions and the book's notes. He returns to the same motifs (fish, hands, bubbles, dots, flowers), numbers long series of variations (MK-I, MK-II … MK-81), takes one element out of an older picture to make a new one, "bleaches" photographs on a photocopier, experiments with single-line and maze drawings, gives his pictures wordplay titles and uses colour symbolically.
+- Answers: Why does Peter Myers make so many versions of the same picture? · What do the MK numbers in Peter's picture titles mean? · How did Peter make high-contrast pictures from photographs with a photocopier? · Where do the "Peter's Hand" and "Symbolic Impressions" series come from? · Which motifs keep coming back in Peter's artwork, and why? · What did Peter mean by abstraction in his pictures? · What do the colours and the sun stand for in Peter's pictures? · How did Peter come up with titles like "C-H-TOO-OH!" and "Wonderfied"? · What are Peter's single-line and One Line Maze experiments?
+- Frameworks: Variation on a theme (explore old ideas in new ways, or shoot off at a tangent) · Abstraction by isolating one element of an earlier picture · Keep the original line drawing and print copies for colour and size variations · Photocopier bleaching of photographs (Peter's own substitute for a process camera) · The Peter's Hand method (trace a hand, make a pattern from it) · Single continual line drawing from a circle as starting point
+- Concepts: `art-therapy`, `systemizing`, `special-interests-hyperfocus`, `hobbies-and-play`
+
+## The Other Half of Asperger Syndrome (Autism Spectrum Disorder)  (`the-other-half-of-asperger-syndrome`) — domain “Asperger syndrome in adults: the basics”
+
+Channel skill (adopt its persona and constraints): `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+
+### What Asperger syndrome is: history, Wing's triad, genetics and prevalence
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-basics/asperger-facts-history-triad.md` · 7 passages · pp. 8–15
+- Light version: `sources/books/the-other-half-of-asperger-syndrome/notebooklm/asperger-basics.md`
+- Why the book was written and what research and experience it rests on; how Hans Asperger first described the condition and Lorna Wing named it; where Asperger syndrome sits on the autism spectrum and how DSM-5 renamed it (Autism Spectrum Disorder – Level 1); Wing's triad of impairments; the evidence that it is inherited; and the prevalence figures the author cites.
+- Answers: Who first described Asperger syndrome and what did he observe? · Why was the name changed from 'autistic psychopathy' to Asperger syndrome? · What is the autistic spectrum and is high-functioning autism the same as Asperger syndrome? · What did DSM-5 change about the diagnosis of Asperger syndrome? · What is Wing's triad of impairments? · Is Asperger syndrome hereditary, and how likely is a parent to have it too? · How common is Asperger syndrome or autism spectrum disorder? · What research and experience is the book The Other Half of Asperger Syndrome based on? · Who is the book written for and what is its aim?
+- Frameworks: Wing's triad of social and language impairments (social relationships, communication, imagination) · DSM-5 reclassification (Asperger syndrome → Autism Spectrum Disorder – Level 1)
+- Concepts: `neurodiversity`, `psychiatric-diagnosis`, `behavioral-genetics`, `neurodiverse-relationships` · also relevant to: Psychiatry & Mental Health
+
+### Is Asperger syndrome a male condition? Gender ratio, women's camouflaging and same-sex couples
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-basics/asperger-gender-ratio-women.md` · 4 passages · pp. 16–19
+- Light version: `sources/books/the-other-half-of-asperger-syndrome/notebooklm/asperger-basics.md`
+- Why many more men than women are diagnosed with Asperger syndrome, why women on the spectrum go undetected (imitating social skills, at a cost to their well-being), whom AS women tend to choose as partners, what Maxine Aston has seen in gay, lesbian and transgendered couples, and why more men and women are being diagnosed today, with a gender difference in how each becomes aware of it.
+- Answers: Is Asperger syndrome mostly a male condition? · What is the male-to-female ratio of Asperger syndrome according to research? · Why are women with Asperger syndrome less likely to be diagnosed? · Does gender change the problems Asperger syndrome causes in a relationship? · What kind of partner do women with Asperger syndrome tend to choose? · What is it like for a man whose female partner has Asperger syndrome? · Are relationship issues different in gay, lesbian or transgendered couples where one partner has AS? · Why are more adults being diagnosed with Asperger syndrome now? · How do men and women differ in how they find out they may be on the spectrum? · Which books describe being a woman with Asperger syndrome?
+- Frameworks: Gender difference in how adults become aware they may be on the spectrum (partner-recognised men vs self-discovering women) · Partner choice pattern - women choose to relate, men choose to compensate
+- Concepts: `masking-camouflaging`, `gender-expectations`, `psychiatric-diagnosis`, `neurodiverse-relationships` · also relevant to: Women's Health, Relationships & Family
+
+### Recognising undiagnosed Asperger syndrome in a partner: the capable/disabled paradox, routines, social and non-verbal signs
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-basics/recognising-undiagnosed-asperger-partner.md` · 8 passages · pp. 20–27
+- Light version: `sources/books/the-other-half-of-asperger-syndrome/notebooklm/asperger-basics.md`
+- What leads a partner to suspect undiagnosed Asperger syndrome (AS) and which signs Maxine Aston describes — the paradox of high competence alongside disability, rigid routines (and how they differ from OCD), embarrassing social situations, lifelong lack of friends, sensitivity to criticism rooted in bullying, literal interpretation and non-verbal differences — plus how the non-Asperger partner comes to doubt their own sanity.
+- Answers: Why might I start to suspect my partner has Asperger syndrome? · How can someone be so capable in some areas and so unable to cope in others? · Are my partner's rigid routines Asperger syndrome or OCD? · Is Asperger syndrome just about obsessions and routines? · Is my partner just being a "typical man", or is it something else? · Why do I feel like I am going mad or becoming a nag in my relationship? · Why does my partner have no close friends and never seem to have had any? · Why is my partner so sensitive to criticism when I try to discuss feelings? · Can Asperger syndrome develop later in life or be caused by trauma or parenting? · What non-verbal and body-language differences are typical of adults with Asperger syndrome?
+- Frameworks: Triggers that lead a partner to suspect Asperger syndrome · The paradox of Asperger syndrome (capable yet disabled) · Typical rigid routines in adults with Asperger syndrome · Asperger syndrome vs obsessive compulsive disorder (OCD) · Areas of life affected beyond obsessions and routines · Non-verbal and physical signs (facial expression, eyes, personal space, hands, gait, conversation)
+- Concepts: `neurodiverse-relationships`, `psychiatric-diagnosis`, `insistence-on-sameness`, `neurodivergent-communication`, `obsessive-compulsive-disorder`, `special-interests-hyperfocus` · also relevant to: Relationships & Family, Psychiatry & Mental Health
+
+## The Other Half of Asperger Syndrome (Autism Spectrum Disorder)  (`the-other-half-of-asperger-syndrome`) — domain “Diagnosis and professional help”
+
+Channel skill (adopt its persona and constraints): `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+
+### Seeking an adult Asperger diagnosis and specialist couples counselling
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/diagnosis-and-help/seeking-adult-asperger-diagnosis.md` · 4 passages · pp. 28–38
+- Light version: `sources/books/the-other-half-of-asperger-syndrome/notebooklm/diagnosis-and-help.md`
+- How Maxine Aston advises a couple to approach an adult Asperger syndrome (ASD) assessment: whose decision it is, why awareness and acceptance matter more than the formal label, what denial does to the relationship, the practical route from GP to a specialist assessment based on developmental history, how each partner may react to a positive diagnosis, and why couples counselling tends to fail unless the counsellor recognises AS.
+- Answers: Who should decide whether an adult gets assessed for Asperger syndrome? · Should I push my partner to get an Asperger diagnosis? · Does a couple need a formal diagnosis to improve the relationship? · What happens to a relationship when the partner with Asperger syndrome is in denial? · How do we get referred for an adult Asperger assessment? · What will the clinician ask about during an adult Asperger assessment? · Why should both partners attend the GP visit and the assessment together? · How might each partner react to a positive diagnosis? · Why does ordinary couples counselling often fail when one partner has Asperger syndrome? · What should a couples counsellor do if they suspect Asperger syndrome?
+- Frameworks: The route to an adult diagnosis (decision → referral → assessment → positive diagnosis) · Awareness followed by acceptance as the first step · Information a clinician gathers for an adult AS diagnosis (developmental history checklist) · Counsellor's role when AS is suspected (recognise, signpost, refer, resume counselling)
+- Concepts: `psychiatric-diagnosis`, `neurodiverse-relationships`, `psychotherapy`, `patient-advocacy` · also relevant to: Psychotherapy & Inner Work, Relationships & Family, Psychiatry & Mental Health
+
+### After the diagnosis: acceptance, loss, anger and hope for the couple
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/diagnosis-and-help/after-asperger-diagnosis.md` · 3 passages · pp. 30–32
+- Light version: `sources/books/the-other-half-of-asperger-syndrome/notebooklm/diagnosis-and-help.md`
+- What Maxine Aston says happens emotionally after a partner is diagnosed with Asperger syndrome: taking time to accept it, explaining it to others with the dyslexia comparison, the non-AS partner's relief, exhaustion, loss and anger, why big decisions should wait until the anger has passed, and how the diagnosis lets past hurts be read differently, with realistic hope.
+- Answers: What should a couple do right after an Asperger syndrome diagnosis? · How do I explain Asperger syndrome to family and friends? · Why do I feel grief or loss after my partner was diagnosed with Asperger syndrome? · Is it normal to feel angry after my partner's AS diagnosis, and what should I do with it? · Should I leave my partner with Asperger syndrome now that I know? · How can I get comfort from a partner with AS who does not notice I need it? · What good can come from an Asperger syndrome diagnosis for the non-AS partner? · Can a relationship where one partner has Asperger syndrome succeed?
+- Frameworks: Dyslexia comparison for explaining Asperger syndrome to others · Telling your partner how you feel after the diagnosis (non-judgmental, direct, quiet time) · The explicit hug agreement · Wait until the anger burns out before deciding · Two positive pieces of information a diagnosis gives the non-AS partner
+- Concepts: `neurodiverse-relationships`, `grief-and-loss`, `diagnosis-disclosure`, `stigma-and-acceptance`, `emotional-intelligence` · also relevant to: Relationships & Family, Mind & Emotions
+
+## Аутичное выгорание: инструменты  (`autistic-burnout-toolkit-ru`) — domain “Sensory needs and energy”
+
+Channel skill (adopt its persona and constraints): `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+
+### Discovering sensory triggers and soothing stimuli
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/sensory-triggers-and-soothing-stimuli.md` · 10 passages · pp. 28–37
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/sensory-needs-and-energy.md`
+- Why knowing your own sensory profile protects against further autistic burnout, plus the book's full example lists and self-assessment checklists of overloading sensory triggers and of soothing sensory input, sorted by lighting, sound, smell, taste, touch, visual input, movement, proprioception, temperature, environment, people, time and clothing.
+- Answers: Why should an autistic person in burnout map their sensory triggers and soothing stimuli? · What are common sensory triggers that overload autistic people? · Which lighting, sound or smell conditions can trigger sensory overload? · What sensory input can calm and soothe during autistic burnout? · How can I build a sensory-safe space for myself? · What proprioceptive input or clothing choices are soothing? · Can people and time pressure count as sensory triggers? · What checklist can I use to discover my own sensory triggers and soothers?
+- Frameworks: Sensory triggers — example overview (12 categories) · Discovering sensory triggers — self-assessment checklist (8 categories) · Soothing sensory stimuli — example overview (12 categories) · Discovering soothing sensory stimuli — self-assessment checklist (8 categories)
+- Concepts: `sensory-processing`, `autistic-burnout`, `self-care` · also relevant to: Rest & Burnout
+
+### Sensory comfort tools: self-soothing kit, safe foods and comfort playlists
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/sensory-kit-safe-foods-playlists.md` · 6 passages · pp. 38–50
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/sensory-needs-and-energy.md`
+- How to assemble a portable five-senses sensory self-soothing kit in three steps (with the book's full list of kit item ideas), how to build a safe-food list sorted into comfort foods, sensory foods and routine stabilizers to cut decision load during burnout, and how to prepare visual and audio playlists that act as "comfort blankets" during sensory overload.
+- Answers: How do I build a sensory self-soothing kit for autistic burnout? · What items can go into a sensory kit? · What is "safe food" and why make a safe-food list during burnout? · What is the difference between comfort food, sensory food and routine stabilizers? · What are examples of safe foods for each category? · What should go into a calming visual or audio playlist? · Why do pre-made lists and playlists help when executive function is overloaded?
+- Frameworks: Three steps to create a sensory self-soothing kit · Sensory kit item ideas (long-term sensory kit) · Safe food — three properties · Safe food preferences — three categories (comfort food, sensory food, routine stabilizers) · Visual playlist examples · Audio playlist examples
+- Concepts: `sensory-processing`, `executive-function`, `insistence-on-sameness`, `self-care`, `autistic-burnout` · also relevant to: Nutrition, Mind & Emotions, Rest & Burnout
+- Resources and links: 1 resources, 0 external links (section *Resources and links* of the file) · ★ Neurodivergent Insights: How to Build a Sensory Self-Soothing Kit
+
+### Energy sparks and energy drains
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/energy-sparks-and-drains.md` · 4 passages · pp. 41–44
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/sensory-needs-and-energy.md`
+- The book's model of energy sparks (things that add energy to your "energy bank account") and energy drains (things that quietly take it away) in autistic burnout, with its full lists of spark sources, spark examples and drain examples.
+- Answers: What are energy sparks and energy drains in autistic burnout? · Why does it matter to know what gives me energy and what takes it away? · What kinds of activities recharge an autistic person during burnout? · Can special interests drain me instead of recharging me? · Why is nature recommended for a burnt-out autistic nervous system? · What typically drains energy for autistic people? · Why do sudden routine changes exhaust me so much? · How does exercise add energy according to the book?
+- Frameworks: Energy sparks and energy drains (energy bank account model) · Sources of sparks (four sources) · Examples of sparks (five examples) · Examples of drains (five examples)
+- Concepts: `energy-management`, `autistic-burnout`, `special-interests-hyperfocus`, `sensory-processing`, `insistence-on-sameness`, `nature-and-restoration` · also relevant to: Energy & Resource, Rest & Burnout
+
+## Аутичное выгорание: инструменты  (`autistic-burnout-toolkit-ru`) — domain “Self-advocacy”
+
+Channel skill (adopt its persona and constraints): `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+
+### Self-advocacy equation and the self-disclosure thermometer
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/self-advocacy-equation-disclosure.md` · 11 passages · pp. 91–105
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-advocacy.md`
+- How a lack of accommodations and the difficulty of self-advocacy feed autistic burnout, why self-advocacy is hard for neurodivergent people, and the book's tool for doing it — the equation self-disclosure + request = self-advocacy, the 1–10 autistic self-disclosure thermometer, two worked examples and a four-step exercise for writing your own self-advocacy script.
+- Answers: How is self-advocacy connected to autistic burnout? · Why is it so hard for autistic and ADHD people to advocate for themselves? · What counts as self-advocacy? · What is the self-advocacy equation? · How much do I have to disclose about being autistic to ask for an accommodation? · What is the autistic self-disclosure thermometer and how do I build my own? · What does a self-advocacy request sound like in practice? · How do I write my own self-advocacy script step by step?
+- Frameworks: Self-advocacy equation (Самораскрытие + Просьба = Самоадвокация) · Autistic self-disclosure thermometer (1–10 levels of disclosure) · Create your own self-disclosure hierarchy (worksheet) · "Now it's your turn" — four-step exercise for writing a full self-advocacy script
+- Concepts: `self-advocacy-accommodations`, `diagnosis-disclosure`, `masking-camouflaging`, `autistic-burnout`, `rejection-sensitivity` · also relevant to: Rest & Burnout
+
+### Self-advocacy script library for everyday situations
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/self-advocacy-script-library.md` · 4 passages · pp. 99–102
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-advocacy.md`
+- The book's complete "Библиотека скриптов для самоадвокации" (self-advocacy script library) — 23 ready-made two-part request scripts (state the need, then ask for a specific adjustment) for eating out, doctor visits, phone calls, social events, work meetings, educational settings and job interviews, reproduced verbatim with translations.
+- Answers: What can I say to ask for a quieter table or a dish without a texture I can't stand at a restaurant? · How do I ask a doctor for a written summary or permission to record instructions? · What phrases help me ask for a written summary after a phone call? · How can I ask for breaks or a quieter spot at a social event? · How do I ask for turn-taking or meeting summaries at work meetings? · What accommodations can I request in class (visuals, practical examples, recaps)? · How can I ask for interview questions in advance or a quieter interview room? · How are the book's self-advocacy scripts structured so I can write my own?
+- Frameworks: Self-advocacy script library (Библиотека скриптов для самоадвокации) — 7 situations, 23 scripts · Two-part script structure (need statement + concrete request)
+- Concepts: `self-advocacy-accommodations`, `neurodivergent-communication`, `patient-advocacy`, `sensory-processing`, `workplace-inclusion` · also relevant to: Chronic Illness & Disability
+
+### Requesting accommodations at work and school, and autistic support networks
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-advocacy/accommodation-requests-and-resources.md` · 3 passages · pp. 106–108
+- Light version: `sources/books/autistic-burnout-toolkit-ru/notebooklm/self-advocacy.md`
+- Why burnout recovery is the moment to review which accommodations you have and which to add, four example accommodations (flexible hours, quiet workspace, sensory-friendly environment, written communication), the JAN resource, a full copy-ready accommodation request letter template, and a list of online autistic self-advocacy communities.
+- Answers: What accommodations can an autistic person ask for at work or school? · Why should I review my accommodations while recovering from autistic burnout? · Where can I find ideas for workplace accommodations? · How do I write a letter requesting accommodations? · What should an accommodation request letter contain? · Do I have to disclose my diagnosis when asking for accommodations? · Which online autistic communities and self-advocacy networks does the book recommend?
+- Frameworks: Four example accommodations (flexible hours, quiet workspace, sensory-friendly environment, communication accommodations) · Accommodation request letter template (шаблон письма об аккомодациях) · List of autistic-oriented online resources
+- Concepts: `workplace-inclusion`, `self-advocacy-accommodations`, `autistic-burnout`, `diagnosis-disclosure`, `community-belonging` · also relevant to: Leadership & Organizations, Chronic Illness & Disability, Rest & Burnout
+
+## Стратегии маскинга (камуфляжа)  (`strategii-maskinga`) — domain “Camouflaging and neurodivergent social differences: self-assessment workbook”
+
+Channel skill (adopt its persona and constraints): `sources/books/strategii-maskinga/agent-kb/SKILL.md`
+
+### Camouflaging strategies checklist: compensation, masking and assimilation (Part A)
+- File: `sources/books/strategii-maskinga/topics/camouflaging-self-assessment/camouflaging-strategies-checklist.md` · 3 passages · pp. 1–3
+- Light version: `sources/books/strategii-maskinga/notebooklm/camouflaging-self-assessment.md`
+- The workbook's Part A self-assessment checklist sorts camouflaging signs into three groups: compensation (8 signs), masking (7 signs) and assimilation (8 signs), each with an "Other" line. It is followed by a five-question reflection exercise on where one chosen trait came from, how it helped, what it cost and when it was not needed.
+- Answers: What are the three types of camouflaging strategies in the Strategies of Masking workbook? · What are signs of compensation strategies in autistic camouflaging? · What are signs of masking strategies (body language, eye contact, impression management)? · What are signs of assimilation strategies, such as pretending to be "normal"? · How do I use the Part A camouflaging checklist on myself? · Is the camouflaging checklist only for autistic people? · What reflection questions does the workbook ask about one camouflaging trait? · How can I work out where my masking behaviour came from and what it costs me?
+- Frameworks: Part A camouflaging checklist (compensation / masking / assimilation strategies) · Part A reflection exercise (five questions on one camouflaging trait)
+- Concepts: `masking-camouflaging`, `self-reflection-tools`, `neurodiversity`, `neurodivergent-communication` · also relevant to: Psychotherapy & Inner Work
+
+### Neurodivergent social differences checklist and respectful self-talk (Part B)
+- File: `sources/books/strategii-maskinga/topics/camouflaging-self-assessment/neurodivergent-social-differences-checklist.md` · 3 passages · pp. 4–6
+- Light version: `sources/books/strategii-maskinga/notebooklm/camouflaging-self-assessment.md`
+- The full Part B checklist of common neurodivergent social differences (30 tick-box traits plus an "Other" line) used to spot where one's social style departs from neurotypical norms, and the four-question exercise that follows it, which looks at how you cope with one key difference outwardly and inwardly and asks how to make your self-talk more respectful of your own way of thinking.
+- Answers: What social differences are common among autistic, ADHD and other neurodivergent people who camouflage? · Is there a checklist to find out where my social style differs from neurotypical norms? · How do I fill in Part B of the camouflaging self-assessment? · What questions should I ask myself about the social difference that causes me the most conflict? · How can I change my inner dialogue about my social differences? · Which sources is the Part B checklist based on? · Is preferring one-on-one conversations, needing alone time or disliking touch a neurodivergent trait?
+- Frameworks: Part B checklist of common neurodivergent social traits/differences · Part B exercise (four reflection questions on coping and self-talk)
+- Concepts: `neurodivergent-communication`, `masking-camouflaging`, `self-compassion`, `self-reflection-tools`, `special-interests-hyperfocus`, `sensory-processing` · also relevant to: Psychotherapy & Inner Work
+- Resources and links: 1 resources, 0 external links (section *Resources and links* of the file)
+
 ## Also relevant — topics filed under another area
 
 These topics' primary area is elsewhere, but they substantially teach this subject too. Read them like the topics above (same rules: the channel's skill first, then the file in full).
@@ -857,4 +1216,319 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - File: `sources/books/nd-friendly-dbt-workbook/topics/nd-emotional-regulation/window-of-tolerance-dysregulation.md` · channel skill: `sources/books/nd-friendly-dbt-workbook/agent-kb/SKILL.md`
 - Explains Dr. Dan Siegel's Window of Tolerance as the book uses it (hyperarousal, zone of tolerance, hypoarousal, with the full lists of signs of each), gives the worksheet for mapping your own window, defines emotional regulation and dysregulation, lists the eight factors that make regulation harder for neurodivergent people and the eight ways dysregulation can look, and frames DBT skills as the way back into the window.
 - Concepts: `emotional-regulation`, `trauma-and-nervous-system`, `dialectical-behavior-therapy`, `executive-function`, `alexithymia`
+
+### The Breath Foundation: fundamental and belly breathing scripts  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/fundamental-and-belly-breathing.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- How Ron Rubio's Pathfinder mentoring opens every session with breath awareness and small sure steps, anchors goals in the breath, counts exercises in breath cycles, uses short breathing breaks in classrooms, and teaches the scripted fundamental breathing (in through the nose, out through the mouth) and belly breathing exercises with their common errors.
+- Concepts: `somatic-regulation`, `emotional-regulation`, `stress-and-anxiety`, `goal-setting`
+
+### Misogi breathing: clearing the slate for transitions and after meltdowns  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/misogi-clearing-breath.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's misogi ("purification") breathing, which he calls "clearing the slate" or "emptying the cup": what it is for (pausing before transitions, coming down from meltdowns, letting go of anchors left by past failures), why the emptied space has to be filled with positive mentoring, the white-light visualization, the kinesthetic version for clients who cannot visualize, and the full 12-step misogi-with-movement script with its figure cues.
+- Concepts: `somatic-regulation`, `meltdowns-shutdowns`, `guided-visualization`, `insistence-on-sameness`, `aphantasia`
+
+### Taming the 'chattering mind': mindfulness and clearing the mind space  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/chattering-mind-mindfulness.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's account of the "chattering mind" (unchecked inner dialogue drawn from memories and fantasies), why it pulls ASD/AS students out of the present and into fixation on past failure, how memories are triggered by sensory cues, and the full seven-step "Clearing the mind space" white-light visualization with the teaching mantra "You control your mind".
+- Concepts: `meditation-mindfulness`, `rumination`, `guided-visualization`, `neurodiversity`
+
+### 'Clear vase' visualization for a fragmented self-image and trauma  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Mind & Emotions
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/breath-and-mind-foundation/clear-vase-visualization.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's three-step foundation (focus on the breath → clear the mind → accomplish what you want), his holistic view of the client as a whole person, and the complete 25-step "Clear vase" body misogi script, a guided visualization in which a transparent body-shaped vase is filled with a healing colored liquid to counter the fragmented self-image left by injury, surgery, abuse, bullying-related trauma and ASD.
+- Concepts: `guided-visualization`, `self-identity`, `trauma-and-nervous-system`, `embodiment`, `self-esteem`
+
+### Standing on your own two feet: motor challenges in ASD and the basic points of alignment  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/points-of-alignment-standing.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's account of the motor, balance and body-awareness difficulties he sees in people with ASD/AS and their social cost, the postural damage done by heavy backpacks and screens, and the Pathfinder "Basic points of alignment", an eight-step standing method from tripod feet to a neutral head that ends in "pro-active standing".
+- Concepts: `dyspraxia`, `embodiment`, `sensory-processing`, `strength-and-balance-training`
+
+### Posture and energy flow: floor exercise with a dowel and 'Sitting on your throne'  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/posture-floor-exercise-sitting-throne.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's account of posture as the non-verbal expression of the inner self and as the condition for free energy flow (the kinked-hose image), why posture collapses in young people with Asperger's Syndrome, and two scripted exercises to read aloud to a group — the basic floor exercise with a dowel for the upper back and the pro-active "Sitting on your throne" sitting exercise — plus posture self-check questions.
+- Concepts: `embodiment`, `trauma-and-nervous-system`, `depression`
+
+### Presence and extension: character mimic and the unbreakable arm  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/grounding-posture-presence/presence-and-extension.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- What Ron Rubio means by presence and extension, why he considers them essential for empowering withdrawn people with Asperger's syndrome (AS) / autism spectrum disorder (ASD), how he builds presence by affirming inner strengths alongside body awareness, and the complete scripts for two group exercises he reads aloud — the theater "character mimic" exercise and the aikido "unbreakable arm" exercise. It also covers the closing instructor's note on the "throne" sitting posture and the opening of his section on balancing.
+- Concepts: `embodiment`, `self-esteem`, `martial-arts`, `guided-visualization`
+
+### Moving as one piece: vision–intention–planning strategy and the proper walking exercise  — *also relevant* · Mind/Body Techniques for Asperger's Syndrome (`mind-body-techniques-for-aspergers`) · primary area: Movement & Body
+- File: `sources/books/mind-body-techniques-for-aspergers/topics/power-of-movement/moving-as-one-piece-walking.md` · channel skill: `sources/books/mind-body-techniques-for-aspergers/agent-kb/SKILL.md`
+- Ron Rubio's three-step mentoring strategy for teaching movement (vision, intention, planning), his mantra "Movement disrupts stagnation", the martial-arts idea of "moving as one piece", his catalogue of walking types (general, social/strutting and ASD-specific), and the complete 26-step scripted Pathfinder proper-walking exercise ending in grounded heel–ball–toe walking.
+- Concepts: `dyspraxia`, `embodiment`, `physical-activity`, `executive-function`, `martial-arts`
+
+### What relationships are for: mutuality, responsibility and readiness  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/discovering-relationships/purpose-of-relationships-and-readiness.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- How Wendy Lawson frames what relationships are for (the five Cs, mutuality, sharing the load), how to tell damaging relationships from ordinary ups and downs, how her monotropic "all-or-nothing" attachment worked, the self-questions she uses to sort out what she is and is not responsible for, and how to approach readiness, family objections, friendship rules and role models.
+- Concepts: `relationships-family`, `neurodiverse-relationships`, `boundaries`, `domestic-abuse`, `community-belonging`, `monotropism`
+
+### Dating, attraction, flirting and coping with rejection ('freeze framing')  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/discovering-relationships/dating-attraction-and-rejection.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's guidance for autistic (ASD) readers on first dates, handling desperation by delaying gratification, understanding attraction and the panic it can cause (explained through monotropism and literal thinking), checking whether attraction is mutual and asking someone out, reading smiles and flirting, choosing where to meet people (pubs and clubs vs personal columns), going "steady as she goes", disclosing a diagnosis, and recovering from rejection, including letting go of being "frozen" in anger or fear ("freeze framing").
+- Concepts: `dating-and-courtship`, `romantic-love`, `rejection-sensitivity`, `emotional-regulation`, `diagnosis-disclosure`, `monotropism`
+
+### Love, expectations and reassurance in autistic partnerships  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/being-in-a-partnership/love-expectations-and-reassurance.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- How Wendy Lawson reframes partnership for autistic people — questioning the norm that happiness requires a partner, replacing parents' "will they marry?" with "can they live interdependently?", handling conflicts between two monotropic partners, treating love as an act of will, telling healthy from overbearing expectations, negotiating different reassurance needs, coping with separation anxiety and protecting time alone.
+- Concepts: `neurodiverse-relationships`, `romantic-love`, `monotropism`, `attachment-theory`, `couple-conflict-resolution`, `self-care`
+
+### Sensory issues, touch and sexual intimacy, including the legacy of sexual abuse  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/being-in-a-partnership/sensory-issues-and-sexual-intimacy.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- How differing needs for touch and sensory input shape sexual intimacy for autistic people and their partners, how childhood sexual abuse can affect later sexual life, practical ways to raise touch thresholds and explain sensory needs (touch, voice, smell, jewellery, textures), how to think about unusual turn-ons, and two discussion tools — the Trust and Sexuality worksheet and the Sensory Profile Discussion Sheet.
+- Concepts: `sensory-processing`, `sexuality-and-intimacy`, `sexual-abuse`, `neurodiverse-relationships`, `neurodivergent-communication`
+
+### Being autistic and gay, bisexual or transgender  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/sexual-orientation-and-gender-identity/autistic-and-lgbt.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's chapter on growing up autistic and bisexual, homosexual or transgender. It separates gender identity from sexual attraction, explains why society judges cross-gender behaviour by different standards, describes double-minority status, bisexual confusion, the author's own gender dysphoria and monotropic cross-gender focus, and gives practical ways to accept yourself, resist negative influences, find partners in accepting communities and reduce stress.
+- Concepts: `sexual-orientation-gender-identity`, `stigma-and-acceptance`, `gender-expectations`, `suicide-and-self-harm`, `stress-and-anxiety`, `puberty-and-adolescence`
+
+### Empathy, honesty and what to share with a partner  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/making-it-work-and-safe-place/empathy-honesty-and-sharing.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's case that autistic people do not lack empathy but feel it through attachment, sometimes too strongly because of monotropism, and her guidance on telling a partner what is happening (since nobody reads minds), being honest with tact, not over-sharing, and when it is right to keep something back (the "who is it for?" motive test).
+- Concepts: `empathy`, `double-empathy`, `attachment-theory`, `neurodiverse-relationships`, `monotropism`, `nonviolent-communication`
+
+### Communication and good arguments: processing time, 'I' statements and checking concepts  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/making-it-work-and-safe-place/communication-and-good-arguments.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's guidance for autistic people (and their partners) on healthy disagreement, asking for processing time, choosing which "storms" to weather, avoiding hasty promises, using 'I' statements instead of accusing 'you' phrases, checking that each partner's concepts match (including opposite stress responses), building confidence through being known, and the role of forgiveness.
+- Concepts: `couple-conflict-resolution`, `neurodivergent-communication`, `nonviolent-communication`, `neurodiverse-relationships`, `self-advocacy-accommodations`
+
+### Couple activities and autism worksheets for partners  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/making-it-work-and-safe-place/couple-activities-and-worksheets.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- The book's two appendices for couples — fun team activities and word games (dancing, videos, cooking swaps, chess, themed alphabet lists, a relationships crossword and wordsearch) used as conversation pieces, and five worksheets for exploring the autism continuum and the effects of monotropism on cognition, language, socialization, trust and sexuality.
+- Concepts: `neurodiverse-relationships`, `hobbies-and-play`, `monotropism`, `self-reflection-tools`, `sexuality-and-intimacy`
+
+### Disclosing AS, choosing a partner and where to meet someone  — *also relevant* · The Asperger Love Guide (`the-asperger-love-guide`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-love-guide/topics/seeking-and-dating/disclosure-choosing-meeting.md` · channel skill: `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+- When and how the authors advise disclosing Asperger's syndrome (AS) to a partner, how to choose someone you genuinely like, why friendship is a strong basis for romance, how to approach someone without chat-up lines, and the pros and cons of each place to meet a partner (nights out, work, friends, shared interests, dating agencies, online dating, speed dating, instant messaging), with internet safety.
+- Concepts: `dating-and-courtship`, `diagnosis-disclosure`, `romantic-love`, `sensory-processing`
+
+### The first dates: planning, conversation, flirting and safety  — *also relevant* · The Asperger Love Guide (`the-asperger-love-guide`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-love-guide/topics/seeking-and-dating/first-dates-conversation-flirting.md` · channel skill: `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+- How the authors advise an Aspie to plan a first date (agreeing plans beforehand, choosing among cinema/theatre, a meal, drinks or a double date), hold a conversation built on genuine questions while balancing talking and listening, approach flirting despite non-verbal difficulties (the 55/38/7 figures), and keep safe on a date with someone new.
+- Concepts: `dating-and-courtship`, `neurodivergent-communication`, `stress-and-anxiety`, `sexuality-and-intimacy`
+
+### Making it official, dating etiquette, sex and consent  — *also relevant* · The Asperger Love Guide (`the-asperger-love-guide`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-love-guide/topics/seeking-and-dating/making-it-official-etiquette-sex.md` · channel skill: `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+- What the book advises for the second and third dates, how to ask to make a relationship official and cope with rejection, how to show feelings in the early relationship, general dating etiquette with a step-by-step way to start physical contact, and the authors' general rules on sex, contraception, consent and intimacy without sex.
+- Concepts: `dating-and-courtship`, `sexuality-and-intimacy`, `rejection-sensitivity`, `romantic-love`, `boundaries`
+
+### Everyday caring: fun, quality time, romance and touch sensitivity  — *also relevant* · The Asperger Love Guide (`the-asperger-love-guide`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-love-guide/topics/maintaining-and-long-term/caring-quality-time-romance-touch.md` · channel skill: `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+- How the book advises keeping a relationship alive day to day: agreeing with your partner on what counts as fun, caring for and protecting them, accepting change and past breakups, making quality time "little and often", compromising on romance through small gestures, and explaining touch sensitivity while finding other ways to be intimate, such as writing.
+- Concepts: `relationships-family`, `romantic-love`, `sensory-processing`, `sexuality-and-intimacy`
+
+### Disagreements, communication, partnership and love vs lust  — *also relevant* · The Asperger Love Guide (`the-asperger-love-guide`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-love-guide/topics/maintaining-and-long-term/disagreements-communication-love-vs-lust.md` · channel skill: `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+- How an Aspie can keep a relationship going: handling disagreements by learning to see the partner's point of view and never using violence, knowing the six AS communication difficulties, checking in with "Are we OK?", raising problems before they fester, working as a team toward shared goals, and telling love apart from lust with the authors' checklist.
+- Concepts: `relationships-family`, `neurodivergent-communication`, `double-empathy`, `empathy`, `romantic-love`
+
+### The long term: shared goals, splitting up, co-habiting and marriage  — *also relevant* · The Asperger Love Guide (`the-asperger-love-guide`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-love-guide/topics/maintaining-and-long-term/long-term-cohabiting-marriage.md` · channel skill: `sources/books/the-asperger-love-guide/agent-kb/SKILL.md`
+- How the authors suggest a couple where one or both partners have Asperger syndrome (AS) check that they want the same things long-term, compromise honestly or split up cleanly, treat moving in together as a test before life-long commitment, and think about marriage, genetic counselling and the kind of wedding.
+- Concepts: `relationships-family`, `romantic-love`, `behavioral-genetics`
+
+### Autism spectrum and Asperger syndrome: the diagnostic triad, IQ and history  — *also relevant* · An Exact Mind: An Artist with Asperger Syndrome (`an-exact-mind`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/an-exact-mind/topics/cognitive-theories-of-autism/autism-spectrum-and-asperger-diagnosis.md` · channel skill: `sources/books/an-exact-mind/agent-kb/SKILL.md`
+- How Baron-Cohen and Wheelwright define autism spectrum conditions (the diagnostic triad), how the studied population shifted across IQ bands from the 1960s to the 1990s, how Asperger Syndrome is distinguished from high-functioning autism, and the four qualities (precision, exactness, detail, systemizing) that they say any theory of the autistic mind must explain, from Peter Myers to the non-verbal tabla prodigy Sanjay.
+- Concepts: `psychiatric-diagnosis`, `neurodiversity`, `systemizing`
+
+### Mindblindness and the empathizing theory of autism  — *also relevant* · An Exact Mind: An Artist with Asperger Syndrome (`an-exact-mind`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/an-exact-mind/topics/cognitive-theories-of-autism/mindblindness-empathizing-theory.md` · channel skill: `sources/books/an-exact-mind/agent-kb/SKILL.md`
+- How the book defines empathizing (attributing mental states plus an automatic emotional response) and the mindblindness theory of autism; Peter Myers's objection that mindblindness is mutual between autistic and non-autistic people; and what the theory explains (Peter avoiding the phone and living alone, Sanjay's indifference to people) and fails to explain (exact art, exact rhythm analysis), which leads to the empathizing-systemizing theory.
+- Concepts: `double-empathy`, `empathy`, `mentalization`, `neurodivergent-communication`
+
+### Empathizing-systemizing (E-S) theory: the drive to systemize and its evidence  — *also relevant* · An Exact Mind: An Artist with Asperger Syndrome (`an-exact-mind`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/an-exact-mind/topics/cognitive-theories-of-autism/empathizing-systemizing-theory.md` · channel skill: `sources/books/an-exact-mind/agent-kb/SKILL.md`
+- How Baron-Cohen and Wheelwright define systemizing (analysing and building systems through input–operation–output rules, down to the lowest level of detail), the six kinds of systems, the inner drive in people with Asperger Syndrome to complete systems, the "exactness mechanism", and the clinical, survey, experimental and family evidence that systemizing is intact or superior in autism.
+- Concepts: `systemizing`, `special-interests-hyperfocus`, `behavioral-genetics`, `empathy`
+
+### Weak central coherence and executive dysfunction tested against Peter's art  — *also relevant* · An Exact Mind: An Artist with Asperger Syndrome (`an-exact-mind`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/an-exact-mind/topics/cognitive-theories-of-autism/central-coherence-executive-dysfunction-tested.md` · channel skill: `sources/books/an-exact-mind/agent-kb/SKILL.md`
+- How Simon Baron-Cohen and Sally Wheelwright test the executive dysfunction and weak central coherence theories of autism against Peter Myers's planned, globally coherent, illusion-based Hand pictures (and the art of Stephen Wiltshire and Nadia), why they argue systemizing explains part-to-whole understanding that weak coherence cannot, and how Peter's own footnotes push back on the claim that he plans.
+- Concepts: `weak-central-coherence`, `executive-function`, `systemizing`, `sensory-perception`
+
+### Gifts and difficulties of an exact mind  — *also relevant* · An Exact Mind: An Artist with Asperger Syndrome (`an-exact-mind`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/an-exact-mind/topics/cognitive-theories-of-autism/gifts-and-difficulties-of-exact-mind.md` · channel skill: `sources/books/an-exact-mind/agent-kb/SKILL.md`
+- How Baron-Cohen and Wheelwright explain the 'exactness mechanism' behind strong systemizing in Asperger Syndrome (AS) — its gifts (precise memory, detailed collections, rule-based jobs, art that shows global coherence) and its difficulties (ambiguous questions, approximation, pedantic over-detailed speech, feeling like a 'binary boy') — illustrated by Peter Myers and other people with AS.
+- Concepts: `systemizing`, `neurodivergent-communication`, `neurodiversity`, `weak-central-coherence`, `workplace-inclusion`
+
+### Why Asperger/neurotypical couples struggle and how to use the workbook  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/understanding-as-nt-difference/why-as-nt-couples-struggle.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why a neurotypical (NT) partner and a partner with Asperger syndrome (AS) are drawn to each other, how courtship hides the problems that come later, how each partner ends up suffering (NT loneliness and affection deprivation; the AS partner feeling always wrong and criticised), and how the book's terminology and trial-and-error worksheets are meant to be used.
+- Concepts: `neurodiverse-relationships`, `romantic-love`, `dating-and-courtship`, `cassandra-syndrome`, `self-esteem`
+
+### Eagle and Zebra: different needs, theory of mind and overload  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/understanding-as-nt-difference/eagle-and-zebra-different-needs.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- How Maxine Aston explains the gap between an Asperger (AS) partner and a neurotypical (NT) partner — the "different species" Eagle-and-Zebra parable of different "food" and "environments", Rita Carter's PET-scan findings on logic versus theory of mind, how working people out by logic leads to overload, meltdown and lost memories, and the "back to back on a mountain" picture of different perspectives.
+- Concepts: `neurodiverse-relationships`, `double-empathy`, `systemizing`, `meltdowns-shutdowns`, `empathy`
+
+### Logical vs emotional wavelengths and rules for giving important messages  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/as-nt-communication/wavelengths-and-message-rules.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why communication between an Asperger (AS) and a neurotypical (NT) partner breaks down — the self-reinforcing withdrawal cycle and Maxine Aston's two-transceivers model (linear logical FM vs zigzag emotional FM) — and the practical rules she gives for delivering important messages: one thing at a time, nine situations in which never to give them, opening with the partner's name and counting to ten (Wendy Lawson), and physical memory aids.
+- Concepts: `neurodivergent-communication`, `neurodiverse-relationships`, `double-empathy`, `executive-function`
+
+### Feelings in Colour chart: naming emotions with colours and numbers  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/as-nt-communication/feelings-in-colour-chart.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why the AS partner often cannot put feelings into words (alexithymia, underdeveloped theory of mind) and how Maxine Aston's Feelings in Colour chart replaces emotion words with agreed colours plus a 1–10 intensity number — a "cognitive shortcut" — including a colour for needing space, a colour for love, combining colours, the example chart, the 8-step instructions and the blank worksheet.
+- Concepts: `alexithymia`, `emotional-intelligence`, `neurodivergent-communication`, `neurodiverse-relationships`
+
+### The card communication system: red, yellow and green cards  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/as-nt-communication/card-communication-system.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Maxine Aston's "card communication system" (carding system). AS and NT partners use red, yellow and green cards, shown or spoken, to signal danger, uncertainty or understanding without words that could be taken as criticism. The file covers the breakdown scenario the system is meant to prevent, the example card meanings, the instructions for using it, the blank worksheet, and the rule that a red card pauses a subject but does not close it.
+- Concepts: `neurodivergent-communication`, `couple-conflict-resolution`, `rejection-sensitivity`, `neurodiverse-relationships`
+
+### Good arguing: three rules, anger thermometer, whole sentences and the unresolved-issues bucket  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/as-nt-communication/good-arguing-and-unresolved-issues.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Maxine Aston's method for arguing well in an Asperger (AS) / neurotypical (NT) couple. It covers the three rules for good arguing, the 'pebbles in the bucket' image for stored grievances, the 1–10 frustration or anger thermometer with calming strategies, the whole sentence strategy with four worked examples, and the bucket-and-notes method with the Unresolved Issues sheets for dealing with old issues one at a time.
+- Concepts: `couple-conflict-resolution`, `emotional-regulation`, `nonviolent-communication`, `domestic-abuse`, `neurodiverse-relationships`
+
+### Non-verbal communication: intonation test and MAD (Misread And Dodgy) moments  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/as-nt-communication/nonverbal-intonation-mad-moments.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why the AS partner misreads the NT partner's looks and tone of voice, how long-term assumptions ("you know me by now") turn into misunderstandings, the Intonation test worksheet a couple can try for fun, and Maxine Aston's eight rules for handling MAD (Misread And Dodgy) moments.
+- Concepts: `neurodivergent-communication`, `double-empathy`, `neurodiverse-relationships`, `rejection-sensitivity`
+
+### Socialising as a couple: signals, Important Socialising Rules and time apart  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/social-life-and-intimacy/socialising-rules-and-signals.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why the AS partner often feels uncomfortable socially and comes across as brutally honest, how a couple can agree prearranged signals and a written list of Important Socialising Rules (with the book's six sample rules and nine-step worksheet instructions), why the AS partner's social resources run out quickly so separate social time should be accepted without guilt, why cards, presents and celebrations are hard for the AS partner, and how rules must be adjusted to new contexts with the NT partner acting as social guide.
+- Concepts: `neurodiverse-relationships`, `neurodivergent-communication`, `energy-management`, `meltdowns-shutdowns`, `self-advocacy-accommodations`
+
+### Present lists and surprise celebrations  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/social-life-and-intimacy/present-lists-and-surprise-celebrations.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why AS (Asperger syndrome) partners often skip cards, gifts and surprise outings (upbringing, not wanting gifts themselves, lack of theory of mind and fear of getting it wrong), and Maxine Aston's present-list and "places to celebrate" list method, with its instructions for both partners and the five worksheets, so special occasions stop causing hurt.
+- Concepts: `neurodiverse-relationships`, `rituals`, `double-empathy`
+
+### Sex and intimacy: desire signals, wooing lists and sensory sensitivity  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/social-life-and-intimacy/sex-intimacy-sensory.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Maxine Aston's chapter on sexual issues in AS/NT (Asperger/neurotypical) couples — why sex is often a source of feeling used or deprived, how 'You are…' statements build intimacy, traffic-light and desire-colour signals and agreed signs for communicating desire, the wooing list exercise, sensory sensitivity in sex (with a full sense-by-sense list), and playful pet names for sexual body parts as a new sexual language.
+- Concepts: `sexuality-and-intimacy`, `sensory-processing`, `neurodiverse-relationships`, `romantic-love`
+
+### Parenting with an AS parent: developmental stages and family house rules  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/family-and-home-life/parenting-and-house-rules.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why a parent with Asperger syndrome (AS) can expect too much of a child or get distracted from the child's safety, how learning child developmental stages helps, how a family agrees house rules in a structured meeting (with the book's example list and step-by-step instructions), and why the neurotypical (NT) parent may feel they are raising an "extra child".
+- Concepts: `relationships-family`, `neurodiverse-relationships`, `double-empathy`
+
+### Special interests and time awareness at home  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/family-and-home-life/special-interests-and-time-awareness.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why the AS partner's special interest matters (relaxation, mood, a contribution to the family), when it becomes a problem and how agreed written timetables and shared interests restore balance; and how AS partners tend to be either ruled by the clock or unaware of time, with the Time Awareness sheet that translates task durations into the length of the AS partner's favourite activities.
+- Concepts: `special-interests-hyperfocus`, `executive-function`, `insistence-on-sameness`, `neurodiverse-relationships`
+
+### Selective hearing and organising household priorities  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/family-and-home-life/selective-hearing-and-priorities.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Why an AS partner can get stuck on one part of a conversation they hear as criticism ("selective hearing") and what the NT partner can do to calm it; why AS partners find it hard to prioritise tasks (central executive function); and the red/green Organising Priorities list, with Maxine Aston's worked example and her rules for filling it in.
+- Concepts: `executive-function`, `goal-setting`, `rejection-sensitivity`, `couple-conflict-resolution`, `neurodiverse-relationships`
+
+### Who to tell about the diagnosis: children, family, friends and employers  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/disclosure-cassandra-difference/who-to-tell-about-diagnosis.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- How a couple affected by Asperger syndrome can decide together whom to tell about the diagnosis (children, the AS partner's parents and in-laws, friends, employers and colleagues), Maxine Aston's two blindfold exercises for explaining AS to a child, the Who to Tell benefits/costs worksheet with its six-step instructions, and why to say 'affected by Asperger syndrome' rather than 'I have Asperger syndrome'.
+- Concepts: `diagnosis-disclosure`, `neurodiverse-relationships`, `relationships-family`
+
+### Cassandra and CADD (Cassandra affective deprivation disorder) in the NT partner  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/disclosure-cassandra-difference/cassandra-cadd.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- Maxine Aston's account of "Cassandra" and CADD (Cassandra affective deprivation disorder) — the emotional deprivation an NT partner can suffer in a relationship with an AS partner. It covers the myth behind the name, how the term evolved, why CADD is a secondary, situational, "no blame" condition, its causes (alexithymia, lack of theory of mind, not being believed), the full symptom checklist, and the two "Preventing CADD" worksheets with their five-step instructions.
+- Concepts: `cassandra-syndrome`, `neurodiverse-relationships`, `alexithymia`, `self-care`, `depression`
+
+### Difference can work: acceptance, decisions and couples' stories  — *also relevant* · The Asperger Couple's Workbook (`the-asperger-couples-workbook`) · primary area: Relationships & Family
+- File: `sources/books/the-asperger-couples-workbook/topics/disclosure-cassandra-difference/difference-can-work.md` · channel skill: `sources/books/the-asperger-couples-workbook/agent-kb/SKILL.md`
+- How Maxine Aston says an AS/NT couple can make difference work (trial and error, acceptance, focusing on positives, the NT partner looking elsewhere for what the AS partner cannot give), when a couple should decide whether to stay, how denial and therapy fit in, and the first-hand accounts of Mark and Sennur on diagnosis, clear communication, not keeping score and goodwill.
+- Concepts: `neurodiverse-relationships`, `stigma-and-acceptance`, `psychiatric-diagnosis`, `nonviolent-communication`
+
+### Initial attraction to an Asperger partner and the end of the honeymoon  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/how-asperger-couples-form/initial-attraction-and-honeymoon.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- What, according to Maxine Aston's research, draws partners to someone with Asperger syndrome (kindness and gentleness, boyish naivety, a "feminine side", age not mattering, being a good provider, shared interests, being the partner's obsession, a whirlwind romance, "love is blind"), and how the relationship changes once the courtship effort stops after marriage, leaving the non-AS partner confused and often heading for counselling.
+- Concepts: `romantic-love`, `neurodiverse-relationships`, `dating-and-courtship`, `special-interests-hyperfocus`, `systemizing`
+
+### Living with an Asperger partner: individual differences and the 'social guide' role  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-couple-communication/living-with-asperger-partner-social-guide.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Why no single strategy fits every couple where one partner has Asperger syndrome, which factors decide how severe the shared problems become, how differently AS shows itself from person to person, and why the non-AS partner acts as a "social guide" who should know what is AS and what is a choice.
+- Concepts: `neurodiverse-relationships`, `self-advocacy-accommodations`, `neurodivergent-communication`, `relationships-family`
+
+### Literalness, ambiguity and non-verbal signals: 'say what you mean' and 'never assume'  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-couple-communication/literalness-nonverbal-never-assume.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Why communication is the most-cited problem in couples where one partner has Asperger syndrome (literal interpretation, pragmatic and non-verbal difficulties, advice heard as criticism, sensitivity to ridicule), and Maxine Aston's rules for coping — be precise and direct ("say what you mean and mean what you say"), take breaks, agree practical strategies such as an exit strategy for social events, and never assume either partner can read the other's mind or signals.
+- Concepts: `neurodivergent-communication`, `double-empathy`, `neurodiverse-relationships`, `rejection-sensitivity`
+
+### Complete messages, 'I' statements and respond-don't-react  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-couple-communication/complete-messages-i-statements.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Maxine Aston's communication strategies for the non-Asperger partner — choosing the right time and place, giving "complete messages" (facts, thoughts, feelings, needs), replacing accusatory "you" statements with "I" statements, responding rather than reacting, and never assuming the other knows what you think or feel — with her worked couple examples.
+- Concepts: `nonviolent-communication`, `neurodivergent-communication`, `neurodiverse-relationships`, `emotional-regulation`
+
+### Getting the message across: writing it down, incentives, the listening task and golden rules  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-couple-communication/getting-message-across-golden-rules.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Practical ways Maxine Aston recommends for getting messages across in a couple where one partner has Asperger syndrome — writing things down (letters, journals, diaries) with an agreed 24-hour reply, incentives that directly benefit the AS partner, phone/email, talking with the lights turned down, the two-minute listening task, one subject at a time — summed up in ten golden rules of communication.
+- Concepts: `neurodivergent-communication`, `nonviolent-communication`, `neurodiverse-relationships`, `motivation`
+
+### Anger in Asperger relationships: fear of confrontation, the colour system and fight/flight responses  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/anger-abuse-boundaries/anger-colour-system-fight-flight.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- How anger plays out when one partner has Asperger syndrome, as Maxine Aston describes it. The AS partner's outsized fear of confrontation and habit of reading anger where there is none; stopping rows early with agreed rules and a green/amber/red colour system; the harm of the non-Asperger partner's suppressed anger and positive outlets for it; respect and abuse in both directions; sudden "fight response" outbursts and "automatic pilot" triggers; and the more common "flight" shutdown.
+- Concepts: `emotional-regulation`, `meltdowns-shutdowns`, `neurodiverse-relationships`, `emotional-avoidance`, `depression`
+
+### Asperger syndrome cannot be blamed for everything: abuse, displaced anger and clear rules  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/anger-abuse-boundaries/asperger-no-excuse-abuse-boundaries.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Maxine Aston argues that Asperger syndrome (AS) never excuses violence, verbal abuse, control, gambling or infidelity. She describes the typical sudden, short-lived AS outburst and what it leaves behind, shows how anger can be displaced from somewhere else (the newspaper case), and gives practical ways to handle verbal abuse objectively and to set tight, explicit boundaries early.
+- Concepts: `domestic-abuse`, `boundaries`, `neurodiverse-relationships`, `emotional-regulation`, `meltdowns-shutdowns`
+
+### Sex and intimacy with an Asperger partner  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-shared-life/asperger-sex-intimacy.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Maxine Aston's account of how Asperger syndrome (ASD) shapes a couple's sex life — absence of intimacy that is not a lack of love, sex turned into a fixed routine or a pursuit of perfection, sex as communication, where sexual "knowledge" comes from, sensory sensitivity, how to communicate clearly and positively about sex, and fidelity.
+- Concepts: `sexuality-and-intimacy`, `neurodiverse-relationships`, `sensory-processing`, `insistence-on-sameness`
+
+### Parenting when one parent has Asperger syndrome  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-shared-life/asperger-parenting.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- How Maxine Aston sees parenting when one partner has Asperger syndrome — supporting an AS mother, preparing an AS father for pregnancy and birth, the period after the birth, negotiating house rules with lists and noticeboards, the teenage years, and the non-Asperger parent's role as mediator who must protect their own energy.
+- Concepts: `relationships-family`, `neurodiverse-relationships`, `self-care`, `neurodivergent-communication`
+
+### Money, special interests and routines: compromise and boundaries  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/asperger-shared-life/money-special-interests-routines.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- How Maxine Aston advises the non-Asperger partner to handle three areas of shared life (who controls the money and how to catch hidden debt, when an Asperger partner's special interest is a bonus, a financial risk or unacceptable, and how to stop rigid routines forming early, win small compromises and see the strengths behind routines).
+- Concepts: `special-interests-hyperfocus`, `insistence-on-sameness`, `money-management`, `boundaries`, `neurodiverse-relationships`
+
+### Socialising solutions: planning events, briefing, tasks and time out  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/asperger-socialising-solutions.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- Maxine Aston's account of the social problems couples meet when one partner has Asperger syndrome (introvert avoidance, extrovert over-performance, apparent flirting, literal interpretation, exaggeration, blunt honesty, not recognising danger, single focus) and her practical solutions — thinking ahead, the restaurant 'Asperger test', briefing on taboo topics, giving the partner a useful task chosen with care, and accepting time out instead of seeing it as desertion.
+- Concepts: `neurodivergent-communication`, `neurodiverse-relationships`, `self-advocacy-accommodations`, `sensory-processing`
+
+### Empathy, reciprocity and deciding whether to stay together  — *also relevant* · The Other Half of Asperger Syndrome (Autism Spectrum Disorder) (`the-other-half-of-asperger-syndrome`) · primary area: Relationships & Family
+- File: `sources/books/the-other-half-of-asperger-syndrome/topics/social-life-empathy-future/empathy-reciprocity-staying-together.md` · channel skill: `sources/books/the-other-half-of-asperger-syndrome/agent-kb/SKILL.md`
+- How Maxine Aston explains the Asperger partner's lack of empathy (as distinct from sympathy) and lack of reciprocity, how non-Asperger (NT) partners cope by keeping realistic expectations and externalising blame onto the syndrome, the positives of AS partners, the risk of losing one's sense of self, self-help routes, how to approach the stay-or-leave decision, and a list of sources of help.
+- Concepts: `empathy`, `double-empathy`, `neurodiverse-relationships`, `self-care`, `self-identity`
+
+### Autistic burnout recap and how to use the toolkit  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/autistic-burnout-recap-and-toolkit-use.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- What autistic burnout is according to the toolkit (a long-lasting state of global exhaustion, loss of skills and heightened sensitivity, driven by ongoing stress and masking), its three main characteristics, why self-care is central to recovery, and how to use the toolkit by trying only a few strategies to find one or two that work.
+- Concepts: `autistic-burnout`, `masking-camouflaging`, `self-care`, `sensory-processing`, `rest-and-recovery`
+
+### Affirmation cards for burnout recovery  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/burnout-affirmation-cards.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's complete set of ten printable affirmation cards for autistic burnout recovery, with the book's instructions for using them. The cards cover self-trust, letting go of guilt about needing time and solitude, worth that does not depend on productivity, accepting limits and one's own pace, and accepting one's own sensory experience.
+- Concepts: `self-compassion`, `self-esteem`, `autistic-burnout`, `shame`, `productivity-culture-critique`, `self-care`
+
+### Completing the stress cycle and nervous system resets  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/completing-the-stress-cycle.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's four-phase stress cycle model (stress activation, mobilization for action, removal of the stressor, body recovery that relies on safety signals), the eight ways it lists to complete the cycle, a daily 20-minute habit with a weekly habit tracker, and a 13-item menu of quick nervous-system reset ideas credited to Dr. Neff.
+- Concepts: `stress-cycle-completion`, `somatic-regulation`, `emotional-regulation`, `stress-and-anxiety`, `sensory-processing`, `habit-formation`
+
+### Sensory-friendly sleep and cognitive shuffling  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/self-care-and-calming/sensory-sleep-and-cognitive-shuffling.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's sleep-hygiene habits in four groups (routine, sleep environment, avoiding stimulants, healthy lifestyle), its sensory sleep checklist for sensory-sensitive people (darkness, sound, bedding, scent, airflow) with a prompt to build your own, and the cognitive shuffling technique for falling asleep and stopping rumination, with self-guided step-by-step instructions.
+- Concepts: `sleep-hygiene`, `sensory-processing`, `rumination`, `autistic-burnout`
+
+### Naming emotions: emotion wheel and emotion matrix  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Mind & Emotions
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/emotional-awareness-tools/emotion-wheel-and-matrix.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Five practices the toolkit offers for getting better at noticing and naming emotions (emotion wheel, emotion matrix, props such as music and photos, journaling, reading about characters' inner worlds), plus the full arousal-by-pleasantness emotion matrix with its emotion words and a daily "put a cross in the quadrant" exercise for days when words do not come.
+- Concepts: `alexithymia`, `emotional-intelligence`, `journaling`, `emotional-regulation`
+
+### Journaling prompts and burnout metaphors  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Mind & Emotions
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/emotional-awareness-tools/journaling-and-burnout-metaphors.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Why keeping a journal (written or art) helps when feelings are hard to put into words, five starter prompts about emotions in burnout and recovery, five community metaphors for how autistic burnout feels, and an exercise to create your own metaphor.
+- Concepts: `journaling`, `autistic-burnout`, `art-therapy`, `self-reflection-tools`
+
+### Knowing and holding boundaries in burnout  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/boundaries-in-burnout.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- Why knowing and firmly holding personal boundaries matters during autistic burnout and recovery (four benefits), the book's four steps for setting boundaries, 17 guiding questions across six life areas, and a "describe or draw your boundaries" worksheet.
+- Concepts: `boundaries`, `autistic-burnout`, `nonviolent-communication`, `energy-management`, `sensory-processing`, `self-advocacy-accommodations`
+
+### Gradual return to activity: pace yourself plan  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/gradual-return-to-activity-pacing.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's three-step "План постепенного возвращения к активности" (gradual return-to-activity plan) — list the activities that were too much during burnout, break each into small manageable steps, then pace yourself from easier to harder — with the book's worked example for social events and the blank planning and pacing worksheets.
+- Concepts: `pacing`, `autistic-burnout`, `rest-and-recovery`, `energy-management`
 

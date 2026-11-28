@@ -7,6 +7,8 @@ Cross-channel domain index: every knowledge base's topics on this subject. Open 
 - `sources/tg-channels/na-balanse/notebooklm/industry-1.md` — На балансе с Катей Стрельниковой · Wellness Industry, Gadgets & Longevity (part 1 of 2) (~11,133 words): Supplements: benefits and harms; Gadgets and trackers
 - `sources/tg-channels/na-balanse/notebooklm/industry-2.md` — На балансе с Катей Стрельниковой · Wellness Industry, Gadgets & Longevity (part 2 of 2) (~8,124 words): Wellness independence and industry critique; Longevity and aging
 - `sources/tg-channels/deep-mind2.0/notebooklm/biohacking-wellness-industry.md` — deep mind 2.0 · Biohacking & Wellness Industry (~12,000 words): Supplements and recovery protocols; Wellness industry, gadgets and trends
+- `sources/books/kachestvo-zhizni/notebooklm/physical-health-and-independence.md` — Качество жизни · Physical health and independence (~6,471 words): Health basics and prevention: disability paradox, check-ups, smoking and alcohol; Physical activity: WHO 150–300 minutes, strength and balance training; Nutrition basics: energy balance, protein, vegetables and the free-sugar limit; Sleep: 7–9 hours, sleep hygiene rules and when insomnia needs a doctor; Independence: mobility, daily functioning and getting a second medical opinion
+- `sources/books/kachestvo-zhizni/notebooklm/environment-and-money.md` — Качество жизни · Environment and money (~2,887 words): Healthy home environment: air quality, noise and a separate workspace; Money, income and life satisfaction
 
 ## На балансе с Катей Стрельниковой  (`na-balanse`) — domain “Wellness Industry, Gadgets & Longevity”
 
@@ -70,6 +72,70 @@ Channel skill (adopt its persona and constraints): `sources/tg-channels/deep-min
 - Concepts: `wellness-industry-critique`, `self-tracking`, `biohacking`, `rest-and-recovery` · also relevant to: Rest & Burnout
 - Resources and links: 8 resources, 9 external links (section *Resources and links* of the file) · ★ deep mind programmes for teams (Notion page); deep mind world (web app/site); Entrepreneur: Founders aren't treating recovery like a luxury anymore, they're treating it like a KPI; Guide on Silicon Valley wellness and outdoor trends (Dikiye outdoor post); Setters media: Будущее ментального здоровья (The future of mental health); TechCrunch: Ginger raises $50 million (on-demand mental health, 2020) …
 
+## Качество жизни  (`kachestvo-zhizni`) — domain “Physical health and independence”
+
+Channel skill (adopt its persona and constraints): `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+
+### Health basics and prevention: disability paradox, check-ups, smoking and alcohol
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/health-prevention-checkups-smoking-alcohol.md` · 5 passages · pp. 16–28
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/physical-health-and-independence.md`
+- How the book frames physical health (the WHO definition and the "disability paradox"), a WHO quality-of-life self-check on physical health, why and when to do a preventive medical check-up, and its case for cutting down or quitting smoking and drinking — including the 14 g alcohol dose, the 7-doses-a-week low-risk limit and the tenfold risk at 21 doses.
+- Answers: How does the WHO define health? · What is the disability paradox? · Can people with poor physical health still rate their quality of life as good? · What questions does the WHO quality-of-life questionnaire ask about physical health? · What is a medical check-up for and which diseases does it screen for? · Should I do a check-up if I already feel unwell? · How many years of life can quitting smoking give back? · Is there a safe or healthy dose of alcohol? · What counts as one standard dose of alcohol and what is a "small amount" per week? · How fast does alcohol risk grow with the number of doses?
+- Frameworks: WHO quality-of-life questionnaire — physical health questions (self-check) · Preventive medical check-up (чекап) · Alcohol dose arithmetic and risk bands (14 g dose; ≤7 doses/week; 21 doses)
+- Concepts: `preventive-health-screening`, `alcohol-free-living`, `smoking-cessation`, `quality-of-life`, `chronic-illness`, `longevity` · also relevant to: Chronic Illness & Disability
+
+### Physical activity: WHO 150–300 minutes, strength and balance training
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/physical-activity-strength-balance.md` · 3 passages · pp. 19–43
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/physical-health-and-independence.md`
+- How much moderate activity the WHO recommends (150–300 minutes a week plus two strength sessions) and how many years of life following it adds, why long sitting harms health, how grip strength relates to cardiovascular death risk, how to choose a sport, and how to test and train balance to cut the risk of falls.
+- Answers: How many minutes of physical activity a week does the WHO recommend? · How many years of life does meeting the WHO activity recommendation add? · Do short workouts count, or is one long weekend workout better? · Is sitting at a computer all day harmful even if I exercise? · How many strength training sessions a week should I do? · What does grip strength say about health and lifespan? · How do I choose which sport to do? · How can I test my balance at home? · How often and how long should I train balance to see results? · How can I train balance without going to a gym?
+- Frameworks: WHO weekly activity recommendation (150–300 min moderate activity + 2 strength sessions) · One-leg eyes-closed balance test · Balance training dose (3 times a week, 10–15 minutes)
+- Concepts: `physical-activity`, `strength-and-balance-training`, `longevity` · also relevant to: Movement & Body
+
+### Nutrition basics: energy balance, protein, vegetables and the free-sugar limit
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/nutrition-energy-protein-sugar.md` · 3 passages · pp. 21–23
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/physical-health-and-independence.md`
+- The book's four basic rules of healthy eating — don't overeat (and how to estimate your calorie needs and intake), eat enough protein (WHO 0.8 g/kg vs the 1–1.7 g/kg many researchers suggest), eat at least 400 g of vegetables and fruit a day, and keep free sugars within 5–10% of daily energy, with what counts as free sugar.
+- Answers: What are the basic rules of healthy eating according to the book? · How can I find out how many calories I need per day? · Do I have to count calories all the time? · How much protein should I eat per kilogram of body weight? · How much protein is in cottage cheese and chicken? · How many vegetables and fruits should I eat per day? · How much sugar does the WHO allow per day? · What counts as free sugar, and does the sugar in fruit count?
+- Frameworks: Four basic rules of healthy eating (don't overeat; enough protein; enough vegetables and fruit; less sugar) · Short calorie-observation method (track intake for a few days instead of permanently)
+- Concepts: `nutrition-basics`, `sugar-and-glucose`, `self-tracking` · also relevant to: Nutrition
+
+### Sleep: 7–9 hours, sleep hygiene rules and when insomnia needs a doctor
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/sleep-hygiene-and-insomnia.md` · 3 passages · pp. 24–26
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/physical-health-and-independence.md`
+- Why sleep is active maintenance work for the brain and body (rewiring neurons, clearing waste, rebalancing hormones) and needs 7–9 hours; the book's sleep-improvement rules (regularity first, a calm wind-down, no afternoon coffee, a dark cool bedroom, daylight in the morning); and the strict criteria for insomnia, when to see a somnologist or psychiatrist and why it is treated together with depression and anxiety.
+- Answers: How many hours of sleep does an adult need and why? · What does the body actually do during sleep? · What is the first rule for improving sleep? · Should I keep the same sleep schedule on weekends? · What sleep hygiene habits does the book recommend? · When is poor sleep actually insomnia? · Which doctor should I see about insomnia? · How are insomnia, depression and anxiety connected? · Is poor sleep linked to Alzheimer's disease and diabetes?
+- Frameworks: Sleep-setup rules (regularity first, wind-down, no afternoon coffee, dark and cool bedroom, daylight in the morning, no self-diagnosis) · Insomnia criteria and referral rule (3+ nights a week for 3 months → somnologist or psychiatrist)
+- Concepts: `sleep-hygiene`, `brain-health`, `circadian-rhythm`, `caffeine`, `stress-and-anxiety` · also relevant to: Sleep
+
+### Independence: mobility, daily functioning and getting a second medical opinion
+- File: `sources/books/kachestvo-zhizni/topics/physical-health-and-independence/independence-mobility-second-opinion.md` · 3 passages · pp. 41–44
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/physical-health-and-independence.md`
+- How the book, following WHO, defines the "level of independence" area of quality of life (mobility, managing daily tasks unaided, dependence on medication and medical care), the five self-assessment questions it asks about it, and its advice on getting a second medical opinion so that wrongly chosen treatment does not cost you your mobility.
+- Answers: What does WHO mean by independence as part of quality of life? · Who should care about the independence area — only older or disabled people? · What questions does the book's questionnaire ask to assess my level of independence? · When should I seek a second medical opinion? · How often do two doctors disagree on diagnosis and treatment? · How do I choose the doctor for a second opinion and what should I tell them? · Can treatment itself reduce my mobility? · Do I have a say in the choice of my treatment?
+- Frameworks: Level of independence questionnaire (5 questions) · Second medical opinion rules
+- Concepts: `patient-advocacy`, `quality-of-life` · also relevant to: Chronic Illness & Disability
+
+## Качество жизни  (`kachestvo-zhizni`) — domain “Environment and money”
+
+Channel skill (adopt its persona and constraints): `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+
+### Healthy home environment: air quality, noise and a separate workspace
+- File: `sources/books/kachestvo-zhizni/topics/environment-and-money/air-noise-home-workspace.md` · 6 passages · pp. 52–57
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/environment-and-money.md`
+- How the book frames the WHO "environment" domain of quality of life, with a five-question self-assessment, and what you can improve without moving house — outdoor and indoor air (the WHO fine-particle limit, online monitoring, a kitchen extractor, a HEPA purifier), noise (Russian sanitary limits of 40 dB by day and 30 dB at night, soundproof windows, noise-cancelling headphones) and a home workspace kept apart in space and time, with a 10–15-minute walk before and after work.
+- Answers: What does the WHO mean by "environment" as a domain of quality of life? · Which questions does the book's environment questionnaire ask? · How dangerous is big-city air, and how does Moscow rank on air quality? · What is the WHO limit for fine particles in the air? · Can indoor air be dirtier than outdoor air, and what helps at home? · What is a HEPA filter? · What noise levels are allowed in homes in Russia by day and at night? · How can I cut down noise at home? · How should I set up a workspace when working from home? · Why go for a walk before and after working from home?
+- Frameworks: Environment questionnaire (five self-assessment questions) · Home-office rules (three key findings — separate space, separate time, a "fake commute" walk)
+- Concepts: `environmental-health`, `remote-work`, `work-life-balance`, `quality-of-life`
+
+### Money, income and life satisfaction
+- File: `sources/books/kachestvo-zhizni/topics/environment-and-money/money-income-life-satisfaction.md` · 4 passages · pp. 58–61
+- Light version: `sources/books/kachestvo-zhizni/notebooklm/environment-and-money.md`
+- What the book reports about money and well-being — life satisfaction keeps rising with household income (no ceiling, per a 2021 analysis), each extra £1,000 a year is linked to about 3.5 more months of life in the UK, and why some neighbourhoods with average income live longer thanks to factors a person can influence (air, medicine, sport, community).
+- Answers: Does more money make you happier, or is there a point after which it stops mattering? · Is there a ceiling on how much income raises life satisfaction? · How is income linked to life expectancy? · How many months of life does an extra thousand pounds of income add? · Why do richer people live longer? · Should I be upset that I am not a millionaire? · Why do people in some areas live longer than others with the same income? · Which factors behind a long life can I influence regardless of income?
+- Frameworks: Reflection prompt — the WHO questionnaire money question · Reading the outliers — what to learn from areas that live longer at average income
+- Concepts: `income-and-wellbeing`, `happiness-wellbeing`, `longevity` · also relevant to: Society & Politics
+
 ## Also relevant — topics filed under another area
 
 These topics' primary area is elsewhere, but they substantially teach this subject too. Read them like the topics above (same rules: the channel's skill first, then the file in full).
@@ -118,4 +184,34 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - File: `sources/tg-channels/human-machine/topics/science-research-careers/biomedical-research-news.md` · channel skill: `sources/tg-channels/human-machine/agent-kb/SKILL.md`
 - Short research digests shared by the channel on sex differences in strength training, mitochondrial transplants, a mouse model for transgenerational epigenetic inheritance, lessons from the COVID pandemic, cryopreserved kidney transplants in rats, entropy and life, parabiosis in aging mice, a manifesto for a digital twin of the C. elegans nervous system, aspartame and memory in mice, and a cheaper and shorter treatment for multidrug-resistant tuberculosis — each with the numbers and the author's commentary.
 - Concepts: `biomedical-research`, `longevity`, `epigenetics`
+
+### Birren's approach: the case for factual, evidence-based color therapy  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Science & Research
+- File: `sources/books/color-psychology-and-color-therapy/topics/color-healing-history/birren-approach-evidence-based-color-therapy.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- Why Faber Birren wrote the book (to gather credible, scientifically tenable data on color psychology and therapy and win medicine back to it), how psychosomatic medicine revives color therapy, how the book treats mystics versus formal science, and the career and consulting cases (red room, billiard tables, mill walls, safety code, Navy) that the Introduction presents as proof of his practical method.
+- Concepts: `color-therapy`, `scientific-thinking`, `psychosomatic-medicine`, `color-psychology`, `workplace-safety`
+
+### The human aura: mystic color readings and early laboratory claims (Leadbeater, Kilner, Bagnall)  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Science & Research
+- File: `sources/books/color-psychology-and-color-therapy/topics/color-healing-history/human-aura-mystics-kilner-bagnall.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- How mystics and occultists (Babbitt, Hartmann, Panchadasi, Leadbeater, Paracelsus) read character, emotion and health from the colors of the human aura and tried to heal by mentally projected colors, and how borderline investigators (George Starr White, Walter J. Kilner, Oscar Bagnall) described, viewed and interpreted the aura with screens and filters — all with Faber Birren's skeptical assessment.
+- Concepts: `esoteric-healing`, `color-therapy`, `color-symbolism`, `guided-visualization`, `scientific-thinking`
+
+### 19th-century chromopathy: Pancoast, Babbitt, Hessey and their color prescriptions  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Science & Research
+- File: `sources/books/color-psychology-and-color-therapy/topics/color-healing-history/chromopathy-pancoast-babbitt-prescriptions.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- How color healing came back in late-19th-century America through S. Pancoast (red and blue light) and Edwin D. Babbitt (thermal, luminous and electrical primaries, the Thermolume, Chromo Disk and solar-charged water), how 20th-century disciples such as J. Dodson Hessey, C. G. Sander and C. E. Iredell built vibration theories and ailment-to-color prescription charts, and why Faber Birren treats all of it skeptically before turning to sober research.
+- Concepts: `color-therapy`, `history-of-medicine`, `phototherapy`, `esoteric-healing`, `wellness-industry-critique`
+
+### The electromagnetic spectrum and radiant-energy medicine: UV, infrared, X-rays and heliotherapy  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Science & Research
+- File: `sources/books/color-psychology-and-color-therapy/topics/biological-effects-of-light/electromagnetic-spectrum-radiant-energy-medicine.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- How Birren traces the understanding of light from Aristotle through Newton to the modern electromagnetic spectrum, then goes band by band (radio, infrared, visible, ultraviolet, X rays, gamma and cosmic rays) through their medical uses and hazards, the history of heliotherapy and Finsen, photosensitivity vs radiosensitivity, fluorescence diagnostics, and the dangers of high-frequency radiation.
+- Concepts: `phototherapy`, `history-of-medicine`, `biomedical-research`
+
+### Color prescriptions: the meaning of each hue, excitation and sedation sequences, and specs for hospitals, schools and homes  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Environment & Design
+- File: `sources/books/color-psychology-and-color-therapy/topics/functional-color-and-lighting/color-prescriptions-hospitals-schools-homes.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- Birren's practical "prescription of color": the conditions a color scheme must meet (aesthetic and methodical), the effects of red, orange, yellow, green, blue, purple and the neutrals, why variety and sequence beat monotony, his two hypothetical excitation and sedation sequences, room-by-room specifications for hospitals, schools, airplanes and ships, and homes, and his final conclusions on centrifugal versus centripetal color and light.
+- Concepts: `healing-environments`, `color-therapy`, `color-psychology`, `introversion-extraversion`, `lighting-ergonomics`
+
+### Keeping the brain sharp: neuroplasticity and cognitive reserve  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Mind & Emotions
+- File: `sources/books/kachestvo-zhizni/topics/psychological-state/neuroplasticity-cognitive-reserve.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- How the book recommends keeping thinking and memory in good shape: develop neuroplasticity by learning new skills (dancing being, per neurophysiologist Vyacheslav Dubynin, the best activity in old age), build cognitive reserve through new experiences, socialising and physical activity, and avoid what lowers cognition (prolonged stress, bad habits, sleep deprivation, social isolation).
+- Concepts: `brain-health`, `brain-development`, `physical-activity`, `longevity`
 

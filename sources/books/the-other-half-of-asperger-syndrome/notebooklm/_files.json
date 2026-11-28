@@ -1,0 +1,159 @@
+{
+ "channel": "The Other Half of Asperger Syndrome (Autism Spectrum Disorder)",
+ "slug": "the-other-half-of-asperger-syndrome",
+ "kind": "book",
+ "files": [
+  {
+   "file": "asperger-basics.md",
+   "domain": "Asperger syndrome in adults: the basics",
+   "domain_slug": "asperger-basics",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Asperger syndrome in adults: the basics",
+   "topics": [
+    {
+     "slug": "asperger-facts-history-triad",
+     "title": "What Asperger syndrome is: history, Wing's triad, genetics and prevalence"
+    },
+    {
+     "slug": "asperger-gender-ratio-women",
+     "title": "Is Asperger syndrome a male condition? Gender ratio, women's camouflaging and same-sex couples"
+    },
+    {
+     "slug": "recognising-undiagnosed-asperger-partner",
+     "title": "Recognising undiagnosed Asperger syndrome in a partner: the capable/disabled paradox, routines, social and non-verbal signs"
+    }
+   ],
+   "words": 7994
+  },
+  {
+   "file": "diagnosis-and-help.md",
+   "domain": "Diagnosis and professional help",
+   "domain_slug": "diagnosis-and-help",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Diagnosis and professional help",
+   "topics": [
+    {
+     "slug": "seeking-adult-asperger-diagnosis",
+     "title": "Seeking an adult Asperger diagnosis and specialist couples counselling"
+    },
+    {
+     "slug": "after-asperger-diagnosis",
+     "title": "After the diagnosis: acceptance, loss, anger and hope for the couple"
+    }
+   ],
+   "words": 4502
+  },
+  {
+   "file": "how-asperger-couples-form.md",
+   "domain": "How Asperger couples form",
+   "domain_slug": "how-asperger-couples-form",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "How Asperger couples form",
+   "topics": [
+    {
+     "slug": "initial-attraction-and-honeymoon",
+     "title": "Initial attraction to an Asperger partner and the end of the honeymoon"
+    }
+   ],
+   "words": 2967
+  },
+  {
+   "file": "asperger-couple-communication.md",
+   "domain": "Communication in an Asperger relationship",
+   "domain_slug": "asperger-couple-communication",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Communication in an Asperger relationship",
+   "topics": [
+    {
+     "slug": "living-with-asperger-partner-social-guide",
+     "title": "Living with an Asperger partner: individual differences and the 'social guide' role"
+    },
+    {
+     "slug": "literalness-nonverbal-never-assume",
+     "title": "Literalness, ambiguity and non-verbal signals: 'say what you mean' and 'never assume'"
+    },
+    {
+     "slug": "complete-messages-i-statements",
+     "title": "Complete messages, 'I' statements and respond-don't-react"
+    },
+    {
+     "slug": "getting-message-across-golden-rules",
+     "title": "Getting the message across: writing it down, incentives, the listening task and golden rules"
+    }
+   ],
+   "words": 8934
+  },
+  {
+   "file": "anger-abuse-boundaries.md",
+   "domain": "Anger, abuse and boundaries",
+   "domain_slug": "anger-abuse-boundaries",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Anger, abuse and boundaries",
+   "topics": [
+    {
+     "slug": "anger-colour-system-fight-flight",
+     "title": "Anger in Asperger relationships: fear of confrontation, the colour system and fight/flight responses"
+    },
+    {
+     "slug": "asperger-no-excuse-abuse-boundaries",
+     "title": "Asperger syndrome cannot be blamed for everything: abuse, displaced anger and clear rules"
+    }
+   ],
+   "words": 4542
+  },
+  {
+   "file": "asperger-shared-life.md",
+   "domain": "Shared life: sex, parenting, money, interests and routines",
+   "domain_slug": "asperger-shared-life",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Shared life: sex, parenting, money, interests and routines",
+   "topics": [
+    {
+     "slug": "asperger-sex-intimacy",
+     "title": "Sex and intimacy with an Asperger partner"
+    },
+    {
+     "slug": "asperger-parenting",
+     "title": "Parenting when one parent has Asperger syndrome"
+    },
+    {
+     "slug": "money-special-interests-routines",
+     "title": "Money, special interests and routines: compromise and boundaries"
+    }
+   ],
+   "words": 8360
+  },
+  {
+   "file": "social-life-empathy-future.md",
+   "domain": "Social life, empathy and staying together",
+   "domain_slug": "social-life-empathy-future",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Social life, empathy and staying together",
+   "topics": [
+    {
+     "slug": "asperger-socialising-solutions",
+     "title": "Socialising solutions: planning events, briefing, tasks and time out"
+    },
+    {
+     "slug": "empathy-reciprocity-staying-together",
+     "title": "Empathy, reciprocity and deciding whether to stay together"
+    }
+   ],
+   "words": 6632
+  }
+ ]
+}

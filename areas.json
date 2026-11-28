@@ -137,6 +137,16 @@
    "title": "Society & Politics",
    "description": "",
    "group": "Science, Technology & Society"
+  },
+  {
+   "slug": "relationships-family",
+   "title": "Relationships & Family",
+   "description": ""
+  },
+  {
+   "slug": "environment-design",
+   "title": "Environment & Design",
+   "description": ""
   }
  ]
 }

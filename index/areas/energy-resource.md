@@ -186,3 +186,18 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - What autistic and ADHD burnout is (definition, causes, risk factors, symptoms, duration, recovery), how the boom-or-bust cycle works and who is vulnerable to it, three pacing systems for evening out energy (energy accounting, spoon theory, traffic light), why the 40-hour week is not a health norm, and the key findings of a 2025 survey of 1027 Russian-speaking autistic and ADHD people on work, burnout, quitting and returning to work.
 - Concepts: `autistic-burnout`, `pacing`, `energy-management`, `burnout`, `workplace-inclusion`
 
+### Energy sparks and energy drains  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Neurodiversity
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/sensory-needs-and-energy/energy-sparks-and-drains.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's model of energy sparks (things that add energy to your "energy bank account") and energy drains (things that quietly take it away) in autistic burnout, with its full lists of spark sources, spark examples and drain examples.
+- Concepts: `energy-management`, `autistic-burnout`, `special-interests-hyperfocus`, `sensory-processing`, `insistence-on-sameness`, `nature-and-restoration`
+
+### Gradual return to activity: pace yourself plan  — *also relevant* · Аутичное выгорание: инструменты (`autistic-burnout-toolkit-ru`) · primary area: Rest & Burnout
+- File: `sources/books/autistic-burnout-toolkit-ru/topics/recovery-planning/gradual-return-to-activity-pacing.md` · channel skill: `sources/books/autistic-burnout-toolkit-ru/agent-kb/SKILL.md`
+- The book's three-step "План постепенного возвращения к активности" (gradual return-to-activity plan) — list the activities that were too much during burnout, break each into small manageable steps, then pace yourself from easier to harder — with the book's worked example for social events and the blank planning and pacing worksheets.
+- Concepts: `pacing`, `autistic-burnout`, `rest-and-recovery`, `energy-management`
+
+### The process model of self-control depletion: have-to vs want-to goals  — *also relevant* · Why Self-Control Seems (but May Not Be) Limited (`why-self-control-seems-limited`) · primary area: Neuro- & Cognitive Science
+- File: `sources/books/why-self-control-seems-limited/topics/self-control-ego-depletion/process-model-of-depletion.md` · channel skill: `sources/books/why-self-control-seems-limited/agent-kb/SKILL.md`
+- The authors' process model explains the apparent limits of self-control without any limited resource. It works at three levels: ultimate (balancing exploitation against exploration), intermediate (a trade-off between cognitive labor and cognitive leisure, where effort is aversive and fatigue is an emotion) and proximate (after effort, motivation, attention and emotion shift from have-to goals toward want-to goals). The file also covers the evidence that motivation moderates depletion, the testable predictions and the open questions.
+- Concepts: `willpower`, `cognitive-effort`, `motivation`, `fatigue`, `focus-attention`
+

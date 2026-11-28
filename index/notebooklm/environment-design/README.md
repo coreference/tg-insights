@@ -1,0 +1,6 @@
+# NotebookLM set — Environment & Design
+
+All NotebookLM study files on “Environment & Design” from 1 channel(s): Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life. Upload every `.md` file in this folder to one notebook to study the subject across channels. Each file states its channel in its first line; `[#123]` tags are that channel's message numbers.
+
+- `color-psychology-and-color-therapy--functional-color-and-lighting-1.md` — Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life · **Functional color, lighting and color prescriptions (part 1 of 2)** (~9,630 words): Eyestrain and good seeing conditions: glare, brightness and illumination levels; Color conditioning in industry and offices: visibility, legibility, reflectance and results; The safety color code: hazard colors and accident reduction
+- `color-psychology-and-color-therapy--functional-color-and-lighting-2.md` — Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life · **Functional color, lighting and color prescriptions (part 2 of 2)** (~4,320 words): Color prescriptions: the meaning of each hue, excitation and sedation sequences, and specs for hospitals, schools and homes

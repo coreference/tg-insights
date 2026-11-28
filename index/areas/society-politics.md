@@ -200,3 +200,13 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - How a terror attack (the March 2024 Crocus attack) affects people and society — threatening unpredictability, the different defensive reactions and how they clash, calls for the death penalty as an illusion of control, the timeline of witness trauma, how media and online fights fuel anxiety — plus first-aid steps for when the news is overwhelming you.
 - Concepts: `collective-trauma`, `uncertainty-resilience`, `stress-and-anxiety`, `digital-hygiene`, `somatic-regulation`
 
+### Being autistic and gay, bisexual or transgender  — *also relevant* · Sex, Sexuality and the Autism Spectrum (`sex-sexuality-and-the-autism-spectrum`) · primary area: Relationships & Family
+- File: `sources/books/sex-sexuality-and-the-autism-spectrum/topics/sexual-orientation-and-gender-identity/autistic-and-lgbt.md` · channel skill: `sources/books/sex-sexuality-and-the-autism-spectrum/agent-kb/SKILL.md`
+- Wendy Lawson's chapter on growing up autistic and bisexual, homosexual or transgender. It separates gender identity from sexual attraction, explains why society judges cross-gender behaviour by different standards, describes double-minority status, bisexual confusion, the author's own gender dysphoria and monotropic cross-gender focus, and gives practical ways to accept yourself, resist negative influences, find partners in accepting communities and reduce stress.
+- Concepts: `sexual-orientation-gender-identity`, `stigma-and-acceptance`, `gender-expectations`, `suicide-and-self-harm`, `stress-and-anxiety`, `puberty-and-adolescence`
+
+### Money, income and life satisfaction  — *also relevant* · Качество жизни (`kachestvo-zhizni`) · primary area: Wellness, Gadgets, Longevity
+- File: `sources/books/kachestvo-zhizni/topics/environment-and-money/money-income-life-satisfaction.md` · channel skill: `sources/books/kachestvo-zhizni/agent-kb/SKILL.md`
+- What the book reports about money and well-being — life satisfaction keeps rising with household income (no ceiling, per a 2021 analysis), each extra £1,000 a year is linked to about 3.5 more months of life in the UK, and why some neighbourhoods with average income live longer thanks to factors a person can influence (air, medicine, sport, community).
+- Concepts: `income-and-wellbeing`, `happiness-wellbeing`, `longevity`
+

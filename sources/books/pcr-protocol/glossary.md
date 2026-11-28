@@ -1,0 +1,10 @@
+# Glossary — PCR Protocol: Plan-Cope-Recover
+
+Recurring terms, jargon and coined concepts with source-grounded definitions.
+
+- **coping** — skills (behaviors, thoughts, strategies) used to tolerate stressors and get through a stressful situation when planning has not prevented enough stress or a stressor is unexpected [passage #2] · [PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance](topics/pcr-stress-management/pcr-plan-cope-recover.md)
+- **distress peak** — the point at which increased stress accelerates into peak distress; the protocol aims to prevent, avoid or flatten it [passage #1, #2] · [PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance](topics/pcr-stress-management/pcr-plan-cope-recover.md)
+- **planning** — anticipating and predicting change and stressors in order to prevent increased stress from accelerating into a distress peak [passage #1] · [PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance](topics/pcr-stress-management/pcr-plan-cope-recover.md)
+- **positive / negative sources of stimulation** — inputs (sensory, cognitive, behavioral, socioemotional) that feel good to you and should be sought or increased in recovery, versus those that feel bad and should be reduced or avoided [passage #3, #4] · [PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance](topics/pcr-stress-management/pcr-plan-cope-recover.md)
+- **recovery** — the time after a stressful event in which you increase positive stimulation and decrease negative stimulation [passage #2] · [PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance](topics/pcr-stress-management/pcr-plan-cope-recover.md)
+- **recovery bursts** — short and frequent recovery periods used during busier times to reduce burnout [passage #2] · [PCR Protocol: planning for stressors, coping with distress peaks and recovering through stimulation balance](topics/pcr-stress-management/pcr-plan-cope-recover.md)

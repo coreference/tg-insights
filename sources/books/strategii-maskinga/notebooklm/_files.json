@@ -1,0 +1,27 @@
+{
+ "channel": "Стратегии маскинга (камуфляжа)",
+ "slug": "strategii-maskinga",
+ "kind": "book",
+ "files": [
+  {
+   "file": "camouflaging-self-assessment.md",
+   "domain": "Camouflaging and neurodivergent social differences: self-assessment workbook",
+   "domain_slug": "camouflaging-self-assessment",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Camouflaging and neurodivergent social differences: self-assessment workbook",
+   "topics": [
+    {
+     "slug": "camouflaging-strategies-checklist",
+     "title": "Camouflaging strategies checklist: compensation, masking and assimilation (Part A)"
+    },
+    {
+     "slug": "neurodivergent-social-differences-checklist",
+     "title": "Neurodivergent social differences checklist and respectful self-talk (Part B)"
+    }
+   ],
+   "words": 3180
+  }
+ ]
+}

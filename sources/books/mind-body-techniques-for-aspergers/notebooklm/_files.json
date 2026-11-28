@@ -1,0 +1,159 @@
+{
+ "channel": "Mind/Body Techniques for Asperger's Syndrome",
+ "slug": "mind-body-techniques-for-aspergers",
+ "kind": "book",
+ "files": [
+  {
+   "file": "pathfinder-mentoring-1.md",
+   "domain": "Pathfinder mentoring: holism, warriorship and the mentor's stance",
+   "domain_slug": "pathfinder-mentoring",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 2,
+   "title": "Pathfinder mentoring: holism, warriorship and the mentor's stance (part 1 of 2)",
+   "topics": [
+    {
+     "slug": "pathfinder-holistic-model",
+     "title": "The Pathfinder holistic mind/body model for Asperger's and autism"
+    },
+    {
+     "slug": "warrior-hero-archetypes",
+     "title": "Warrior and hero archetypes as a teaching vehicle (berserker vs healer warrior)"
+    },
+    {
+     "slug": "eye-of-the-hurricane-calm-mentor",
+     "title": "'Eye of the hurricane': the mentor staying calm through meltdowns and strategic retreat"
+    }
+   ],
+   "words": 11117
+  },
+  {
+   "file": "pathfinder-mentoring-2.md",
+   "domain": "Pathfinder mentoring: holism, warriorship and the mentor's stance",
+   "domain_slug": "pathfinder-mentoring",
+   "area": "Neurodiversity",
+   "part": 2,
+   "parts": 2,
+   "title": "Pathfinder mentoring: holism, warriorship and the mentor's stance (part 2 of 2)",
+   "topics": [
+    {
+     "slug": "sempai-kohai-peer-mentoring",
+     "title": "Sempai–kohai: peer mentoring and leadership by age in groups"
+    },
+    {
+     "slug": "grounded-listening-for-mentors",
+     "title": "Grounded listening for parents, teachers and mentors"
+    }
+   ],
+   "words": 3453
+  },
+  {
+   "file": "breath-and-mind-foundation.md",
+   "domain": "Breath and mind foundation",
+   "domain_slug": "breath-and-mind-foundation",
+   "area": "Mind & Emotions",
+   "part": 1,
+   "parts": 1,
+   "title": "Breath and mind foundation",
+   "topics": [
+    {
+     "slug": "fundamental-and-belly-breathing",
+     "title": "The Breath Foundation: fundamental and belly breathing scripts"
+    },
+    {
+     "slug": "misogi-clearing-breath",
+     "title": "Misogi breathing: clearing the slate for transitions and after meltdowns"
+    },
+    {
+     "slug": "chattering-mind-mindfulness",
+     "title": "Taming the 'chattering mind': mindfulness and clearing the mind space"
+    },
+    {
+     "slug": "clear-vase-visualization",
+     "title": "'Clear vase' visualization for a fragmented self-image and trauma"
+    }
+   ],
+   "words": 9745
+  },
+  {
+   "file": "grounding-posture-presence-1.md",
+   "domain": "Grounding, posture, presence and balance",
+   "domain_slug": "grounding-posture-presence",
+   "area": "Movement & Body",
+   "part": 1,
+   "parts": 2,
+   "title": "Grounding, posture, presence and balance (part 1 of 2)",
+   "topics": [
+    {
+     "slug": "points-of-alignment-standing",
+     "title": "Standing on your own two feet: motor challenges in ASD and the basic points of alignment"
+    },
+    {
+     "slug": "standing-your-ground-gold-coins",
+     "title": "'Standing your ground' and 'Making gold coins': grounding stance exercises"
+    },
+    {
+     "slug": "posture-floor-exercise-sitting-throne",
+     "title": "Posture and energy flow: floor exercise with a dowel and 'Sitting on your throne'"
+    },
+    {
+     "slug": "presence-and-extension",
+     "title": "Presence and extension: character mimic and the unbreakable arm"
+    }
+   ],
+   "words": 10440
+  },
+  {
+   "file": "grounding-posture-presence-2.md",
+   "domain": "Grounding, posture, presence and balance",
+   "domain_slug": "grounding-posture-presence",
+   "area": "Movement & Body",
+   "part": 2,
+   "parts": 2,
+   "title": "Grounding, posture, presence and balance (part 2 of 2)",
+   "topics": [
+    {
+     "slug": "art-of-balancing",
+     "title": "The art of balancing: basic balancing exercise and learning new skills kindly"
+    }
+   ],
+   "words": 2867
+  },
+  {
+   "file": "power-of-movement.md",
+   "domain": "The power of movement: walking and aikido",
+   "domain_slug": "power-of-movement",
+   "area": "Movement & Body",
+   "part": 1,
+   "parts": 1,
+   "title": "The power of movement: walking and aikido",
+   "topics": [
+    {
+     "slug": "moving-as-one-piece-walking",
+     "title": "Moving as one piece: vision–intention–planning strategy and the proper walking exercise"
+    },
+    {
+     "slug": "aikido-line-of-fire-conflict",
+     "title": "Aikido's irimi, tenkan and kaiten: getting off the line of fire in daily conflicts"
+    }
+   ],
+   "words": 6783
+  },
+  {
+   "file": "rites-of-passage-domain.md",
+   "domain": "Rites of passage for autistic adolescents",
+   "domain_slug": "rites-of-passage-domain",
+   "area": "Neurodiversity",
+   "part": 1,
+   "parts": 1,
+   "title": "Rites of passage for autistic adolescents",
+   "topics": [
+    {
+     "slug": "rites-of-passage-initiation",
+     "title": "Rites of passage: initiation, responsibility and 'core awakening' for AS teens"
+    }
+   ],
+   "words": 2037
+  }
+ ]
+}

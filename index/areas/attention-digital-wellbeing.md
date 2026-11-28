@@ -83,3 +83,8 @@ These topics' primary area is elsewhere, but they substantially teach this subje
 - How to analyze one concrete procrastination episode to find what it does for you and design a better replacement behavior; how self-determination theory separates intrinsic, identified and introjected motivation from amotivation, why an intention can stall without any lack of motivation, and which questions help diagnose it; and what a break from habitual work (rest, softer attention, novelty) does to stress systems, attention and the sudden appearance of new wants.
 - Concepts: `procrastination`, `motivation`, `rest-and-recovery`, `focus-attention`
 
+### Eyestrain and good seeing conditions: glare, brightness and illumination levels  — *also relevant* · Color Psychology and Color Therapy: A Factual Study of the Influence of Color on Human Life (`color-psychology-and-color-therapy`) · primary area: Environment & Design
+- File: `sources/books/color-psychology-and-color-therapy/topics/functional-color-and-lighting/eyestrain-good-seeing-conditions.md` · channel skill: `sources/books/color-psychology-and-color-therapy/agent-kb/SKILL.md`
+- Birren's account of what "eyestrain" really is (muscular, not retinal fatigue, caused by uncoordinated adjustments under extreme brightness), how common eye defects are and what causes them, the bodily and mental results of strain, why brightness distribution and glare matter more than light level, the best color of light, and his foot-candle and reflectance recommendations for good seeing.
+- Concepts: `lighting-ergonomics`, `color-vision`, `fatigue`, `healing-environments`
+

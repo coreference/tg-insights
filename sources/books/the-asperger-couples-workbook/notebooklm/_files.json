@@ -1,0 +1,143 @@
+{
+ "channel": "The Asperger Couple's Workbook",
+ "slug": "the-asperger-couples-workbook",
+ "kind": "book",
+ "files": [
+  {
+   "file": "understanding-as-nt-difference.md",
+   "domain": "Understanding AS/NT difference",
+   "domain_slug": "understanding-as-nt-difference",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Understanding AS/NT difference",
+   "topics": [
+    {
+     "slug": "why-as-nt-couples-struggle",
+     "title": "Why Asperger/neurotypical couples struggle and how to use the workbook"
+    },
+    {
+     "slug": "eagle-and-zebra-different-needs",
+     "title": "Eagle and Zebra: different needs, theory of mind and overload"
+    }
+   ],
+   "words": 5627
+  },
+  {
+   "file": "as-nt-communication-1.md",
+   "domain": "Communication between AS and NT partners",
+   "domain_slug": "as-nt-communication",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 2,
+   "title": "Communication between AS and NT partners (part 1 of 2)",
+   "topics": [
+    {
+     "slug": "wavelengths-and-message-rules",
+     "title": "Logical vs emotional wavelengths and rules for giving important messages"
+    },
+    {
+     "slug": "feelings-in-colour-chart",
+     "title": "Feelings in Colour chart: naming emotions with colours and numbers"
+    },
+    {
+     "slug": "card-communication-system",
+     "title": "The card communication system: red, yellow and green cards"
+    }
+   ],
+   "words": 7946
+  },
+  {
+   "file": "as-nt-communication-2.md",
+   "domain": "Communication between AS and NT partners",
+   "domain_slug": "as-nt-communication",
+   "area": "Relationships & Family",
+   "part": 2,
+   "parts": 2,
+   "title": "Communication between AS and NT partners (part 2 of 2)",
+   "topics": [
+    {
+     "slug": "good-arguing-and-unresolved-issues",
+     "title": "Good arguing: three rules, anger thermometer, whole sentences and the unresolved-issues bucket"
+    },
+    {
+     "slug": "nonverbal-intonation-mad-moments",
+     "title": "Non-verbal communication: intonation test and MAD (Misread And Dodgy) moments"
+    }
+   ],
+   "words": 7797
+  },
+  {
+   "file": "social-life-and-intimacy.md",
+   "domain": "Social life, celebrations and intimacy",
+   "domain_slug": "social-life-and-intimacy",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Social life, celebrations and intimacy",
+   "topics": [
+    {
+     "slug": "socialising-rules-and-signals",
+     "title": "Socialising as a couple: signals, Important Socialising Rules and time apart"
+    },
+    {
+     "slug": "present-lists-and-surprise-celebrations",
+     "title": "Present lists and surprise celebrations"
+    },
+    {
+     "slug": "sex-intimacy-sensory",
+     "title": "Sex and intimacy: desire signals, wooing lists and sensory sensitivity"
+    }
+   ],
+   "words": 8211
+  },
+  {
+   "file": "family-and-home-life.md",
+   "domain": "Family and home life",
+   "domain_slug": "family-and-home-life",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Family and home life",
+   "topics": [
+    {
+     "slug": "parenting-and-house-rules",
+     "title": "Parenting with an AS parent: developmental stages and family house rules"
+    },
+    {
+     "slug": "special-interests-and-time-awareness",
+     "title": "Special interests and time awareness at home"
+    },
+    {
+     "slug": "selective-hearing-and-priorities",
+     "title": "Selective hearing and organising household priorities"
+    }
+   ],
+   "words": 7371
+  },
+  {
+   "file": "disclosure-cassandra-difference.md",
+   "domain": "Disclosure, Cassandra and making difference work",
+   "domain_slug": "disclosure-cassandra-difference",
+   "area": "Relationships & Family",
+   "part": 1,
+   "parts": 1,
+   "title": "Disclosure, Cassandra and making difference work",
+   "topics": [
+    {
+     "slug": "who-to-tell-about-diagnosis",
+     "title": "Who to tell about the diagnosis: children, family, friends and employers"
+    },
+    {
+     "slug": "cassandra-cadd",
+     "title": "Cassandra and CADD (Cassandra affective deprivation disorder) in the NT partner"
+    },
+    {
+     "slug": "difference-can-work",
+     "title": "Difference can work: acceptance, decisions and couples' stories"
+    }
+   ],
+   "words": 9969
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "domains": [
+  {
+   "domain": "Asperger syndrome in adults: the basics",
+   "slug": "asperger-basics",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "What Asperger syndrome is: history, Wing's triad, genetics and prevalence",
+     "slug": "asperger-facts-history-triad",
+     "scope": "The book's aims and research base, Asperger's and Wing's work, the DSM-5 shift to ASD Level 1, Wing's triad of impairments, heredity evidence and prevalence figures.",
+     "themes": [
+      "asperger-basics"
+     ],
+     "also_areas": [
+      "Psychiatry & Mental Health"
+     ],
+     "concepts": [
+      "neurodiversity",
+      "psychiatric-diagnosis",
+      "behavioral-genetics",
+      "neurodiverse-relationships"
+     ],
+     "ids": [
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "count": 7
+    },
+    {
+     "title": "Is Asperger syndrome a male condition? Gender ratio, women's camouflaging and same-sex couples",
+     "slug": "asperger-gender-ratio-women",
+     "scope": "Why far more men are diagnosed, how women with AS imitate social skills and go undetected at a cost, partner choice of AS women, same-sex couples and rising male diagnosis rates.",
+     "themes": [
+      "asperger-basics"
+     ],
+     "also_areas": [
+      "Women's Health",
+      "Relationships & Family"
+     ],
+     "concepts": [
+      "masking-camouflaging",
+      "gender-expectations",
+      "psychiatric-diagnosis",
+      "neurodiverse-relationships"
+     ],
+     "ids": [
+      16,
+      17,
+      18,
+      19
+     ],
+     "count": 4
+    },
+    {
+     "title": "Recognising undiagnosed Asperger syndrome in a partner: the capable/disabled paradox, routines, social and non-verbal signs",
+     "slug": "recognising-undiagnosed-asperger-partner",
+     "scope": "Triggers for suspecting AS, the paradox of competence alongside disability, rigid routines vs OCD, embarrassing social situations, lack of friends, sensitivity to criticism, literal interpretation and non-verbal differences, and the NT partner's self-doubt.",
+     "themes": [
+      "asperger-basics"
+     ],
+     "also_areas": [
+      "Relationships & Family",
+      "Psychiatry & Mental Health"
+     ],
+     "concepts": [
+      "neurodiverse-relationships",
+      "psychiatric-diagnosis",
+      "insistence-on-sameness",
+      "neurodivergent-communication",
+      "obsessive-compulsive-disorder",
+      "special-interests-hyperfocus"
+     ],
+     "ids": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ],
+     "count": 8
+    }
+   ]
+  },
+  {
+   "domain": "Diagnosis and professional help",
+   "slug": "diagnosis-and-help",
+   "area": "Neurodiversity",
+   "topics": [
+    {
+     "title": "Seeking an adult Asperger diagnosis and specialist couples counselling",
+     "slug": "seeking-adult-asperger-diagnosis",
+     "scope": "Whose decision diagnosis is, acceptance vs denial, the practical route (GP referral, AS-informed clinician, developmental history), and why couples counselling fails unless the counsellor recognises AS.",
+     "themes": [
+      "diagnosis-and-help"
+     ],
+     "also_areas": [
+      "Psychotherapy & Inner Work",
+      "Relationships & Family",
+      "Psychiatry & Mental Health"
+     ],
+     "concepts": [
+      "psychiatric-diagnosis",
+      "neurodiverse-relationships",
+      "psychotherapy",
+      "patient-advocacy"
+     ],
+     "ids": [
+      28,
+      29,
+      37,
+      38
+     ],
+     "count": 4
+    },
+    {
+     "title": "After the diagnosis: acceptance, loss, anger and hope for the couple",
+     "slug": "after-asperger-diagnosis",
+     "scope": "Allowing time to accept, explaining AS to others (the dyslexia analogy), the non-AS partner's loss and anger, avoiding rash decisions, and reinterpreting past hurt with hope.",
+     "themes": [
+      "diagnosis-and-help"
+     ],
+     "also_areas": [
+      "Relationships & Family",
+      "Mind & Emotions"
+     ],
+     "concepts": [
+      "neurodiverse-relationships",
+      "grief-and-loss",
+      "diagnosis-disclosure",
+      "stigma-and-acceptance",
+      "emotional-intelligence"
+     ],
+     "ids": [
+      30,
+      31,
+      32
+     ],
+     "count": 3
+    }
+   ]
+  },
+  {
+   "domain": "How Asperger couples form",
+   "slug": "how-asperger-couples-form",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Initial attraction to an Asperger partner and the end of the honeymoon",
+     "slug": "initial-attraction-and-honeymoon",
+     "scope": "What draws partners to someone with AS (gentleness, naivety, provider, shared interests, being the special interest, whirlwind romance) and what changes when the courtship effort stops.",
+     "themes": [
+      "how-asperger-couples-form"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "romantic-love",
+      "neurodiverse-relationships",
+      "dating-and-courtship",
+      "special-interests-hyperfocus",
+      "systemizing"
+     ],
+     "ids": [
+      33,
+      34,
+      35,
+      36
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Communication in an Asperger relationship",
+   "slug": "asperger-couple-communication",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Living with an Asperger partner: individual differences and the 'social guide' role",
+     "slug": "living-with-asperger-partner-social-guide",
+     "scope": "Why every couple is unique, how severity and coping skills shape problems, and the non-AS partner acting as social guide while separating what is AS from what is choice.",
+     "themes": [
+      "asperger-couple-communication"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "neurodiverse-relationships",
+      "self-advocacy-accommodations",
+      "neurodivergent-communication",
+      "relationships-family"
+     ],
+     "ids": [
+      39,
+      40,
+      41
+     ],
+     "count": 3
+    },
+    {
+     "title": "Literalness, ambiguity and non-verbal signals: 'say what you mean' and 'never assume'",
+     "slug": "literalness-nonverbal-never-assume",
+     "scope": "Literal interpretation, pragmatic and non-verbal difficulties, advice heard as criticism, sensitivity to ridicule, social intelligence vs intellect, exit strategies, and why the AS partner's signals cannot be read or assumed.",
+     "themes": [
+      "asperger-couple-communication"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "neurodivergent-communication",
+      "double-empathy",
+      "neurodiverse-relationships",
+      "rejection-sensitivity"
+     ],
+     "ids": [
+      42,
+      43,
+      44,
+      48
+     ],
+     "count": 4
+    },
+    {
+     "title": "Complete messages, 'I' statements and respond-don't-react",
+     "slug": "complete-messages-i-statements",
+     "scope": "Choosing the right time and place, 'complete messages' (facts, thoughts, feelings, needs) with worked examples, replacing accusatory 'you' statements with 'I' statements, and responding calmly instead of reacting.",
+     "themes": [
+      "asperger-couple-communication"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "nonviolent-communication",
+      "neurodivergent-communication",
+      "neurodiverse-relationships",
+      "emotional-regulation"
+     ],
+     "ids": [
+      45,
+      46,
+      47,
+      48
+     ],
+     "count": 4
+    },
+    {
+     "title": "Getting the message across: writing it down, incentives, the listening task and golden rules",
+     "slug": "getting-message-across-golden-rules",
+     "scope": "Letters, journals and agreed 24-hour replies, incentives that benefit the AS partner, phone/email, 'talking with the lights turned down', the listening task, one subject at a time, and the golden rules of communication.",
+     "themes": [
+      "asperger-couple-communication"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "neurodivergent-communication",
+      "nonviolent-communication",
+      "neurodiverse-relationships",
+      "motivation"
+     ],
+     "ids": [
+      49,
+      50,
+      51,
+      52
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Anger, abuse and boundaries",
+   "slug": "anger-abuse-boundaries",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Anger in Asperger relationships: fear of confrontation, the colour system and fight/flight responses",
+     "slug": "anger-colour-system-fight-flight",
+     "scope": "The AS partner's fear of confrontation and misreading of anger, stopping rows early with a green/amber/red system, harm of the NT partner's suppressed anger, and handling sudden 'automatic pilot' outbursts and shutdowns.",
+     "themes": [
+      "anger-abuse-boundaries"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "emotional-regulation",
+      "meltdowns-shutdowns",
+      "neurodiverse-relationships",
+      "emotional-avoidance",
+      "depression"
+     ],
+     "ids": [
+      53,
+      54,
+      55
+     ],
+     "count": 3
+    },
+    {
+     "title": "Asperger syndrome cannot be blamed for everything: abuse, displaced anger and clear rules",
+     "slug": "asperger-no-excuse-abuse-boundaries",
+     "scope": "Why AS never excuses violence, control or infidelity, the aftermath of outbursts, displaced anger, objective handling of verbal abuse with word lists, and making unacceptable behaviour explicit early.",
+     "themes": [
+      "anger-abuse-boundaries"
+     ],
+     "also_areas": [
+      "Mind & Emotions",
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "domestic-abuse",
+      "boundaries",
+      "neurodiverse-relationships",
+      "emotional-regulation",
+      "meltdowns-shutdowns"
+     ],
+     "ids": [
+      77,
+      78,
+      79,
+      80
+     ],
+     "count": 4
+    }
+   ]
+  },
+  {
+   "domain": "Shared life: sex, parenting, money, interests and routines",
+   "slug": "asperger-shared-life",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Sex and intimacy with an Asperger partner",
+     "slug": "asperger-sex-intimacy",
+     "scope": "Lack of intimacy vs lack of love, sex as routine or obsession, sex as communication, sources of sexual knowledge, sensory sensitivity in sex, clear positive messages, and fidelity.",
+     "themes": [
+      "asperger-shared-life"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "sexuality-and-intimacy",
+      "neurodiverse-relationships",
+      "sensory-processing",
+      "insistence-on-sameness"
+     ],
+     "ids": [
+      56,
+      57,
+      58,
+      59,
+      60
+     ],
+     "count": 5
+    },
+    {
+     "title": "Parenting when one parent has Asperger syndrome",
+     "slug": "asperger-parenting",
+     "scope": "Support for AS mothers, pregnancy and birth preparation for AS fathers, house rules, lists and noticeboards, the teenage years, the NT parent as mediator and protecting their own energy.",
+     "themes": [
+      "asperger-shared-life"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "relationships-family",
+      "neurodiverse-relationships",
+      "self-care",
+      "neurodivergent-communication"
+     ],
+     "ids": [
+      61,
+      62,
+      63,
+      64
+     ],
+     "count": 4
+    },
+    {
+     "title": "Money, special interests and routines: compromise and boundaries",
+     "slug": "money-special-interests-routines",
+     "scope": "Managing finances and costly interests, hidden debt, when interests are a bonus or unacceptable, sharing interests, preventing rigid routines early, small compromises and the strengths behind routines.",
+     "themes": [
+      "asperger-shared-life"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "special-interests-hyperfocus",
+      "insistence-on-sameness",
+      "money-management",
+      "boundaries",
+      "neurodiverse-relationships"
+     ],
+     "ids": [
+      65,
+      66,
+      67,
+      68,
+      69
+     ],
+     "count": 5
+    }
+   ]
+  },
+  {
+   "domain": "Social life, empathy and staying together",
+   "slug": "social-life-empathy-future",
+   "area": "Relationships & Family",
+   "topics": [
+    {
+     "title": "Socialising solutions: planning events, briefing, tasks and time out",
+     "slug": "asperger-socialising-solutions",
+     "scope": "Introvert and extrovert social difficulties, apparent flirting, literal honesty, not recognising danger, thinking ahead (venue 'Asperger test', taboo topics), giving useful tasks and letting the partner take time out.",
+     "themes": [
+      "social-life-empathy-future"
+     ],
+     "also_areas": [
+      "Neurodiversity"
+     ],
+     "concepts": [
+      "neurodivergent-communication",
+      "neurodiverse-relationships",
+      "self-advocacy-accommodations",
+      "sensory-processing"
+     ],
+     "ids": [
+      70,
+      71,
+      72,
+      73,
+      74
+     ],
+     "count": 5
+    },
+    {
+     "title": "Empathy, reciprocity and deciding whether to stay together",
+     "slug": "empathy-reciprocity-staying-together",
+     "scope": "Empathy vs sympathy, explaining viewpoints logically, realistic expectations and externalising blame onto the syndrome, the positives of AS partners, losing one's sense of self, self-help and support for NT partners, the stay-or-leave decision, and sources of help.",
+     "themes": [
+      "social-life-empathy-future"
+     ],
+     "also_areas": [
+      "Neurodiversity",
+      "Psychotherapy & Inner Work"
+     ],
+     "concepts": [
+      "empathy",
+      "double-empathy",
+      "neurodiverse-relationships",
+      "self-care",
+      "self-identity"
+     ],
+     "ids": [
+      75,
+      76,
+      81,
+      82,
+      83,
+      84
+     ],
+     "count": 6
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 1,
+   "kind": "other",
+   "gist": "Cover: title and subtitle of Aston's 2nd edition guide to partners of people on the autism spectrum"
+  },
+  {
+   "id": 2,
+   "kind": "promo",
+   "gist": "Endorsement quotes from Rudy Simone, Ashley Stanford and Louise Weston praising the book"
+  },
+  {
+   "id": 3,
+   "kind": "promo",
+   "gist": "List of the author's other books and related titles with ISBNs"
+  },
+  {
+   "id": 4,
+   "kind": "other",
+   "gist": "Title page: publisher Jessica Kingsley, 2nd edition, foreword by Tony Attwood"
+  },
+  {
+   "id": 5,
+   "kind": "other",
+   "gist": "Dedication to all who love a partner with Asperger syndrome"
+  },
+  {
+   "id": 6,
+   "kind": "other",
+   "gist": "Table of contents, front matter through chapter 22 (Parts I and II)"
+  },
+  {
+   "id": 7,
+   "kind": "other",
+   "gist": "Table of contents continued: chapter 23, sources of help, references, further reading, index"
+  },
+  {
+   "id": 9,
+   "kind": "other",
+   "gist": "Acknowledgements thanking couples, Attwood, NAS and the author's children"
+  },
+  {
+   "id": 85,
+   "kind": "other",
+   "gist": "References list (part 1)"
+  },
+  {
+   "id": 86,
+   "kind": "other",
+   "gist": "References list (part 2)"
+  },
+  {
+   "id": 87,
+   "kind": "other",
+   "gist": "Further reading list and author's articles"
+  },
+  {
+   "id": 88,
+   "kind": "other",
+   "gist": "Index, A (acceptance of diagnosis to Asperger syndrome)"
+  },
+  {
+   "id": 89,
+   "kind": "other",
+   "gist": "Index, continued (women undiagnosed to communication)"
+  },
+  {
+   "id": 90,
+   "kind": "other",
+   "gist": "Index, continued (personal space to flirting)"
+  },
+  {
+   "id": 91,
+   "kind": "other",
+   "gist": "Index, continued (Folstein to male partners)"
+  },
+  {
+   "id": 92,
+   "kind": "other",
+   "gist": "Index, continued (Mesibov to sexual relations)"
+  },
+  {
+   "id": 93,
+   "kind": "other",
+   "gist": "Index, continued (social situations to telephones)"
+  },
+  {
+   "id": 94,
+   "kind": "other",
+   "gist": "Index, end (Then to written communication)"
+  },
+  {
+   "id": 95,
+   "kind": "promo",
+   "gist": "Advert for Maxine Aston's book What Men with Asperger Syndrome Want to Know About Women, Dating and Relationships"
+  }
+ ]
+}
